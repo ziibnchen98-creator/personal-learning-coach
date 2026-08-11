@@ -1,0 +1,30 @@
+{
+  "node": "N05",
+  "status": "passed",
+  "updated_at": "2026-08-11T08:35:00Z",
+  "data": {
+    "real_outcome": "在新本地项目上独立完成并解释 Git 基础闭环",
+    "work_steps": [
+      {"sequence": 1, "step": "确认环境与正确目录", "competency_id": "comp-environment", "success": "工具与路径可验证"},
+      {"sequence": 2, "step": "初始化仓库并理解状态", "competency_id": "comp-repository-control", "success": "可预测并解释状态变化"},
+      {"sequence": 3, "step": "拆分清晰提交", "competency_id": "comp-commit-craft", "success": "至少3个单一目的提交"},
+      {"sequence": 4, "step": "创建功能分支并合并", "competency_id": "comp-branch-integration", "success": "main 最终包含功能历史"},
+      {"sequence": 5, "step": "安全解决普通冲突", "competency_id": "comp-conflict-recovery", "success": "保留意图或安全中止"},
+      {"sequence": 6, "step": "换项目独立迁移并解释", "competency_id": "comp-independent-transfer", "success": "最终 rubric 全过"}
+    ],
+    "dependencies": [
+      ["comp-environment", "comp-repository-control"],
+      ["comp-repository-control", "comp-commit-craft"],
+      ["comp-commit-craft", "comp-branch-integration"],
+      ["comp-branch-integration", "comp-conflict-recovery"],
+      ["comp-conflict-recovery", "comp-independent-transfer"]
+    ],
+    "necessity_review": {
+      "kept": ["环境", "状态模型", "提交", "历史检查", "分支", "合并", "冲突", "迁移解释"],
+      "removed_from_main_route": ["远程仓库", "GUI", "rebase", "历史重写", "多人权限"],
+      "reason": "移除项对当前单人本地成功标准没有直接贡献，且会稀释12小时实作。"
+    },
+    "source_trace": ["source-progit-setup", "source-progit-model", "source-progit-record", "source-git-switch", "source-git-merge"]
+  },
+  "gate": {"passed": true, "evidence": "每项核心能力都对应最终任务中的可观察步骤，无传统课程章节填充。"}
+}

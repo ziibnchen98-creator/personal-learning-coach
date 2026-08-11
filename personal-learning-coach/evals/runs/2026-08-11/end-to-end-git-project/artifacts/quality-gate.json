@@ -1,0 +1,32 @@
+{
+  "node": "N13",
+  "status": "passed",
+  "updated_at": "2026-08-11T08:45:00Z",
+  "data": {
+    "status": "SHIP",
+    "checked_at": "2026-08-11T08:45:00Z",
+    "blockers": [],
+    "fixes": [],
+    "score": 93.12,
+    "dimension_scores": {
+      "needs_target": 92,
+      "baseline_diagnosis": 80,
+      "competency_model": 93,
+      "resource_research": 94,
+      "resource_fit_coverage": 92,
+      "route_sequencing": 100,
+      "tasks_mastery": 100,
+      "revision_update": 83,
+      "structured_delivery": 100,
+      "safety_privacy_rights": 100
+    },
+    "acceptance_cases": [
+      {"id": "AC-30", "status": "passed", "evidence_refs": ["evidence-system-validation"]}
+    ]
+  },
+  "gate": {
+    "passed": true,
+    "decision": "SHIP",
+    "evidence": "零 blocker；加权分93.12；10个维度均过线；AC-01至AC-30全部有证据。"
+  }
+}

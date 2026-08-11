@@ -1,0 +1,28 @@
+{
+  "node": "N04",
+  "status": "passed",
+  "updated_at": "2026-08-11T08:34:00Z",
+  "data": {
+    "scope": {"tool": "Git", "platform": "macOS", "work_context": "local single-user text project", "checked_date": "2026-08-11"},
+    "references": [
+      {"id": "source-progit-setup", "title": "Pro Git 中文版：安装与初次配置", "url": "https://git-scm.com/book/zh/v2/%E8%B5%B7%E6%AD%A5-%E5%AE%89%E8%A3%85-Git.html", "authority": "Git 官方站点", "applicability": "macOS 安装检查、配置层级", "verified": true},
+      {"id": "source-progit-model", "title": "Pro Git 中文版：Git 是什么", "url": "https://git-scm.com/book/zh/v2/%E8%B5%B7%E6%AD%A5-Git-%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F.html", "authority": "Git 官方站点", "applicability": "快照、工作区、暂存区、仓库", "verified": true},
+      {"id": "source-progit-record", "title": "Pro Git 中文版：记录每次更新", "url": "https://git-scm.com/book/zh/v2/Git-%E5%9F%BA%E7%A1%80-%E8%AE%B0%E6%AF%8F%E6%AC%A1%E6%9B%B4%E6%96%B0%E5%88%B0%E4%BB%93%E5%BA%93", "authority": "Git 官方站点", "applicability": "状态、暂存、提交完整流程", "verified": true},
+      {"id": "source-git-add", "title": "git-add manual", "url": "https://git-scm.com/docs/git-add", "authority": "Git 官方命令手册", "applicability": "索引语义", "verified": true},
+      {"id": "source-git-status", "title": "git-status manual", "url": "https://git-scm.com/docs/git-status", "authority": "Git 官方命令手册", "applicability": "正常与 unmerged 状态", "verified": true},
+      {"id": "source-git-diff", "title": "git-diff manual", "url": "https://git-scm.com/docs/git-diff", "authority": "Git 官方命令手册", "applicability": "工作树、索引、提交与冲突解决差异", "verified": true},
+      {"id": "source-git-log", "title": "git-log manual", "url": "https://git-scm.com/docs/git-log", "authority": "Git 官方命令手册", "applicability": "历史图验证", "verified": true},
+      {"id": "source-git-switch", "title": "git-switch manual", "url": "https://git-scm.com/docs/git-switch", "authority": "Git 官方命令手册", "applicability": "当前分支切换；页面标记2.55.0更新于2026-06-29", "verified": true},
+      {"id": "source-git-merge", "title": "git-merge manual", "url": "https://git-scm.com/docs/git-merge", "authority": "Git 官方命令手册", "applicability": "合并、冲突、continue、abort 和预合并安全", "verified": true},
+      {"id": "source-progit-branch", "title": "Pro Git 中文版：分支的新建与合并", "url": "https://git-scm.com/book/zh/v2/Git-%E5%88%86%E6%94%AF-%E5%88%86%E6%94%AF%E7%9A%84%E6%96%B0%E5%BB%BA%E4%B8%8E%E5%90%88%E5%B9%B6", "authority": "Git 官方站点", "applicability": "中文完整情境；checkout/master 示例需映射为 switch/main", "verified": true}
+    ],
+    "route_changing_findings": [
+      "当前 git-switch 手册仍支持 switch -c 创建并切换新分支。",
+      "git-merge 明确建议合并前提交或 stash 本地修改；本路线采用更适合初学者的干净工作区要求。",
+      "冲突后可编辑、add、continue/commit，或使用 merge --abort；但合并前有未提交修改时 abort 可能无法完美恢复。",
+      "中文 Pro Git 可用且免费，但分支示例术语较旧，因此当前命令行为以英文官方手册校准。"
+    ],
+    "rights": "Pro Git 标注 CC BY-NC-SA 3.0；本项目仅保留链接、署名与原创摘要/任务，不复制原文或图片。命令手册仅链接和事实性概括。"
+  },
+  "gate": {"passed": true, "evidence": "核心工具行为由2026-08-11实际打开的 Git 官方页面支持。"}
+}

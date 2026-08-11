@@ -1,0 +1,26 @@
+{
+  "node": "N15",
+  "status": "passed",
+  "updated_at": "2026-08-11T08:45:00Z",
+  "data": [
+    {
+      "change_id": "change-initial-delivery",
+      "timestamp": "2026-08-11T08:45:00Z",
+      "change_type": "target",
+      "reason": "根据用户给出的目标、约束和直接执行指令创建初始完整项目。",
+      "changed_ids": ["proj-4-git"],
+      "affected_ids": ["comp-environment", "comp-repository-control", "comp-commit-craft", "comp-branch-integration", "comp-conflict-recovery", "comp-independent-transfer"],
+      "unaffected_ids": [],
+      "capability_boundary_changed": true,
+      "prior_version": "0.1.0",
+      "new_version": "1.0.0",
+      "summary": "建立12小时本地 Git 独立实践路径；远程协作明确排除。"
+    }
+  ],
+  "revision_policy": {
+    "presentation": "只更新 presentation_hints 和变更日志，不重算学习逻辑",
+    "resource": "返回 N08-N10，重跑覆盖、质量和摘要",
+    "node_or_constraint": "运行 analyze_impact.py，返回最早负责节点并只 supersede 受影响结果",
+    "target": "建立新 target version，从 N03 重新检查下游，不删除历史"
+  }
+}

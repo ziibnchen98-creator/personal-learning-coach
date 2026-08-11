@@ -1,0 +1,32 @@
+{
+  "node": "N06",
+  "status": "passed",
+  "updated_at": "2026-08-11T08:36:00Z",
+  "data": {
+    "node_order": [
+      "node-env-setup",
+      "node-repo-model",
+      "node-clear-commits",
+      "node-history-check",
+      "node-feature-branch",
+      "node-conflict-safe",
+      "node-independent-final"
+    ],
+    "nodes": [
+      {"id": "node-env-setup", "purpose": "正确环境和目录", "mechanism": "当前目录与配置作用域", "prerequisites": [], "hours": 1, "validation": "环境检查记录"},
+      {"id": "node-repo-model", "purpose": "控制仓库状态", "mechanism": "工作区→索引→提交快照", "prerequisites": ["node-env-setup"], "hours": 1.5, "validation": "状态预测实验"},
+      {"id": "node-clear-commits", "purpose": "单一目的提交", "mechanism": "选择性暂存和提交前差异", "prerequisites": ["node-repo-model"], "hours": 2, "validation": "3个清晰提交"},
+      {"id": "node-history-check", "purpose": "证据化自检", "mechanism": "status/diff/log 分工", "prerequisites": ["node-clear-commits"], "hours": 1, "validation": "未知状态诊断"},
+      {"id": "node-feature-branch", "purpose": "隔离并整合功能", "mechanism": "branch/HEAD 引用与 merge", "prerequisites": ["node-history-check"], "hours": 1.5, "validation": "换题分支合并"},
+      {"id": "node-conflict-safe", "purpose": "安全冲突恢复", "mechanism": "unmerged 状态、冲突标记、add/continue/abort", "prerequisites": ["node-feature-branch"], "hours": 1.5, "validation": "解决一次并中止一次"},
+      {"id": "node-independent-final", "purpose": "独立迁移与解释", "mechanism": "撤除步骤提示并更换情境", "prerequisites": ["node-conflict-safe"], "hours": 2.5, "validation": "最终综合 rubric"},
+      {"id": "node-remote-collaboration", "purpose": "未来扩展", "mechanism": "远程引用和共享协作", "prerequisites": ["node-independent-final"], "hours": 0.5, "validation": "excluded"}
+    ],
+    "split_merge_decisions": [
+      "提交制作与历史检查分开：前者产出快照，后者验证证据包，能独立补救。",
+      "功能分支与冲突分开：先掌握正常合并，再在受控条件下制造异常。",
+      "最终迁移单独成节点：跟随练习通过不能替代独立完成。"
+    ]
+  },
+  "gate": {"passed": true, "evidence": "7个核心节点均可单独学习和验收，依赖无环；排除节点独立可见。"}
+}

@@ -1,0 +1,29 @@
+{
+  "node": "N12",
+  "status": "passed",
+  "updated_at": "2026-08-11T08:42:00Z",
+  "data": {
+    "challenge_ids": ["challenge-env", "challenge-repo-model", "challenge-commits", "challenge-history", "challenge-branch", "challenge-conflict", "challenge-final"],
+    "mastery_design": [
+      {"id": "challenge-env", "node_id": "node-env-setup", "evidence": "环境检查记录", "pass_focus": "路径、版本、配置作用域", "remediation": ["node-env-setup"]},
+      {"id": "challenge-repo-model", "node_id": "node-repo-model", "evidence": "状态预测实验", "pass_focus": "未跟踪/修改/暂存/提交与机制解释", "remediation": ["node-env-setup", "node-repo-model"]},
+      {"id": "challenge-commits", "node_id": "node-clear-commits", "evidence": "3个提交和提交计划", "pass_focus": "原子性、提交前检查、信息质量", "remediation": ["node-repo-model", "node-clear-commits"]},
+      {"id": "challenge-history", "node_id": "node-history-check", "evidence": "未知状态诊断", "pass_focus": "status/diff/log 证据", "remediation": ["node-repo-model", "node-clear-commits", "node-history-check"]},
+      {"id": "challenge-branch", "node_id": "node-feature-branch", "evidence": "换题分支合并与历史图", "pass_focus": "隔离、合并方向、干净工作区", "remediation": ["node-history-check", "node-feature-branch"]},
+      {"id": "challenge-conflict", "node_id": "node-conflict-safe", "evidence": "解决一次并 abort 一次", "pass_focus": "意图、标记、验证、安全边界", "remediation": ["node-history-check", "node-feature-branch", "node-conflict-safe"]},
+      {"id": "challenge-final", "node_id": "node-independent-final", "evidence": "新项目完整仓库和讲解", "pass_focus": "独立性、迁移、判断、边界", "remediation": ["node-repo-model", "node-clear-commits", "node-history-check", "node-feature-branch", "node-conflict-safe"]}
+    ],
+    "hard_failures": [
+      "最终仓库不是 main 或 status 不干净",
+      "少于3个清晰提交",
+      "功能工作未先在独立分支形成",
+      "冲突最终内容不符合预设业务意图或仍有标记",
+      "依赖逐步命令提示",
+      "无法解释关键步骤为何执行"
+    ],
+    "transfer": "分支任务更换功能题；冲突任务更换配置情境；最终任务使用全新项目主题。",
+    "judgment": "包含提交是否该拆分、合并方向、业务互斥冲突何时停止、日历完成是否等于掌握等判断题。",
+    "full_rubrics": "完整 task、deliverable、rubric、错误原因、补救、迁移和判断字段存于 learning-project.json 的 challenges 集合。"
+  },
+  "gate": {"passed": true, "evidence": "所有核心节点以产出而非阅读完成验收；最终任务直接重现用户成功标准。"}
+}

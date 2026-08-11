@@ -1,0 +1,16 @@
+{
+  "node": "N00",
+  "status": "passed",
+  "updated_at": "2026-08-11T08:19:00Z",
+  "data": {
+    "route": "full_project",
+    "reason": "用户目标需要多项相互依赖的能力、4周排序、权威资料、实践挑战和最终掌握证据，不能作为单点回答或单资源研究处理。",
+    "alternatives_rejected": [
+      {"route": "direct", "reason": "不能仅靠答案证明独立完成"},
+      {"route": "local_research", "reason": "不只需要评价某一个资料"}
+    ],
+    "risk_level": "ordinary technical learning",
+    "high_risk_boundary": "不涉及受监管或安全关键专业资格"
+  },
+  "gate": {"passed": true, "evidence": "请求符合完整项目路由条件。"}
+}

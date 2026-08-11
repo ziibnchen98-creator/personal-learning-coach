@@ -1,0 +1,32 @@
+{
+  "node": "N15",
+  "status": "passed",
+  "updated_at": "2026-08-11T08:45:00Z",
+  "data": {
+    "change_id": "change-initial-delivery",
+    "classification": "target",
+    "changed_ids": ["proj-4-git"],
+    "directly_affected_ids": ["comp-environment", "comp-repository-control", "comp-commit-craft", "comp-branch-integration", "comp-conflict-recovery", "comp-independent-transfer"],
+    "downstream_affected_ids": [
+      "node-env-setup",
+      "node-repo-model",
+      "node-clear-commits",
+      "node-history-check",
+      "node-feature-branch",
+      "node-conflict-safe",
+      "node-independent-final",
+      "stage-week-1",
+      "stage-week-2",
+      "stage-week-3",
+      "stage-week-4"
+    ],
+    "unaffected_ids": [],
+    "earliest_responsible_node": "N03",
+    "capability_boundary_changed": true,
+    "prior_version": "0.1.0",
+    "new_version": "1.0.0",
+    "rerun_gates": ["N03", "N04", "N05", "N06", "N07", "N08", "N09", "N10", "N11", "N12", "N13", "N14", "N15"],
+    "future_rule": "后续逻辑变化运行 analyze_impact.py 并只 supersede 受影响结果；展示措辞变化只更新 presentation_hints 和日志。"
+  },
+  "gate": {"passed": true, "evidence": "初始从骨架到目标版本的全量影响被记录；后续局部变化保留历史。"}
+}

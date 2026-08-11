@@ -1,0 +1,30 @@
+{
+  "node": "N01",
+  "status": "passed",
+  "updated_at": "2026-08-11T08:20:00Z",
+  "data": {
+    "routing": {
+      "route": "full_project",
+      "reason": "目标包含环境、仓库状态、提交、分支、合并、冲突与独立迁移，多能力之间有明确依赖，且需要资料、任务和掌握证据。"
+    },
+    "input_classification": {
+      "facts": ["macOS", "4周", "每周3小时", "预算0", "中文优先", "本地小项目"],
+      "self_report": ["没用过 Git"],
+      "goal": "独立完成本地 Git 基础工作流并解释原因",
+      "success_standard": "在新项目上不照逐步教程完成全过程",
+      "constraint": "不再追问，基于现有信息直接执行"
+    },
+    "question_log": [],
+    "stop_decision": {
+      "decision": "stop_discovery",
+      "reason": "真实任务、目标层级、环境、时间、预算、语言、边界与成功证据已足以决定路线；用户明确要求不追问。",
+      "consequential_assumptions": [
+        "可使用 Terminal 和安装/启用 Git",
+        "练习材料不含秘密",
+        "起点按未验证而非零能力或掌握处理"
+      ]
+    },
+    "privacy_notice": "只提交虚构练习内容；删除密码、令牌、私钥、客户数据和无关个人信息。"
+  },
+  "gate": {"passed": true, "evidence": "目标、上下文、基线不确定性、约束和成功标准均已记录。"}
+}

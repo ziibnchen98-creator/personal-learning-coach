@@ -1,0 +1,4 @@
+interface:
+  display_name: "私教"
+  short_description: "从真实目标出发，生成可验证、可更新、可交付前端的个性化学习路线"
+  default_prompt: "Use $personal-learning-coach to turn my real-world goal into a verified, structured learning project."

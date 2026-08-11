@@ -1,0 +1,25 @@
+{
+  "node": "N09",
+  "status": "passed",
+  "updated_at": "2026-08-11T08:39:00Z",
+  "data": {
+    "criteria": ["听得懂", "跟得上", "做得出", "不怕错", "会判断", "用得走", "权威性", "时效", "免费", "访问", "语言", "权利"],
+    "evaluations": [
+      {"id": "res-progit-setup", "status": "selected", "fit": "中文入口强，macOS/配置直接相关", "limitation": "安装描述不是最新版本记录，本机检查闭环补足", "fallback": []},
+      {"id": "res-progit-model", "status": "selected", "fit": "初学者机制解释强", "limitation": "阅读不能当掌握，必须做状态实验", "fallback": []},
+      {"id": "res-progit-get-repo", "status": "selected", "fit": "直接覆盖本地现有目录初始化", "limitation": "只支持起步节点", "fallback": []},
+      {"id": "res-progit-record", "status": "selected", "fit": "中文完整工作流", "limitation": "部分示例术语随版本演进", "fallback": ["res-git-add", "res-git-diff"]},
+      {"id": "res-git-add", "status": "selected", "fit": "定义精确；作为提交节点的当前权威支持", "limitation": "英文且信息密度高，学习时仅查指定段落", "fallback": ["res-progit-record"]},
+      {"id": "res-git-status", "status": "selected", "fit": "可作为任务中的按需权威查阅", "limitation": "英文", "fallback": ["res-progit-record"]},
+      {"id": "res-git-diff", "status": "selected", "fit": "精确支持提交前和冲突解决检查", "limitation": "完整手册远超当前范围，只指定相关用法", "fallback": ["res-progit-record"]},
+      {"id": "res-git-log", "status": "selected", "fit": "直接支持历史图验收", "limitation": "只用最小选项集", "fallback": []},
+      {"id": "res-git-switch", "status": "selected", "fit": "当前命令、职责清晰", "limitation": "需 Git 2.23+", "fallback": ["res-progit-branch"]},
+      {"id": "res-git-merge", "status": "selected", "fit": "冲突与 abort 安全边界权威且当前", "limitation": "英文；路线提供中文原创任务说明", "fallback": ["res-progit-branch"]},
+      {"id": "res-progit-branch", "status": "selected", "fit": "中文完整情境；与当前英文手册组合使用", "limitation": "checkout/master 示例较旧，不能单独作为当前命令依据", "fallback": ["res-git-switch", "res-git-merge"]}
+    ],
+    "rejected": [],
+    "selection_stop": "每个核心节点至少有直接官方支持；当前行为已校准；继续添加来源主要造成重复。",
+    "usage_policy": "学习者先做任务，遇到机制或命令不确定时查指定段落；不要求从头读完手册。"
+  },
+  "gate": {"passed": true, "evidence": "选定资源同时满足零预算、可访问、权威和节点适配，限制与替代项公开。"}
+}

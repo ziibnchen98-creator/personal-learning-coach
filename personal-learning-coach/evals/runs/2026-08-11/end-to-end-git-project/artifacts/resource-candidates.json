@@ -1,0 +1,26 @@
+{
+  "node": "N08",
+  "status": "passed",
+  "updated_at": "2026-08-11T08:38:00Z",
+  "data": {
+    "checked_at": "2026-08-11",
+    "inspection_method": "搜索后打开 Git 官方站点实际页面，检查正文、版本提示、访问状态与适用段落；未以搜索标题代替内容核验。",
+    "candidates": [
+      {"id": "res-progit-setup", "access": "accessible", "cost": 0, "language": "zh-CN", "actual_coverage": ["macOS 安装检查", "配置层级", "用户名邮箱"], "currency_note": "安装背景较旧但入口仍可用；以本机 git --version 验证"},
+      {"id": "res-progit-model", "access": "accessible", "cost": 0, "language": "zh-CN", "actual_coverage": ["快照", "三种状态", "工作区/暂存区/仓库"], "currency_note": "机制稳定"},
+      {"id": "res-progit-get-repo", "access": "accessible", "cost": 0, "language": "zh-CN", "actual_coverage": ["现有目录初始化", "克隆区别"], "currency_note": "机制稳定"},
+      {"id": "res-progit-record", "access": "accessible", "cost": 0, "language": "zh-CN", "actual_coverage": ["status", "跟踪", "暂存", "提交"], "currency_note": "当前页面已出现 restore 提示；命令细节由手册校准"},
+      {"id": "res-git-add", "access": "accessible", "cost": 0, "language": "en", "actual_coverage": ["索引精确定义", "重复 add 的行为"], "currency_note": "当前手册"},
+      {"id": "res-git-status", "access": "accessible", "cost": 0, "language": "en", "actual_coverage": ["状态输出", "未合并代码"], "currency_note": "当前手册"},
+      {"id": "res-git-diff", "access": "accessible", "cost": 0, "language": "en", "actual_coverage": ["工作树/索引/提交差异", "AUTO_MERGE"], "currency_note": "当前手册"},
+      {"id": "res-git-log", "access": "accessible", "cost": 0, "language": "en", "actual_coverage": ["--graph 历史"], "currency_note": "当前手册"},
+      {"id": "res-git-switch", "access": "accessible", "cost": 0, "language": "en", "actual_coverage": ["switch", "switch -c"], "currency_note": "页面标记2.55.0，2026-06-29"},
+      {"id": "res-git-merge", "access": "accessible", "cost": 0, "language": "en", "actual_coverage": ["合并", "预检查", "冲突", "continue", "abort"], "currency_note": "当前手册"},
+      {"id": "res-progit-branch", "access": "accessible", "cost": 0, "language": "zh-CN", "actual_coverage": ["完整分支/合并情境", "冲突基础"], "currency_note": "checkout/master 示例较旧"}
+    ],
+    "deduplication": "同一 Pro Git 章节只保留一个规范 URL；命令手册与教材不视为重复：前者校准当前行为，后者服务中文理解。",
+    "failed_or_unverified": [],
+    "rights_check": "Pro Git 页面声明 CC BY-NC-SA 3.0；只链接、署名、原创概括。官方手册不复制正文，仅链接与事实性命令说明。"
+  },
+  "gate": {"passed": true, "evidence": "11个候选均实际可访问并记录覆盖、成本、语言、时效与权利处理。"}
+}

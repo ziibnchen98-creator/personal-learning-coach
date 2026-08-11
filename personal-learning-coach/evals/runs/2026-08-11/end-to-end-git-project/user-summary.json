@@ -1,0 +1,42 @@
+{
+  "project_id": "proj-4-git",
+  "project_version": "1.0.0",
+  "status": "delivered",
+  "can_do": "完成全部节点并通过最终挑战后，能在新的本地文本项目中独立建立 Git 仓库、制作至少3次清晰提交、使用功能分支、合并回 main、安全解决或中止普通文本冲突，并解释每一步原因。",
+  "capability_boundary": "能独立处理单人、本地、命令行、小型文本项目中的基础版本控制与普通内容冲突；不承诺远程仓库、GitHub、多人协作、rebase、历史重写、二进制冲突或复杂恢复。",
+  "total_hours": 12,
+  "weekly_hours": 3,
+  "estimated_weeks": 4,
+  "stages": [
+    {"id": "stage-week-1", "title": "第1周：建立安全环境和状态模型", "hours": 3, "capability_result": "能在正确目录创建 main 仓库，并预测、观察和解释一次文件从未跟踪到提交的状态变化。"},
+    {"id": "stage-week-2", "title": "第2周：制作并核验清晰提交", "hours": 3, "capability_result": "能把混合修改拆成至少3次清晰提交，并用 status、diff、log 自证。"},
+    {"id": "stage-week-3", "title": "第3周：分支合并与冲突恢复", "hours": 3, "capability_result": "能用功能分支隔离工作、合并回 main，并安全处理或中止普通文本冲突。"},
+    {"id": "stage-week-4", "title": "第4周：新项目独立通关", "hours": 3, "capability_result": "在新主题项目中不照步骤完成全过程，并能解释原因、风险与边界。"}
+  ],
+  "main_resource_ids": [
+    "res-progit-setup",
+    "res-progit-model",
+    "res-progit-get-repo",
+    "res-progit-record",
+    "res-git-add",
+    "res-git-status",
+    "res-git-diff",
+    "res-git-log",
+    "res-git-switch",
+    "res-git-merge",
+    "res-progit-branch"
+  ],
+  "gaps": [],
+  "conflicts": [],
+  "exclusions": ["node-remote-collaboration"],
+  "risks": ["risk-baseline-unverified", "risk-old-translation", "risk-schedule", "risk-data-secrets"],
+  "largest_risk": "起点未实测；第1周首个任务兼作诊断，失败时只补该节点，不把自述当作掌握或失败。",
+  "checkpoint_cp_02": {
+    "baseline": "所有关键能力为 not_demonstrated",
+    "workload": "4周 × 每周3小时 = 12小时",
+    "main_material_reason": "中文 Pro Git 建立理解，2026-08-11 核验的 Git 当前命令手册校准 switch、merge、status、diff 与 log。",
+    "gaps_conflicts_exclusions": "核心无资料缺口或冲突；远程协作明确排除；中文旧示例与当前命令差异已披露。",
+    "status": "assumption_based_delivery"
+  },
+  "change_request_instructions": "说明要改变的是目标、时间/预算/设备约束、某个节点、某个资料，还是仅展示方式；逻辑变化将从最早受影响节点重新检查，不会重做无关部分。"
+}

@@ -1,0 +1,22 @@
+{
+  "node": "N14",
+  "status": "passed",
+  "updated_at": "2026-08-11T08:45:00Z",
+  "data": {
+    "checkpoint": "CP-02",
+    "mode": "assumption_based_delivery",
+    "reason": "用户已明确要求基于现有信息直接执行，不再追问；因此生成结构化回顾而不阻塞交付。",
+    "capability_outcome": "通过最终挑战后，能独立完成本地 Git 仓库、清晰提交、功能分支、合并、普通冲突恢复并解释原因。",
+    "baseline": "所有关键能力 not_demonstrated；无工作样本。",
+    "stages": ["第1周环境与状态", "第2周提交与自检", "第3周分支与冲突", "第4周独立通关"],
+    "main_materials": "中文 Pro Git 用于理解，Git 当前命令手册用于校准行为。",
+    "workload": "12小时，4周，每周3小时。",
+    "gaps": [],
+    "conflicts": [],
+    "exclusions": ["node-remote-collaboration"],
+    "largest_risk": "起点未实测；第1周首任务兼作诊断。",
+    "local_change_options": ["目标", "时间/预算/设备约束", "节点", "资源", "展示方式"],
+    "confirmation_state": "not_requested_due_to_explicit_direct_execution"
+  },
+  "gate": {"passed": true, "evidence": "CP-02 必需内容全部结构化呈现，未因不追问指令停住。"}
+}

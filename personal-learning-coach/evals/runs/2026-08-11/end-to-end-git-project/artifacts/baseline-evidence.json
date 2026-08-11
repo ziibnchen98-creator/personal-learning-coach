@@ -1,0 +1,33 @@
+{
+  "node": "N02",
+  "status": "passed",
+  "updated_at": "2026-08-11T08:22:00Z",
+  "data": {
+    "evidence": [
+      {
+        "id": "baseline-unverified-self-report",
+        "claim": "没用过 Git",
+        "type": "self_report",
+        "result": "not_demonstrated",
+        "confidence": 0.2,
+        "route_effect": "不跳过任何核心节点；第1周首任务兼作诊断。"
+      }
+    ],
+    "competency_baselines": [
+      {"competency_id": "comp-environment", "status": "not_demonstrated", "confidence": 0.2},
+      {"competency_id": "comp-repository-control", "status": "not_demonstrated", "confidence": 0.15},
+      {"competency_id": "comp-commit-craft", "status": "not_demonstrated", "confidence": 0.15},
+      {"competency_id": "comp-branch-integration", "status": "not_demonstrated", "confidence": 0.1},
+      {"competency_id": "comp-conflict-recovery", "status": "not_demonstrated", "confidence": 0.1},
+      {"competency_id": "comp-independent-transfer", "status": "not_demonstrated", "confidence": 0.1}
+    ],
+    "optional_micro_task": {
+      "duration_minutes": 10,
+      "task": "打开 Terminal，运行 git --version、pwd、mkdir、cd、ls，并保存输出。",
+      "purpose": "判断 Git 是否已装与 Terminal 路径操作是否需要补强。",
+      "handling": "用户要求不再追问，因此保留为第1周任务入口，不要求开工前回复。"
+    },
+    "not_inferred": ["未把课程经历当掌握", "未把未使用 Git 当成 Terminal 完全不会", "未把拒绝实测当失败"]
+  },
+  "gate": {"passed": true, "evidence": "所有可能改变跳级决策的自评均标为未验证，依赖任务门未删除。"}
+}

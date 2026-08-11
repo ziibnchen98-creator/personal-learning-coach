@@ -1,0 +1,29 @@
+{
+  "node": "N03",
+  "status": "passed",
+  "updated_at": "2026-08-11T08:24:00Z",
+  "data": {
+    "checkpoint": "CP-01",
+    "confirmation": "assumption_based",
+    "real_task": "在全新的本地文本项目中，不照命令步骤，独立完成 main 仓库、至少3次清晰提交、功能分支、合并、普通文本冲突解决和结果解释。",
+    "mastery_level": "judge",
+    "deliverables": ["可检查本地仓库", "提交与分支历史", "冲突解决证据", "原因说明"],
+    "time_input": {"weeks": 4, "weekly_hours": 3, "total_hours": 12},
+    "capability_boundary": "单人、本地、命令行、小型文本项目；不覆盖远程、多人协作、rebase、历史重写、复杂恢复。",
+    "exclusions": ["远程托管", "GUI", "多人协作", "高级历史操作", "复杂或二进制冲突"],
+    "success_evidence": [
+      "最终仓库 status 干净且当前分支为 main",
+      "历史图显示至少3次清晰提交和功能分支整合",
+      "一次普通文本冲突按业务意图解决",
+      "能解释每个关键动作为什么做",
+      "不确定时知道使用 merge --abort 或停止求助"
+    ],
+    "reality_check": {
+      "result": "realistic_but_tight",
+      "reason": "12小时足以覆盖限定的本地基础闭环，但若 Terminal 起点低，最终验收可能顺延而不降低标准。"
+    },
+    "assumptions": ["Git 可安装或已可用", "每周3小时真实可投入", "练习使用无敏感虚构内容"],
+    "risks": ["起点未验证", "中文教材命令示例略旧", "日历结束不等于掌握"]
+  },
+  "gate": {"passed": true, "evidence": "目标可观察、范围受限、12小时工作量匹配，未将时间到期等同于掌握。"}
+}

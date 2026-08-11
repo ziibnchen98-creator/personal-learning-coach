@@ -1,0 +1,26 @@
+{
+  "node": "N11",
+  "status": "passed",
+  "updated_at": "2026-08-11T08:41:00Z",
+  "data": {
+    "total_hours": 12,
+    "weekly_hours": 3,
+    "estimated_weeks": 4,
+    "fading_support": [
+      "第1周：完整机制说明 + 预测后操作",
+      "第2周：给改动目标，不给暂存选择",
+      "第3周：给业务情境，不给命令顺序",
+      "第4周：只给任务卡、边界和评分表"
+    ],
+    "stages": [
+      {"id": "stage-week-1", "hours": 3, "nodes": ["node-env-setup", "node-repo-model"], "produce": ["env-check.txt", "state-lab.md", "练习仓库"], "pass_to_unlock": "两个节点 rubric 全过"},
+      {"id": "stage-week-2", "hours": 3, "nodes": ["node-clear-commits", "node-history-check"], "produce": ["3个清晰提交", "commit-plan.md", "diagnosis.md"], "pass_to_unlock": "提交与只读诊断 rubric 全过"},
+      {"id": "stage-week-3", "hours": 3, "nodes": ["node-feature-branch", "node-conflict-safe"], "produce": ["分支历史图", "conflict-report.md"], "pass_to_unlock": "正常合并、冲突解决和 abort 均通过"},
+      {"id": "stage-week-4", "hours": 3, "nodes": ["node-independent-final"], "produce": ["新仓库", "final-evidence.md", "讲解提纲"], "pass_to_unlock": "最终 rubric 所有硬标准通过"}
+    ],
+    "sequence_reason": "先建立状态模型，再形成提交与检查回路；正常分支合并先于异常冲突；最后更换项目并撤除步骤提示。",
+    "schedule_rule": "某节点失败时只重做该节点并顺延；不得为了4周日历降低最终 pass 条件。",
+    "side_tracks": [{"node_id": "node-remote-collaboration", "state": "excluded", "reopen_condition": "目标新增远程或多人协作"}]
+  },
+  "gate": {"passed": true, "evidence": "DAG 拓扑顺序正确，每周3小时，每阶段都有产出和解锁证据。"}
+}

@@ -1,0 +1,351 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.codex/skills/personal-learning-coach/learning-project.schema.json",
+  "title": "Personalized Learning Project",
+  "type": "object",
+  "required": [
+    "project_meta",
+    "project_state",
+    "learner_profile",
+    "target_contract",
+    "competencies",
+    "knowledge_nodes",
+    "resources",
+    "coverage",
+    "stages",
+    "challenges",
+    "risks",
+    "change_log",
+    "presentation_hints",
+    "quality_gate",
+    "source_ledger",
+    "evidence_records"
+  ],
+  "properties": {
+    "project_meta": {
+      "type": "object",
+      "required": ["project_id", "title", "version", "status", "created_at", "updated_at", "checked_at", "current_node", "total_hours"],
+      "properties": {
+        "project_id": {"type": "string", "pattern": "^proj-[a-z0-9-]+$"},
+        "title": {"type": "string", "minLength": 1},
+        "version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+        "status": {"enum": ["created", "discovering", "diagnosing", "target_confirming", "researching", "modeling", "planning", "quality_review", "user_review", "revising", "ready", "delivered", "blocked"]},
+        "created_at": {"type": "string", "format": "date-time"},
+        "updated_at": {"type": "string", "format": "date-time"},
+        "checked_at": {"type": ["string", "null"], "format": "date-time"},
+        "current_node": {"type": "string", "pattern": "^N(0[0-9]|1[0-5])$"},
+        "total_hours": {"type": "number", "minimum": 0}
+      },
+      "additionalProperties": true
+    },
+    "project_state": {
+      "type": "object",
+      "required": ["current_objective", "confirmed_facts", "assumptions", "preferences", "constraints", "evidence_ids", "unknowns", "blockers", "completed_artifacts", "next_action", "updated_at", "version"],
+      "properties": {
+        "current_objective": {"type": "string"},
+        "confirmed_facts": {"type": "array", "items": {"type": "string"}},
+        "assumptions": {"type": "array", "items": {"type": "string"}},
+        "preferences": {"type": "array", "items": {"type": "string"}},
+        "constraints": {"type": "array", "items": {"type": "string"}},
+        "evidence_ids": {"type": "array", "items": {"type": "string"}},
+        "unknowns": {"type": "array", "items": {"type": "string"}},
+        "blockers": {"type": "array", "items": {"type": "string"}},
+        "completed_artifacts": {"type": "array", "items": {"type": "string"}},
+        "next_action": {"type": "string"},
+        "updated_at": {"type": "string", "format": "date-time"},
+        "version": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "learner_profile": {
+      "type": "object",
+      "required": ["goal", "context", "baseline", "constraints", "preferences", "privacy_note"],
+      "properties": {
+        "goal": {"type": "string"},
+        "context": {"type": "string"},
+        "baseline": {"type": "array"},
+        "constraints": {
+          "type": "object",
+          "required": ["weekly_hours", "deadline", "budget", "language", "devices", "tools"],
+          "properties": {
+            "weekly_hours": {"type": "number", "exclusiveMinimum": 0},
+            "deadline": {"type": ["string", "null"]},
+            "budget": {"type": ["number", "string", "null"]},
+            "language": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+            "devices": {"type": "array", "items": {"type": "string"}},
+            "tools": {"type": "array", "items": {"type": "string"}}
+          },
+          "additionalProperties": true
+        },
+        "preferences": {"type": "array", "items": {"type": "string"}},
+        "privacy_note": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "target_contract": {
+      "type": "object",
+      "required": ["version", "real_task", "capability_statement", "mastery_level", "deliverables", "capability_boundary", "exclusions", "success_evidence", "assumptions", "risks", "confirmed"],
+      "properties": {
+        "version": {"type": "string"},
+        "real_task": {"type": "string"},
+        "capability_statement": {"type": "string", "minLength": 1},
+        "mastery_level": {"enum": ["understand", "imitate", "independent", "transfer", "judge"]},
+        "deliverables": {"type": "array", "items": {"type": "string"}},
+        "capability_boundary": {"type": "string"},
+        "exclusions": {"type": "array", "items": {"type": "string"}},
+        "success_evidence": {"type": "array", "items": {"type": "string"}},
+        "assumptions": {"type": "array", "items": {"type": "string"}},
+        "risks": {"type": "array", "items": {"type": "string"}},
+        "confirmed": {"type": "boolean"}
+      },
+      "additionalProperties": true
+    },
+    "competencies": {"type": "array", "items": {"$ref": "#/$defs/competency"}},
+    "knowledge_nodes": {"type": "array", "items": {"$ref": "#/$defs/node"}},
+    "resources": {"type": "array", "items": {"$ref": "#/$defs/resource"}},
+    "coverage": {"type": "array", "items": {"$ref": "#/$defs/coverage"}},
+    "stages": {"type": "array", "items": {"$ref": "#/$defs/stage"}},
+    "challenges": {"type": "array", "items": {"$ref": "#/$defs/challenge"}},
+    "risks": {"type": "array", "items": {"$ref": "#/$defs/risk"}},
+    "change_log": {"type": "array", "items": {"$ref": "#/$defs/change"}},
+    "presentation_hints": {
+      "type": "object",
+      "required": ["nodes"],
+      "properties": {"nodes": {"type": "array", "items": {"$ref": "#/$defs/presentationNode"}}},
+      "additionalProperties": true
+    },
+    "quality_gate": {
+      "type": "object",
+      "required": ["status", "checked_at", "blockers", "fixes", "score", "dimension_scores", "acceptance_cases"],
+      "properties": {
+        "status": {"enum": ["BLOCK", "FIX", "SHIP"]},
+        "checked_at": {"type": ["string", "null"], "format": "date-time"},
+        "blockers": {"type": "array"},
+        "fixes": {"type": "array"},
+        "score": {"type": "number", "minimum": 0, "maximum": 100},
+        "dimension_scores": {
+          "type": "object",
+          "required": ["needs_target", "baseline_diagnosis", "competency_model", "resource_research", "resource_fit_coverage", "route_sequencing", "tasks_mastery", "revision_update", "structured_delivery", "safety_privacy_rights"],
+          "properties": {
+            "needs_target": {"type": "number", "minimum": 0, "maximum": 100},
+            "baseline_diagnosis": {"type": "number", "minimum": 0, "maximum": 100},
+            "competency_model": {"type": "number", "minimum": 0, "maximum": 100},
+            "resource_research": {"type": "number", "minimum": 0, "maximum": 100},
+            "resource_fit_coverage": {"type": "number", "minimum": 0, "maximum": 100},
+            "route_sequencing": {"type": "number", "minimum": 0, "maximum": 100},
+            "tasks_mastery": {"type": "number", "minimum": 0, "maximum": 100},
+            "revision_update": {"type": "number", "minimum": 0, "maximum": 100},
+            "structured_delivery": {"type": "number", "minimum": 0, "maximum": 100},
+            "safety_privacy_rights": {"type": "number", "minimum": 0, "maximum": 100}
+          },
+          "additionalProperties": false
+        },
+        "acceptance_cases": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "status", "evidence_refs"],
+            "properties": {
+              "id": {"type": "string", "pattern": "^AC-(0[1-9]|[12][0-9]|30)$"},
+              "status": {"enum": ["passed", "failed", "not_run"]},
+              "evidence_refs": {"type": "array", "minItems": 1, "items": {"type": "string"}}
+            }
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "source_ledger": {"type": "array", "items": {"$ref": "#/$defs/sourceLedger"}}
+    ,"evidence_records": {"type": "array", "items": {"$ref": "#/$defs/evidenceRecord"}}
+  },
+  "$defs": {
+    "competency": {
+      "type": "object",
+      "required": ["id", "name", "contribution", "observable_performance", "prerequisite_ids", "target_level", "baseline_status", "baseline_evidence", "confidence", "source_reference_ids"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^comp-[a-z0-9-]+$"},
+        "name": {"type": "string", "minLength": 1},
+        "contribution": {"type": "string", "minLength": 1},
+        "observable_performance": {"type": "string", "minLength": 1},
+        "prerequisite_ids": {"type": "array", "items": {"type": "string"}},
+        "target_level": {"enum": ["understand", "imitate", "independent", "transfer", "judge"]},
+        "baseline_status": {"enum": ["verified_mastered", "partially_mastered", "familiar", "not_demonstrated", "unknown"]},
+        "baseline_evidence": {"type": "array"},
+        "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+        "source_reference_ids": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": true
+    },
+    "node": {
+      "type": "object",
+      "required": ["id", "name", "summary", "core", "track", "competency_ids", "contribution", "mechanism", "prerequisite_ids", "boundaries", "target_level", "resource_ids", "challenge_ids", "estimated_hours", "unlock_ids", "mastery_evidence", "confidence", "status", "common_misconceptions"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^node-[a-z0-9-]+$"},
+        "name": {"type": "string", "minLength": 1},
+        "summary": {"type": "string"},
+        "core": {"type": "boolean"},
+        "track": {"enum": ["main", "side", "optional"]},
+        "competency_ids": {"type": "array", "items": {"type": "string"}},
+        "contribution": {"type": "string"},
+        "mechanism": {"type": "string"},
+        "prerequisite_ids": {"type": "array", "items": {"type": "string"}},
+        "boundaries": {"type": "array", "items": {"type": "string"}},
+        "target_level": {"enum": ["understand", "imitate", "independent", "transfer", "judge"]},
+        "resource_ids": {"type": "array", "items": {"type": "string"}},
+        "challenge_ids": {"type": "array", "items": {"type": "string"}},
+        "estimated_hours": {"type": "number", "exclusiveMinimum": 0},
+        "unlock_ids": {"type": "array", "items": {"type": "string"}},
+        "mastery_evidence": {"type": "array", "items": {"type": "string"}},
+        "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+        "status": {"enum": ["not_started", "in_progress", "passed", "needs_fix", "blocked", "superseded"]},
+        "common_misconceptions": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": true
+    },
+    "resource": {
+      "type": "object",
+      "required": ["id", "title", "url", "source_type", "author", "published_at", "checked_at", "access_status", "access_constraints", "cost", "language", "license", "usage_scope", "verification_status", "coverage_node_ids", "source_ledger_ids", "status", "fallback_ids", "selection_reason", "rejection_reason"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^res-[a-z0-9-]+$"},
+        "title": {"type": "string"},
+        "url": {"type": "string", "format": "uri"},
+        "source_type": {"type": "string"},
+        "author": {"type": "string"},
+        "published_at": {"type": ["string", "null"]},
+        "checked_at": {"type": "string", "format": "date-time"},
+        "access_status": {"enum": ["accessible", "login_required", "paid", "region_limited", "unavailable", "unknown"]},
+        "access_constraints": {"type": "array", "items": {"type": "string"}},
+        "cost": {"type": ["number", "string", "null"]},
+        "language": {"type": "array", "items": {"type": "string"}},
+        "license": {"type": "string"},
+        "usage_scope": {"enum": ["link", "idea", "original_summary", "quote", "code", "template", "content", "data", "api"]},
+        "verification_status": {"enum": ["verified", "needs_verification", "failed"]},
+        "coverage_node_ids": {"type": "array", "items": {"type": "string"}},
+        "source_ledger_ids": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "status": {"enum": ["selected", "fallback", "supplementary", "rejected", "unavailable", "needs_verification"]},
+        "fallback_ids": {"type": "array", "items": {"type": "string"}},
+        "selection_reason": {"type": "string"},
+        "rejection_reason": {"type": ["string", "null"]}
+      },
+      "additionalProperties": true
+    },
+    "coverage": {
+      "type": "object",
+      "required": ["node_id", "status", "resource_ids", "rationale", "details"],
+      "properties": {
+        "node_id": {"type": "string"},
+        "status": {"enum": ["covered", "single_source", "conflicted", "missing", "excluded", "user_skipped"]},
+        "resource_ids": {"type": "array", "items": {"type": "string"}},
+        "rationale": {"type": "string"},
+        "details": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": true
+    },
+    "stage": {
+      "type": "object",
+      "required": ["id", "title", "sequence", "node_ids", "estimated_hours", "integration_overhead_hours", "capability_increment", "unlock_rule"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^stage-[a-z0-9-]+$"},
+        "title": {"type": "string"},
+        "sequence": {"type": "integer", "minimum": 1},
+        "node_ids": {"type": "array", "items": {"type": "string"}},
+        "estimated_hours": {"type": "number", "minimum": 0},
+        "integration_overhead_hours": {"type": "number", "minimum": 0},
+        "capability_increment": {"type": "string"},
+        "unlock_rule": {"type": "object", "required": ["type", "prerequisite_node_ids"]}
+      },
+      "additionalProperties": true
+    },
+    "challenge": {
+      "type": "object",
+      "required": ["id", "node_id", "title", "task", "deliverable", "rubric", "common_error_causes", "remediation_node_ids", "transfer_scenario", "judgment_prompt"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^challenge-[a-z0-9-]+$"},
+        "node_id": {"type": "string"},
+        "title": {"type": "string"},
+        "task": {"type": "string"},
+        "deliverable": {"type": "string"},
+        "rubric": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["criterion", "pass_condition"]}},
+        "common_error_causes": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "remediation_node_ids": {"type": "array", "items": {"type": "string"}},
+        "transfer_scenario": {"type": ["string", "null"]},
+        "judgment_prompt": {"type": ["string", "null"]}
+      },
+      "additionalProperties": true
+    },
+    "risk": {
+      "type": "object",
+      "required": ["id", "description", "impact", "status", "mitigation", "evidence_ids"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^risk-[a-z0-9-]+$"},
+        "description": {"type": "string"},
+        "impact": {"type": "string"},
+        "status": {"enum": ["open", "mitigated", "accepted", "blocked"]},
+        "mitigation": {"type": "string"},
+        "evidence_ids": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": true
+    },
+    "change": {
+      "type": "object",
+      "required": ["change_id", "timestamp", "change_type", "reason", "changed_ids", "affected_ids", "unaffected_ids", "capability_boundary_changed", "prior_version", "new_version", "summary"],
+      "properties": {
+        "change_id": {"type": "string", "pattern": "^change-[a-z0-9-]+$"},
+        "timestamp": {"type": "string", "format": "date-time"},
+        "change_type": {"enum": ["presentation", "resource", "node", "constraint", "target"]},
+        "reason": {"type": "string"},
+        "changed_ids": {"type": "array", "items": {"type": "string"}},
+        "affected_ids": {"type": "array", "items": {"type": "string"}},
+        "unaffected_ids": {"type": "array", "items": {"type": "string"}},
+        "capability_boundary_changed": {"type": "boolean"},
+        "prior_version": {"type": "string"},
+        "new_version": {"type": "string"},
+        "summary": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "presentationNode": {
+      "type": "object",
+      "required": ["node_id", "group", "track", "state", "unlock_prerequisite_ids"],
+      "properties": {
+        "node_id": {"type": "string"},
+        "group": {"type": "string"},
+        "track": {"enum": ["main", "side", "optional"]},
+        "state": {"type": "string"},
+        "unlock_prerequisite_ids": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": true
+    },
+    "sourceLedger": {
+      "type": "object",
+      "required": ["id", "name", "url", "checked_at", "license_or_terms", "reuse_category", "enters_package", "attribution", "commercial_publication_constraints", "treatment"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^source-[a-z0-9-]+$"},
+        "name": {"type": "string"},
+        "url": {"type": "string", "format": "uri"},
+        "checked_at": {"type": "string", "format": "date-time"},
+        "license_or_terms": {"type": "string"},
+        "reuse_category": {"enum": ["idea", "original_summary", "code", "template", "content", "data", "api", "link"]},
+        "enters_package": {"type": "boolean"},
+        "attribution": {"type": "string"},
+        "commercial_publication_constraints": {"type": "string"},
+        "treatment": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "evidenceRecord": {
+      "type": "object",
+      "required": ["id", "type", "source", "result", "checked_at", "confidence"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^evidence-[a-z0-9-]+$"},
+        "type": {"enum": ["work_sample", "micro_task", "short_test", "verified_record", "self_report", "source_check", "user_confirmation", "system_validation"]},
+        "source": {"type": "string"},
+        "result": {"type": "string"},
+        "checked_at": {"type": "string", "format": "date-time"},
+        "confidence": {"type": "number", "minimum": 0, "maximum": 1}
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": false
+}

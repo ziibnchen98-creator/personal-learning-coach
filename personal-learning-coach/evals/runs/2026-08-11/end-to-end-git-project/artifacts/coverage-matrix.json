@@ -1,0 +1,30 @@
+{
+  "node": "N10",
+  "status": "passed",
+  "updated_at": "2026-08-11T08:40:00Z",
+  "data": {
+    "matrix": [
+      {"node_id": "node-env-setup", "state": "covered", "resources": ["res-progit-setup"], "notes": ["实际安装状态在任务中验证"]},
+      {"node_id": "node-repo-model", "state": "covered", "resources": ["res-progit-model", "res-progit-get-repo", "res-progit-record"], "notes": []},
+      {"node_id": "node-clear-commits", "state": "covered", "resources": ["res-progit-record", "res-git-add", "res-git-diff"], "notes": []},
+      {"node_id": "node-history-check", "state": "covered", "resources": ["res-git-status", "res-git-diff", "res-git-log"], "notes": []},
+      {"node_id": "node-feature-branch", "state": "covered", "resources": ["res-git-switch", "res-git-merge", "res-progit-branch"], "notes": ["master/checkout 与 main/switch 差异已校准"]},
+      {"node_id": "node-conflict-safe", "state": "covered", "resources": ["res-git-merge", "res-git-status", "res-git-diff", "res-progit-branch"], "notes": ["限定普通文本冲突"]},
+      {"node_id": "node-independent-final", "state": "covered", "resources": ["res-progit-model", "res-git-log", "res-git-switch", "res-git-merge"], "notes": ["掌握证据需学习者实际完成后产生"]},
+      {"node_id": "node-remote-collaboration", "state": "excluded", "resources": [], "notes": ["对本地单人目标不必要；不是资料缺失"]}
+    ],
+    "gap_report": {"core_missing": [], "non_core_missing": [], "unverified": []},
+    "conflict_report": {
+      "critical_conflicts": [],
+      "version_differences": [
+        {
+          "issue": "中文教材示例多用 checkout/master，当前路线用 switch/main",
+          "resolution": "教材用于概念和情境；当前 git-switch/git-merge 手册决定命令行为。",
+          "impact": "无路线冲突，已转化为学习提示。"
+        }
+      ]
+    },
+    "exclusion_report": [{"node_id": "node-remote-collaboration", "reason": "用户成功标准为本地项目，加入远程内容会挤压12小时核心任务。"}]
+  },
+  "gate": {"passed": true, "evidence": "每节点恰有一个覆盖状态；核心无 missing/conflicted；excluded 与 missing 分开。"}
+}

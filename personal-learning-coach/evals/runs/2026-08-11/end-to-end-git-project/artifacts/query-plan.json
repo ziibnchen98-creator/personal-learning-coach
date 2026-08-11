@@ -1,0 +1,74 @@
+{
+  "node": "N07",
+  "status": "passed",
+  "updated_at": "2026-08-11T08:37:00Z",
+  "data": {
+    "shared_learner_fit": {"language": "中文优先，英文官方手册补充", "level": "未验证初学者", "budget": 0, "device": "macOS"},
+    "plans": [
+      {
+        "node_id": "node-env-setup",
+        "question": "macOS 如何权威检查/安装 Git，并确认身份配置的作用域？",
+        "search_facets": ["入门解释", "官方定义", "完整示范", "实作检查", "常见路径/配置错误", "当前安装约束", "配置优先级"],
+        "preferred_source_types": ["Git 官方中文书", "Git 官方配置手册"],
+        "currency": "安装方式需当前可访问；配置机制可用稳定官方说明",
+        "required_evidence": ["git --version 检查", "global/local 区别", "配置来源检查"],
+        "stop_condition": "一个中文官方入口覆盖安装/配置且无付费，实际状态由本机任务验证"
+      },
+      {
+        "node_id": "node-repo-model",
+        "question": "init、工作区、索引和提交快照如何形成可观察状态变化？",
+        "search_facets": ["入门解释", "官方定义", "完整示范", "状态实验", "add 后再修改的错误", "当前 init/main 约束", "快照机制"],
+        "preferred_source_types": ["Git 官方中文书", "Git 官方命令手册"],
+        "currency": "概念稳定；默认分支名在任务中显式指定 main",
+        "required_evidence": ["三种状态", "init 现有目录", "add/commit 边界"],
+        "stop_condition": "中文官方材料直接覆盖机制与完整最小示范"
+      },
+      {
+        "node_id": "node-clear-commits",
+        "question": "如何选择性暂存并制作可审查的单一目的提交？",
+        "search_facets": ["入门解释", "add/index 官方定义", "完整提交示范", "混合改动拆分练习", "空泛信息/误暂存", "当前 add 行为", "diff 端点"],
+        "preferred_source_types": ["Git 官方中文书", "git-add/git-diff 手册"],
+        "currency": "命令行为以2026-08-11当前手册为准",
+        "required_evidence": ["status", "diff", "diff --staged", "至少3次提交任务"],
+        "stop_condition": "中文流程与两个官方手册能覆盖机制、检查和错误恢复"
+      },
+      {
+        "node_id": "node-history-check",
+        "question": "如何只读判断工作区、下一次提交和分支历史？",
+        "search_facets": ["入门解释", "status/diff/log 定义", "完整诊断示范", "未知仓库练习", "默认 diff 误解", "当前输出语义", "图形历史"],
+        "preferred_source_types": ["git-status/git-diff/git-log 官方手册"],
+        "currency": "当前命令手册",
+        "required_evidence": ["工作树与索引区分", "--staged", "--graph"],
+        "stop_condition": "三个官方手册分别直接支持需要的只读判断"
+      },
+      {
+        "node_id": "node-feature-branch",
+        "question": "当前推荐的本地功能分支创建、切换与合并语义是什么？",
+        "search_facets": ["中文解释", "switch/merge 官方定义", "完整分支示范", "换题练习", "带未提交修改切换", "Git 2.55 当前变化", "HEAD/引用机制"],
+        "preferred_source_types": ["git-switch/git-merge 手册", "Git 官方中文书"],
+        "currency": "必须核验当前手册并标出旧 checkout/master 示例差异",
+        "required_evidence": ["switch -c", "合并发生在当前分支", "干净工作区", "历史图"],
+        "stop_condition": "当前手册和中文情境交叉支持，差异显式记录"
+      },
+      {
+        "node_id": "node-conflict-safe",
+        "question": "普通文本冲突如何呈现、完成或安全中止？",
+        "search_facets": ["中文解释", "merge 官方冲突规则", "完整冲突示范", "制造/解决/abort 练习", "标记误删与脏工作区", "当前 continue/abort 行为", "AUTO_MERGE 差异检查"],
+        "preferred_source_types": ["git-merge/git-status/git-diff 手册", "Git 官方中文书"],
+        "currency": "必须使用2026-08-11当前官方命令手册",
+        "required_evidence": ["冲突标记", "unmerged 状态", "add+continue/commit", "abort 边界"],
+        "stop_condition": "解决和中止两条路径都有权威支持，复杂冲突边界已声明"
+      },
+      {
+        "node_id": "node-independent-final",
+        "question": "什么任务能证明学习者在新项目中独立迁移并解释完整流程？",
+        "search_facets": ["入口回顾", "官方命令按需查询", "完整但无步骤的任务", "真实产出", "过程证据缺失", "当前命令适用性", "迁移和判断"],
+        "preferred_source_types": ["已核验官方手册", "原创表现性任务"],
+        "currency": "命令以当前手册为准；评分表在执行前冻结",
+        "required_evidence": ["仓库", "历史图", "冲突记录", "原因解释", "边界判断"],
+        "stop_condition": "最终 rubric 直接覆盖用户成功标准且不依赖课程完成"
+      }
+    ]
+  },
+  "gate": {"passed": true, "evidence": "每个核心节点都有独立问题、七类检索面、来源类型、时效、证据和停止条件。"}
+}
