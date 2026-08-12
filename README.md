@@ -2,7 +2,50 @@
 
 [English](README.md) | [中文](README.zh-CN.md)
 
-> A Codex Skill that turns a real-world goal into the smallest sufficient, evidence-based learning path you can understand, execute, verify, and update.
+> An installable Codex Skill that researches real learning resources and turns your goal into a personalized plan with a clear sequence, weekly actions, deliverables, and pass criteria.
+
+## What this is
+
+**Personal Learning Coach (私教)** is a proactive learning-planning Agent for Codex. Give it an outcome such as “I want to build an Agent,” “I need to run a difficult feedback conversation,” or “I want to learn three-plane drawing.” It will:
+
+1. clarify what you actually need to be able to do;
+2. keep your starting point honest by using work evidence or a small diagnostic;
+3. search and inspect real courses, official guides, videos, examples, and practice;
+4. select a coherent main route and explain rejected or backup resources;
+5. turn exact chapters or sections into a week-by-week schedule;
+6. attach a task, deliverable, pass criterion, and remediation action to every learning block;
+7. deliver `learning-project.json`, `user-summary.json`, and a directly openable `learning-plan.html`.
+
+It is not a generic list of popular links. It keeps assumptions, missing evidence, access limits, skipped dependencies, and resource failures visible, and it refuses to present an incomplete route as complete.
+
+## How to use it
+
+After [installing the Skill](#install), invoke it in Codex with `$personal-learning-coach` and describe the real result you want. Include constraints that affect the route, such as time, deadline, language, budget, device, current work, or topics you want to exclude.
+
+```text
+$personal-learning-coach <what you want to be able to do> + <time and constraints>
+```
+
+You do not need to design a curriculum yourself. The Skill asks only when an answer would materially change the route; otherwise it continues through research, selection, scheduling, validation, and page generation on its own. For an existing project, give it the project folder and the changed constraint, and it will update only the affected parts.
+
+## Example
+
+**Request**
+
+```text
+$personal-learning-coach In four weeks, I want to run a 30-minute one-to-one feedback conversation and bring defensiveness, silence, or digressions back to facts, impact, and next steps. I have three hours per week, prefer free Chinese resources, and do not have a work sample yet.
+```
+
+**What the Skill produces**
+
+- an explicit assumption-based baseline instead of pretending the learner already has the skill;
+- inspected resources for feedback structure, defensiveness, listening, redirection, and role-play;
+- a four-week, 12-hour schedule linked to exact resource sections;
+- practice scripts, increasingly realistic role-plays, observable deliverables, and pass criteria;
+- backup resources and access warnings;
+- structured project data, a concise learner summary, and an openable HTML learning plan.
+
+The learner does not pass because they watched the material. They pass when they can conduct the simulated conversation, respond to the three disruptions, and produce an agreed next-step record that satisfies the stored rubric.
 
 Most people do not fail because there are too few courses. They fail because the desired outcome is vague, the starting point is guessed, resources are selected by popularity, and “finished watching” is mistaken for “can do.”
 
