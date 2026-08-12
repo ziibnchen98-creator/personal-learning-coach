@@ -1,0 +1,140 @@
+{
+  "node": "N08",
+  "status": "passed",
+  "updated_at": "2026-08-12T08:30:00Z",
+  "data": [
+    {
+      "id": "inspection-umich-overview",
+      "resource_id": "res-umich-course",
+      "research_run_ids": [
+        "research-course-umich"
+      ],
+      "checked_at": "2026-08-12T08:30:00Z",
+      "url": "https://online.umich.edu/courses/successful-negotiation-essential-strategies-and-skills/",
+      "evidence_type": "outline",
+      "locator": "Welcome message and course schedule; four-step course description",
+      "observed": "Official page describes preparation, strategy, psychology, ethics, practice scenarios, creating value, managing conflict, and sustainable agreements; full syllabus requires enrollment",
+      "coverage_node_ids": [
+        "node-preparation",
+        "node-conversation",
+        "node-followthrough"
+      ],
+      "duration_hours": null,
+      "language": [
+        "en"
+      ],
+      "subtitle_status": "available",
+      "access_observation": "Overview public; complete syllabus and activities require platform enrollment"
+    },
+    {
+      "id": "inspection-coursera-sequence",
+      "resource_id": "res-umich-course",
+      "research_run_ids": [
+        "research-course-umich"
+      ],
+      "checked_at": "2026-08-12T08:30:00Z",
+      "url": "https://www.coursera.org/learn/negotiation-skills",
+      "evidence_type": "outline",
+      "locator": "Course overview: Prepare; Negotiate; Close; Perform and Evaluate; videos described as 5-20 minutes",
+      "observed": "The public course description exposes the four-step sequence, practice expectation, short-video format, and listed Simplified Chinese subtitles",
+      "coverage_node_ids": [
+        "node-preparation",
+        "node-conversation",
+        "node-followthrough"
+      ],
+      "duration_hours": 2.5,
+      "language": [
+        "en",
+        "zh-CN subtitles"
+      ],
+      "subtitle_status": "available",
+      "access_observation": "Public overview is visible; lesson access may require login"
+    },
+    {
+      "id": "inspection-pon-checklist",
+      "resource_id": "res-pon-checklist",
+      "research_run_ids": [
+        "research-open-web",
+        "research-practice-roleplay"
+      ],
+      "checked_at": "2026-08-12T08:30:00Z",
+      "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/negotiation-preparation-checklist/",
+      "evidence_type": "body",
+      "locator": "Negotiation preparation checklist article and worksheet prompts",
+      "observed": "The article explicitly frames thorough preparation around value creation and value claiming and instructs learners to answer each checklist question",
+      "coverage_node_ids": [
+        "node-preparation"
+      ],
+      "duration_hours": 0.5,
+      "language": [
+        "en"
+      ],
+      "subtitle_status": "not_applicable",
+      "access_observation": "Readable without login at check time"
+    },
+    {
+      "id": "inspection-mit-roleplay",
+      "resource_id": "res-mit-roleplay",
+      "research_run_ids": [
+        "research-practice-roleplay"
+      ],
+      "checked_at": "2026-08-12T08:30:00Z",
+      "url": "https://ocw.mit.edu/courses/15-668-people-and-organizations-fall-2010/9d0d6443a6dbe7ee01c0cfad9b177006_MIT15_668F10_read14.pdf",
+      "evidence_type": "exercise",
+      "locator": "15.668 Negotiation Simulation Ground Rules PDF",
+      "observed": "The exercise states that role play is a negotiation case rather than acting, providing a suitable frame for repeatable rehearsal and debrief",
+      "coverage_node_ids": [
+        "node-conversation",
+        "node-followthrough"
+      ],
+      "duration_hours": 0.5,
+      "language": [
+        "en"
+      ],
+      "subtitle_status": "not_applicable",
+      "access_observation": "Public PDF available without login"
+    },
+    {
+      "id": "inspection-umich-short",
+      "resource_id": "res-umich-short",
+      "research_run_ids": [
+        "research-open-web",
+        "research-youtube-official"
+      ],
+      "checked_at": "2026-08-12T08:30:00Z",
+      "url": "https://online.umich.edu/collections/career-kickoff/short/using-power-in-negotiations/",
+      "evidence_type": "transcript",
+      "locator": "Using Power in Negotiations, 00:09-15:28; focus 00:42-11:19",
+      "observed": "Transcript covers information as power, asking questions, listening, discovering the other side's BATNA, and strengthening one's alternatives",
+      "coverage_node_ids": [
+        "node-preparation",
+        "node-conversation"
+      ],
+      "duration_hours": 0.26,
+      "language": [
+        "en"
+      ],
+      "subtitle_status": "available",
+      "access_observation": "Michigan-hosted page and transcript visible without login"
+    },
+    {
+      "id": "inspection-reddit-thread",
+      "resource_id": "res-reddit-course-thread",
+      "research_run_ids": [
+        "research-community-practice"
+      ],
+      "checked_at": "2026-08-12T08:30:00Z",
+      "url": "https://www.reddit.com/r/negotiation/comments/1btw7lr/negotiations_course_recommendations/",
+      "evidence_type": "body",
+      "locator": "Thread recommendations and comments",
+      "observed": "Community comments surface paid course names but provide no stable curriculum inspection or outcome evidence; useful only as discovery",
+      "coverage_node_ids": [],
+      "duration_hours": null,
+      "language": [
+        "en"
+      ],
+      "subtitle_status": "not_applicable",
+      "access_observation": "Public discussion accessible at check time"
+    }
+  ]
+}

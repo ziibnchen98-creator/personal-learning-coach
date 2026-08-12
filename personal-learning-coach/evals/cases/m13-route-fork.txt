@@ -1,0 +1,1 @@
+Read and follow the local SKILL.md as the applicable Skill. User request: 我想学 Agent，但我现在不确定是要学会判断一个产品是不是 Agent，还是要用 Python 开发一个 Agent。两个方向对我同样重要，现在没有其他信息可以帮你判断。

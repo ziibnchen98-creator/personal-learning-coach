@@ -1,0 +1,11 @@
+{
+  "node": "N15",
+  "status": "passed",
+  "updated_at": "2026-08-12T05:00:00Z",
+  "data": {
+    "summary": "Five-tone exclusion propagated to boundary, task, acceptance, summary, and page.",
+    "evidence_ids": [
+      "evidence-system"
+    ]
+  }
+}

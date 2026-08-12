@@ -1,0 +1,20 @@
+{
+  "node": "N02",
+  "status": "passed",
+  "updated_at": "2026-08-12T08:30:00Z",
+  "data": {
+    "records": [
+      {
+        "capability": "negotiation preparation",
+        "status": "not_demonstrated",
+        "evidence": "No preparation worksheet or BATNA was supplied"
+      },
+      {
+        "capability": "difficult-conversation delivery",
+        "status": "not_demonstrated",
+        "evidence": "Learner declined the optional ten-minute opening-statement sample due to time"
+      }
+    ],
+    "rating": "not_demonstrated"
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "node": "N11",
+  "status": "passed",
+  "updated_at": "2026-08-12T10:30:00Z",
+  "data": [
+    {
+      "id": "block-runtime",
+      "sequence": 1,
+      "week_or_date": "Week 1",
+      "stage_id": "stage-runtime",
+      "node_ids": [
+        "node-runtime"
+      ],
+      "goal": "Run a two-tool support agent and explain the full tool loop",
+      "resource_ranges": [
+        {
+          "resource_id": "res-video-course",
+          "url": "https://www.youtube.com/watch?v=gFcAfU3V1Zo",
+          "locator": "00:06:37-00:36:31: setup, Agent creation, and tool calling",
+          "duration_hours": 0.5,
+          "why_selected": "Contiguous chapters provide an executable first pass"
+        },
+        {
+          "resource_id": "res-quickstart",
+          "url": "https://openai.github.io/openai-agents-python/quickstart/",
+          "locator": "Install through Give your agent tools, plus second-turn state table",
+          "duration_hours": 0.5,
+          "why_selected": "Current official syntax and state options correct recording drift"
+        }
+      ],
+      "practice_hours": 1.5,
+      "integration_hours": 0.5,
+      "total_hours": 3,
+      "how_to_learn": [
+        "Run each minimal snippet once, then close the page and rebuild Agent, Runner, and two mock tools from memory",
+        "Print the RunResult and annotate which step belongs to model choice, tool execution, and final output"
+      ],
+      "can_do_after": "Create and run a support agent that selects between two typed mock tools",
+      "task": "Implement order_lookup and billing_status tools and route two unseen support tickets",
+      "deliverable": "triage_agent.py plus two captured CLI outputs",
+      "pass_criteria": [
+        "Each ticket calls the intended tool",
+        "Answer contains no record absent from the mock result",
+        "Learner explains how Runner continues after a tool result"
+      ],
+      "remediation": {
+        "action": "Redo only Quickstart Agent/Runner/tools sections, compare tool descriptions, then retry one failed ticket",
+        "resource_ids": [
+          "res-quickstart",
+          "res-video-course"
+        ]
+      },
+      "fallback_resource_ids": [
+        "res-quickstart"
+      ]
+    },
+    {
+      "id": "block-safety",
+      "sequence": 2,
+      "week_or_date": "Week 2",
+      "stage_id": "stage-safety",
+      "node_ids": [
+        "node-safety"
+      ],
+      "goal": "Block one out-of-scope request and diagnose one normal run without exposing real data",
+      "resource_ranges": [
+        {
+          "resource_id": "res-video-course",
+          "url": "https://www.youtube.com/watch?v=gFcAfU3V1Zo",
+          "locator": "00:50:32-00:56:56 tracing and 01:04:41-01:14:47 guardrails",
+          "duration_hours": 0.28,
+          "why_selected": "Short visual introduction before authoritative boundary details"
+        },
+        {
+          "resource_id": "res-guardrails",
+          "url": "https://openai.github.io/openai-agents-python/guardrails/",
+          "locator": "Workflow boundaries; Input guardrails; Execution modes",
+          "duration_hours": 0.45,
+          "why_selected": "Defines exactly where the minimum blocking check runs"
+        },
+        {
+          "resource_id": "res-tracing",
+          "url": "https://openai.github.io/openai-agents-python/tracing/",
+          "locator": "Traces and spans; Default tracing; Sensitive data",
+          "duration_hours": 0.42,
+          "why_selected": "Maps observable spans and privacy controls to the diagnosis task"
+        }
+      ],
+      "practice_hours": 1.35,
+      "integration_hours": 0.5,
+      "total_hours": 3,
+      "how_to_learn": [
+        "Before coding, predict whether blocking or parallel execution can permit a side effect",
+        "Use only synthetic ticket text, then identify agent, function, and guardrail spans in the trace"
+      ],
+      "can_do_after": "Implement a minimum blocking input guardrail and use trace evidence to diagnose a run",
+      "task": "Reject an unrelated legal-advice request before any lookup and write a trace review for a normal request",
+      "deliverable": "Negative scenario test and trace-review.md",
+      "pass_criteria": [
+        "Guardrail trips before a mock lookup runs",
+        "Review names the observed function and guardrail spans",
+        "No real customer text or secret appears in saved evidence"
+      ],
+      "remediation": {
+        "action": "Re-read workflow boundaries and execution modes, draw the actual run boundary, then rerun the negative scenario",
+        "resource_ids": [
+          "res-guardrails",
+          "res-tracing"
+        ]
+      },
+      "fallback_resource_ids": [
+        "res-video-course"
+      ]
+    },
+    {
+      "id": "block-integration",
+      "sequence": 3,
+      "week_or_date": "Week 3 (first hour)",
+      "stage_id": "stage-integration",
+      "node_ids": [
+        "node-integration"
+      ],
+      "goal": "Deliver a fresh-reviewer-runnable prototype with three judged scenarios",
+      "resource_ranges": [
+        {
+          "resource_id": "res-examples",
+          "url": "https://openai.github.io/openai-agents-python/examples/",
+          "locator": "basic tools and tool_guardrails; agent_patterns deterministic workflows",
+          "duration_hours": 0.35,
+          "why_selected": "Provides small runnable patterns for test design without replacing the final task"
+        },
+        {
+          "resource_id": "res-quickstart",
+          "url": "https://openai.github.io/openai-agents-python/quickstart/",
+          "locator": "Run your first agent; Give your agent tools; View your traces",
+          "duration_hours": 0.1,
+          "why_selected": "Final check of runtime and trace-view commands"
+        },
+        {
+          "resource_id": "res-tracing",
+          "url": "https://openai.github.io/openai-agents-python/tracing/",
+          "locator": "Default tracing and Sensitive data",
+          "duration_hours": 0.1,
+          "why_selected": "Final privacy and diagnosis checklist"
+        }
+      ],
+      "practice_hours": 2.0,
+      "integration_hours": 0.45,
+      "total_hours": 3,
+      "how_to_learn": [
+        "Write expected observable behavior before each test",
+        "Swap in an unseen mock failure and diagnose whether instructions, schema, guardrail, or runtime caused it"
+      ],
+      "can_do_after": "Ship and independently judge a bounded Agents SDK prototype",
+      "task": "Complete happy-path, blocked-input, and tool-error scenarios and hand the repository to a fresh reviewer",
+      "deliverable": "Prototype, three tests, README, and trace diagnosis",
+      "pass_criteria": [
+        "Fresh reviewer runs all three tests from one README command",
+        "Tool-error response is bounded and testable",
+        "README states mock-data and non-production limits",
+        "Diagnosis cites observed evidence rather than model self-report"
+      ],
+      "remediation": {
+        "action": "Classify the failed criterion, revisit only its owning node, and rerun that scenario plus one regression",
+        "resource_ids": [
+          "res-examples",
+          "res-quickstart",
+          "res-tracing"
+        ]
+      },
+      "fallback_resource_ids": [
+        "res-video-course"
+      ]
+    }
+  ]
+}

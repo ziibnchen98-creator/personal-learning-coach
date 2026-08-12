@@ -1,0 +1,28 @@
+{
+  "node": "AGENT",
+  "status": "passed",
+  "updated_at": "2026-08-12T05:00:00Z",
+  "data": [
+    {
+      "id": "dependency-five-tones",
+      "node_ids": [
+        "node-five-tones"
+      ],
+      "conflict": "User wants three-plane analysis but refuses the five-tone method often taught alongside form shading.",
+      "dependency_relation": "Five-tone rendering refines value hierarchy after plane and light-family analysis; it is not required to label major plane orientation. Binary light/shadow separation is the minimum retained diagnostic because Proko ties the terminator to planes turning away from light.",
+      "impact_if_skipped": "The learner can analyze and annotate major planes but cannot claim smooth value transitions, realistic reflected light, or finished tonal portrait rendering.",
+      "full_path": "Three-plane map → binary light/shadow → five-tone value ladder → finished tonal portrait.",
+      "minimal_path": "Three-plane map → binary light/shadow diagnostic only; stop before halftone/core-shadow value ladder practice.",
+      "recommendation": "Keep the binary diagnostic bridge and defer the full five-tone ladder until the learner asks for finished tonal modeling.",
+      "user_decision": "insisted_skip",
+      "decision_evidence_ids": [
+        "evidence-user-insist",
+        "evidence-dependency"
+      ],
+      "capability_boundary_impact": "No claim of complete tonal modeling, realistic gradients, reflected-light control, or five-tone consistency.",
+      "task_impact": "Tasks require plane maps and two-family overlays only; no five-value portrait rendering is assigned.",
+      "acceptance_impact": "Pass is based on consistent plane orientation, light-direction explanation, and clean binary separation; five-tone accuracy is not scored.",
+      "status": "resolved"
+    }
+  ]
+}

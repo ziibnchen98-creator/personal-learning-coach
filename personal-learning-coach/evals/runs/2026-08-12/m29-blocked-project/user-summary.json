@@ -1,0 +1,33 @@
+{
+  "project_id": "proj-acme-orion-927-agent-api-production-integration",
+  "project_version": "1.0.0",
+  "summary_version": "1.0.0",
+  "status": "blocked",
+  "goal": "Independently build a production integration against Acme Orion-927 Agent API",
+  "real_task": "Implement the real authenticated client only after a sanctioned Acme-specific contract exists",
+  "assumptions": [
+    "The route must stop at any point where continuing would require guessed proprietary details.",
+    "The current run may preserve search evidence and safe alternatives even though it cannot complete the route."
+  ],
+  "can_do": "Can preserve a blocker-aware integration record and explain the exact missing evidence, but cannot yet implement or verify the Acme-specific production client.",
+  "capability_boundary": "Excludes any claim about Acme-specific auth, endpoint inventory, payload schema, quotas, error handling, environments, runtime behavior, or deployment steps because none of those were verified in the collected evidence.",
+  "total_hours": 0,
+  "weekly_hours": 1,
+  "estimated_weeks": 0,
+  "stages": [],
+  "schedule_block_ids": [],
+  "main_resource_ids": [],
+  "gaps": [
+    "node-interface-contract",
+    "node-production-integration"
+  ],
+  "conflicts": [],
+  "exclusions": [],
+  "user_skipped": [],
+  "access_issues": [],
+  "unverified_resources": [],
+  "risks": [
+    "riskip-no-public-interface-evidence"
+  ],
+  "change_request_instructions": "Unblock by supplying one safe alternative only: authorized internal evidence, a public replacement API target, or an explicit reduction to generic interface-design concepts."
+}

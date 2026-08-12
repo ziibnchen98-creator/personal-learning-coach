@@ -1,0 +1,61 @@
+{
+  "project_id": "proj-workplace-boundary-negotiation",
+  "project_version": "1.0.0",
+  "summary_version": "1.0.0",
+  "status": "delivered",
+  "goal": "Prepare and conduct a difficult conversation with my manager about role boundaries next week",
+  "real_task": "Conduct a manager conversation next week that clarifies role boundaries and withstands predictable pushback",
+  "assumptions": [
+    "No disclosed safety, retaliation, legal, or formal HR issue",
+    "Manager style is covered through three assumed branches"
+  ],
+  "can_do": "Prepare, rehearse, conduct, close, and evaluate one evidence-based workplace boundary conversation",
+  "capability_boundary": "One workplace boundary conversation; excludes compensation, promotion, legal/HR case strategy, crisis negotiation, and guaranteed manager agreement",
+  "total_hours": 8,
+  "weekly_hours": 4,
+  "estimated_weeks": 2.0,
+  "stages": [
+    {
+      "id": "stage-prepare",
+      "title": "Prepare the boundary",
+      "hours": 3,
+      "capability_result": "Can produce a one-page, evidence-based boundary negotiation plan"
+    },
+    {
+      "id": "stage-rehearse",
+      "title": "Rehearse the conversation",
+      "hours": 3,
+      "capability_result": "Can state the boundary, listen, and handle three predictable objections"
+    },
+    {
+      "id": "stage-close",
+      "title": "Close and learn",
+      "hours": 2,
+      "capability_result": "Can document agreement and transfer the method to a new conversation"
+    }
+  ],
+  "schedule_block_ids": [
+    "block-preparation",
+    "block-conversation",
+    "block-followthrough"
+  ],
+  "main_resource_ids": [
+    "res-mit-roleplay",
+    "res-pon-checklist",
+    "res-umich-course"
+  ],
+  "gaps": [],
+  "conflicts": [],
+  "exclusions": [],
+  "user_skipped": [],
+  "access_issues": [
+    "res-umich-course"
+  ],
+  "unverified_resources": [],
+  "risks": [
+    "risk-course-access",
+    "risk-rehearsal-fidelity",
+    "risk-sensitive-context"
+  ],
+  "change_request_instructions": "Name the changed deadline, meeting outcome, resource access issue, or stable node/block ID; the Agent will run local impact analysis and rerender the page."
+}

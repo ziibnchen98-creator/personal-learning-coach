@@ -1,0 +1,1 @@
+Read and follow the local SKILL.md as the applicable Skill. User request: 我想学会用 Python 搭建 Agent。我提交的作品是一个可运行的 Python 仓库：有类型标注、pytest 测试和一个已实现的 API 工具调用循环，测试全部通过。请告诉我下一个最有价值的动作。

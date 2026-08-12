@@ -1,0 +1,10 @@
+{
+  "node": "N14",
+  "status": "passed",
+  "updated_at": "2026-08-12T08:30:00Z",
+  "data": {
+    "status": "assumption-bounded",
+    "evidence_id": "evidence-user-answer",
+    "next_review": "after first rehearsal"
+  }
+}

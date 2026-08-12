@@ -1,0 +1,45 @@
+{
+  "node": "N01",
+  "status": "passed",
+  "updated_at": "2026-08-12T08:30:00Z",
+  "data": {
+    "goal": "Prepare and conduct a difficult conversation with my manager about role boundaries next week",
+    "context": "Workplace conversation where the learner tends to avoid conflict and expects pushback",
+    "baseline": [
+      {
+        "capability": "negotiation preparation",
+        "status": "not_demonstrated",
+        "evidence": "No preparation worksheet or BATNA was supplied"
+      },
+      {
+        "capability": "difficult-conversation delivery",
+        "status": "not_demonstrated",
+        "evidence": "Learner declined the optional ten-minute opening-statement sample due to time"
+      }
+    ],
+    "constraints": {
+      "weekly_hours": 4,
+      "deadline": "2026-08-19",
+      "budget": 0,
+      "language": [
+        "zh-CN",
+        "en with subtitles"
+      ],
+      "devices": [
+        "phone",
+        "laptop"
+      ],
+      "tools": [
+        "notes app",
+        "voice recorder",
+        "trusted rehearsal partner if available"
+      ]
+    },
+    "preferences": [
+      "direct guidance before questions",
+      "exact lesson ranges",
+      "rehearsal over passive consumption"
+    ],
+    "privacy_note": "Use a fictionalized scenario in practice; do not upload confidential names, performance records, or internal documents."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "node": "N11",
+  "status": "passed",
+  "updated_at": "2026-08-12T10:30:00Z",
+  "data": [
+    {
+      "id": "stage-runtime",
+      "title": "Build the executable spine",
+      "sequence": 1,
+      "node_ids": [
+        "node-runtime"
+      ],
+      "main_resource_ids": [
+        "res-video-course",
+        "res-quickstart"
+      ],
+      "single_point_risk": null,
+      "estimated_hours": 3,
+      "integration_overhead_hours": 0,
+      "capability_increment": "Can run a typed-tool support agent and explain the loop",
+      "unlock_rule": {
+        "type": "all_prerequisites_passed",
+        "prerequisite_node_ids": []
+      }
+    },
+    {
+      "id": "stage-safety",
+      "title": "Bound and inspect behavior",
+      "sequence": 2,
+      "node_ids": [
+        "node-safety"
+      ],
+      "main_resource_ids": [
+        "res-guardrails",
+        "res-tracing",
+        "res-video-course"
+      ],
+      "single_point_risk": "risk-version-drift",
+      "estimated_hours": 3,
+      "integration_overhead_hours": 0,
+      "capability_increment": "Can block one out-of-scope request and diagnose a run from trace spans",
+      "unlock_rule": {
+        "type": "all_prerequisites_passed",
+        "prerequisite_node_ids": [
+          "node-runtime"
+        ]
+      }
+    },
+    {
+      "id": "stage-integration",
+      "title": "Deliver and judge the prototype",
+      "sequence": 3,
+      "node_ids": [
+        "node-integration"
+      ],
+      "main_resource_ids": [
+        "res-quickstart",
+        "res-tracing"
+      ],
+      "single_point_risk": null,
+      "estimated_hours": 3,
+      "integration_overhead_hours": 0,
+      "capability_increment": "Can deliver and independently test a bounded support-triage workflow",
+      "unlock_rule": {
+        "type": "all_prerequisites_passed",
+        "prerequisite_node_ids": [
+          "node-runtime",
+          "node-safety"
+        ]
+      }
+    }
+  ]
+}

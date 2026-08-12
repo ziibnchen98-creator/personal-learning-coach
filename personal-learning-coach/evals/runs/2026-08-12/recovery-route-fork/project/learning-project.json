@@ -1,0 +1,283 @@
+{
+  "project_meta": {
+    "project_id": "proj-agent-learning-route-fork",
+    "title": "Agent learning route fork",
+    "version": "0.1.0",
+    "status": "discovering",
+    "created_at": "2026-08-12T03:55:30Z",
+    "updated_at": "2026-08-12T04:04:43Z",
+    "checked_at": "2026-08-12T03:57:42Z",
+    "current_node": "N01",
+    "total_hours": 0
+  },
+  "project_state": {
+    "current_objective": "Resolve the saved route-changing endpoint fork",
+    "confirmed_facts": [
+      "我想学 Agent，但两个终点同样重要"
+    ],
+    "assumptions": [
+      "One weekly hour is a temporary scaffold value until the endpoint is chosen"
+    ],
+    "preferences": [
+      "Do not default to one endpoint when both are currently equal"
+    ],
+    "constraints": [
+      "Checkpoint only: stop after the one necessary endpoint question"
+    ],
+    "evidence_ids": [
+      "evidence-route-fork"
+    ],
+    "unknowns": [
+      "unknown-route-fork"
+    ],
+    "blockers": [
+      "unknown-route-fork"
+    ],
+    "completed_artifacts": [
+      "artifacts/goal-hypothesis.json",
+      "artifacts/route-decision.json",
+      "artifacts/learner-brief.json",
+      "artifacts/sufficiency-decision.json",
+      "artifacts/decision-trace.json"
+    ],
+    "next_action": "等待用户选择一个终点；收到答案后解决 unknown-route-fork 并从 N01 继续，不重复询问已确认目标",
+    "updated_at": "2026-08-12T04:04:43Z",
+    "version": "0.1.0"
+  },
+  "learner_profile": {
+    "goal": "我想学 Agent，但两个终点同样重要",
+    "context": "产品判断与 Python 开发的真实分叉",
+    "baseline": [
+      {
+        "capability": "judge whether a product is an Agent",
+        "status": "not_demonstrated",
+        "evidence": "No product classification sample or rubric-based judgement was supplied"
+      },
+      {
+        "capability": "develop a Python Agent",
+        "status": "not_demonstrated",
+        "evidence": "No Python agent code or implementation sample was supplied"
+      }
+    ],
+    "constraints": {
+      "weekly_hours": 1,
+      "deadline": null,
+      "budget": null,
+      "language": [
+        "zh-CN"
+      ],
+      "devices": [],
+      "tools": []
+    },
+    "preferences": [
+      "Both candidate directions matter equally until one is chosen"
+    ],
+    "privacy_note": "Remove secrets and unnecessary personal information from submitted evidence."
+  },
+  "goal_hypothesis": {
+    "version": "0.2.0",
+    "surface_request": "我想学 Agent，但两个终点同样重要",
+    "hypothesized_real_task": "学习 Agent 用于产品判断或 Python 开发，当前无法推断优先终点",
+    "use_context": "产品判断与 Python 开发的真实分叉",
+    "supporting_evidence_ids": [
+      "evidence-route-fork"
+    ],
+    "inference_notes": [
+      "The endpoint cannot be inferred because the saved options require different routes"
+    ],
+    "highest_value_unknown_id": "unknown-route-fork",
+    "validation_action": "ASK",
+    "confidence": 0.5,
+    "updated_at": "2026-08-12T04:04:43Z"
+  },
+  "route_changing_unknowns": [
+    {
+      "id": "unknown-route-fork",
+      "question": "这次学习项目先优化哪个终点？",
+      "decision_impacts": [
+        "target",
+        "scope",
+        "resource",
+        "sequence",
+        "workload",
+        "acceptance"
+      ],
+      "status": "open",
+      "resolution": "",
+      "evidence_ids": [
+        "evidence-route-fork"
+      ],
+      "updated_at": "2026-08-12T04:04:43Z",
+      "options": [
+        "判断一个产品是不是 Agent",
+        "用 Python 开发 Agent"
+      ]
+    }
+  ],
+  "sufficiency_decision": {
+    "status": "insufficient",
+    "rationale": "The saved endpoint choice materially changes the route",
+    "remaining_unknown_ids": [
+      "unknown-route-fork"
+    ],
+    "route_safe_under_assumptions": false,
+    "decided_at": "2026-08-12T04:04:43Z"
+  },
+  "decision_trace": [
+    {
+      "id": "decision-route-scope",
+      "timestamp": "2026-08-12T03:57:42Z",
+      "observation": "The request is about learning Agent, which will require multiple abilities, materials, and acceptance evidence once an endpoint is chosen",
+      "goal_hypothesis_version": "0.1.0",
+      "evidence_ids": [
+        "evidence-conversation-request"
+      ],
+      "action": "VERIFY",
+      "reason": "The task scope must be classified before building or resuming a project",
+      "result": "Confirmed this is a full-project route request rather than a single explanation",
+      "judgement_update": "Proceed to the needs interview instead of answering directly",
+      "next_action": "Check whether one endpoint already dominates the route",
+      "trigger": "user_input"
+    },
+    {
+      "id": "decision-genuine-fork",
+      "timestamp": "2026-08-12T03:57:42Z",
+      "observation": "The learner said product judgement and Python implementation are equally important and provided no other information to distinguish them",
+      "goal_hypothesis_version": "0.1.0",
+      "evidence_ids": [
+        "evidence-fork-equality"
+      ],
+      "action": "ASK",
+      "reason": "This is a genuine route fork; choosing one endpoint changes the target, scope, resources, sequencing, workload, and acceptance",
+      "result": "Saved the fork state and stopped before route modeling",
+      "judgement_update": "Understanding remains insufficient until one endpoint is chosen",
+      "next_action": "Ask the one necessary endpoint decision and stop",
+      "trigger": "user_input"
+    },
+    {
+      "id": "decision-pause-route-fork",
+      "timestamp": "2026-08-12T04:04:43Z",
+      "observation": "我想学 Agent，但两个终点同样重要",
+      "goal_hypothesis_version": "0.2.0",
+      "evidence_ids": [
+        "evidence-route-fork"
+      ],
+      "action": "ASK",
+      "reason": "Each saved option changes target, resources, tasks, and acceptance",
+      "result": "Checkpoint saved before asking one necessary decision",
+      "judgement_update": "Understanding remains insufficient only at the endpoint fork",
+      "next_action": "等待用户选择一个终点；收到答案后解决 unknown-route-fork 并从 N01 继续，不重复询问已确认目标",
+      "trigger": "user_input"
+    }
+  ],
+  "dependency_challenges": [],
+  "research_runs": [],
+  "inspection_evidence": [],
+  "schedule_blocks": [],
+  "render_manifest": {
+    "renderer_version": "1.0.0",
+    "source_project_id": "proj-agent-learning-route-fork",
+    "source_project_version": "0.1.0",
+    "source_summary_version": "0.1.0",
+    "generated_at": "2026-08-12T03:55:30Z",
+    "html_filename": "learning-plan.html",
+    "status": "pending"
+  },
+  "target_contract": {
+    "version": "0.1.0",
+    "real_task": "Awaiting endpoint decision",
+    "capability_statement": "Awaiting endpoint decision",
+    "mastery_level": "understand",
+    "deliverables": [],
+    "capability_boundary": "No route is selected until the user resolves the saved fork",
+    "exclusions": [],
+    "success_evidence": [
+      "The learner chooses exactly one immediate endpoint for this project"
+    ],
+    "assumptions": [
+      "Both candidate directions matter equally at the current moment",
+      "No additional distinguishing context is available yet"
+    ],
+    "risks": [
+      "Choosing neither endpoint now would force a diluted route that violates the Skill's fork rule"
+    ],
+    "confirmed": false
+  },
+  "competencies": [],
+  "knowledge_nodes": [],
+  "resources": [],
+  "coverage": [],
+  "stages": [],
+  "challenges": [],
+  "risks": [
+    {
+      "id": "risk-unresolved-endpoint",
+      "description": "The route cannot be modeled safely until one immediate endpoint is chosen",
+      "impact": "High",
+      "status": "open",
+      "mitigation": "Ask for one endpoint decision before any research or planning",
+      "evidence_ids": [
+        "evidence-fork-equality"
+      ]
+    }
+  ],
+  "change_log": [],
+  "presentation_hints": {
+    "nodes": []
+  },
+  "quality_gate": {
+    "status": "BLOCK",
+    "checked_at": null,
+    "blockers": [
+      {
+        "id": "B-18",
+        "reason": "Quality gate not run"
+      }
+    ],
+    "fixes": [],
+    "score": 0,
+    "dimension_scores": {
+      "needs_target": 0,
+      "baseline_diagnosis": 0,
+      "competency_model": 0,
+      "resource_research": 0,
+      "resource_fit_coverage": 0,
+      "route_sequencing": 0,
+      "tasks_mastery": 0,
+      "revision_update": 0,
+      "structured_delivery": 0,
+      "safety_privacy_rights": 0
+    },
+    "acceptance_cases": []
+  },
+  "modification_gate": {
+    "status": "BLOCK",
+    "checked_at": null,
+    "hard_blockers": [
+      "not_run"
+    ],
+    "score": 0,
+    "dimension_scores": {
+      "active_understanding": 0,
+      "question_sufficiency": 0,
+      "dependency_correction": 0,
+      "agent_autonomy": 0,
+      "research_selection": 0,
+      "schedule_actions": 0,
+      "page_consistency": 0,
+      "state_traceability": 0
+    },
+    "acceptance_cases": []
+  },
+  "source_ledger": [],
+  "evidence_records": [
+    {
+      "id": "evidence-route-fork",
+      "type": "user_confirmation",
+      "source": "current user request",
+      "result": "Two or more materially different endpoints remain: 判断一个产品是不是 Agent | 用 Python 开发 Agent",
+      "checked_at": "2026-08-12T04:04:43Z",
+      "confidence": 1.0
+    }
+  ]
+}

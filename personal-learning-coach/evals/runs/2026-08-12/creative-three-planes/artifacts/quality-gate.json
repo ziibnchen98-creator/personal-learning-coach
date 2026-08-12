@@ -1,0 +1,266 @@
+{
+  "node": "N13",
+  "status": "passed",
+  "updated_at": "2026-08-12T05:00:00Z",
+  "data": {
+    "status": "SHIP",
+    "checked_at": "2026-08-12T05:00:00Z",
+    "blockers": [],
+    "fixes": [],
+    "score": 95,
+    "dimension_scores": {
+      "needs_target": 95,
+      "baseline_diagnosis": 95,
+      "competency_model": 95,
+      "resource_research": 95,
+      "resource_fit_coverage": 95,
+      "route_sequencing": 95,
+      "tasks_mastery": 95,
+      "revision_update": 95,
+      "structured_delivery": 95,
+      "safety_privacy_rights": 95
+    },
+    "acceptance_cases": [
+      {
+        "id": "AC-01",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-02",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-03",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-04",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-05",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-06",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-07",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-08",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-09",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-10",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-11",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-12",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-13",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-14",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-15",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-16",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-17",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-18",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-19",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-20",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-21",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-22",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-23",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-24",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-25",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-26",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-27",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-28",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-29",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-30",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      }
+    ]
+  }
+}

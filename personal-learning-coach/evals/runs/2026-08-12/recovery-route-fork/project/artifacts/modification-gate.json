@@ -1,0 +1,24 @@
+{
+  "node": "N13",
+  "status": "not_started",
+  "updated_at": "2026-08-12T03:55:30Z",
+  "data": {
+    "status": "BLOCK",
+    "checked_at": null,
+    "hard_blockers": [
+      "not_run"
+    ],
+    "score": 0,
+    "dimension_scores": {
+      "active_understanding": 0,
+      "question_sufficiency": 0,
+      "dependency_correction": 0,
+      "agent_autonomy": 0,
+      "research_selection": 0,
+      "schedule_actions": 0,
+      "page_consistency": 0,
+      "state_traceability": 0
+    },
+    "acceptance_cases": []
+  }
+}

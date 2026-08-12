@@ -1,0 +1,85 @@
+{
+  "node": "N07",
+  "status": "passed",
+  "updated_at": "2026-08-12T08:30:00Z",
+  "data": [
+    {
+      "id": "research-open-web",
+      "channel": "open_web",
+      "query": "workplace difficult conversation negotiation preparation course role play",
+      "started_at": "2026-08-12T08:10:00Z",
+      "completed_at": "2026-08-12T08:11:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://online.umich.edu/courses/successful-negotiation-essential-strategies-and-skills/",
+        "https://www.pon.harvard.edu/daily/negotiation-skills-daily/negotiation-preparation-checklist/",
+        "https://ocw.mit.edu/courses/15-668-people-and-organizations-fall-2010/9d0d6443a6dbe7ee01c0cfad9b177006_MIT15_668F10_read14.pdf"
+      ],
+      "failure": null,
+      "skip_reason": null
+    },
+    {
+      "id": "research-course-umich",
+      "channel": "course_official",
+      "query": "University of Michigan Successful Negotiation syllabus prepare negotiate close perform evaluate",
+      "started_at": "2026-08-12T08:11:00Z",
+      "completed_at": "2026-08-12T08:13:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://online.umich.edu/courses/successful-negotiation-essential-strategies-and-skills/",
+        "https://www.coursera.org/learn/negotiation-skills"
+      ],
+      "failure": null,
+      "skip_reason": null
+    },
+    {
+      "id": "research-community-practice",
+      "channel": "community",
+      "query": "site:reddit.com/r/negotiation course recommendation real practice simulation",
+      "started_at": "2026-08-12T08:13:00Z",
+      "completed_at": "2026-08-12T08:14:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://www.reddit.com/r/negotiation/comments/1btw7lr/negotiations_course_recommendations/"
+      ],
+      "failure": null,
+      "skip_reason": null
+    },
+    {
+      "id": "research-youtube-official",
+      "channel": "youtube",
+      "query": "YouTube University of Michigan Successful Negotiation George Siedel BATNA workplace",
+      "started_at": "2026-08-12T08:14:00Z",
+      "completed_at": "2026-08-12T08:15:00Z",
+      "status": "failed",
+      "result_urls": [],
+      "failure": "No stable directly inspectable official YouTube result was returned; the authoritative Michigan Online transcripted short was inspected instead and YouTube was not treated as verified",
+      "skip_reason": null
+    },
+    {
+      "id": "research-practice-roleplay",
+      "channel": "practice",
+      "query": "MIT OpenCourseWare negotiation role-play ground rules practice reflection",
+      "started_at": "2026-08-12T08:15:00Z",
+      "completed_at": "2026-08-12T08:17:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://ocw.mit.edu/courses/15-668-people-and-organizations-fall-2010/9d0d6443a6dbe7ee01c0cfad9b177006_MIT15_668F10_read14.pdf",
+        "https://www.pon.harvard.edu/daily/negotiation-skills-daily/negotiation-preparation-checklist/"
+      ],
+      "failure": null,
+      "skip_reason": null
+    },
+    {
+      "id": "research-github-not-applicable",
+      "channel": "github",
+      "query": "not run for nontechnical workplace negotiation route",
+      "started_at": "2026-08-12T08:17:00Z",
+      "completed_at": "2026-08-12T08:17:00Z",
+      "status": "not_applicable",
+      "result_urls": [],
+      "failure": null,
+      "skip_reason": "This route teaches a live workplace conversation; software repositories do not improve the target capability or practice fidelity"
+    }
+  ]
+}

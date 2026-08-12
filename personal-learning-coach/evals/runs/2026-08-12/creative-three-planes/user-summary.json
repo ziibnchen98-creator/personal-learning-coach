@@ -1,0 +1,54 @@
+{
+  "project_id": "proj-portrait-three-planes",
+  "project_version": "1.0.0",
+  "summary_version": "1.0.0",
+  "status": "delivered",
+  "goal": "能在头像参考上识别正面、侧面和转折面，并用清晰线组解释它们的朝向",
+  "real_task": "在头像参考上识别并解释正面、侧面和转折面的朝向，再用二分明暗校验这些判断",
+  "assumptions": [
+    "学习者可访问公开网页并有纸笔或数位画布",
+    "无作品证据，起点保持not_demonstrated"
+  ],
+  "can_do": "六小时后能产出三视图头像大体面分析，并在两种单光源下用二分明暗发现明显的朝向错误。",
+  "capability_boundary": "仅覆盖大体面识别、视角变化和二分明暗诊断；不覆盖五大调、柔和渐变、反光组织或完成度写实头像。",
+  "total_hours": 6,
+  "weekly_hours": 3,
+  "estimated_weeks": 2,
+  "stages": [
+    {
+      "id": "stage-map-planes",
+      "title": "Map plane orientation",
+      "hours": 4,
+      "capability_result": "Can create and explain a viewpoint-sensitive three-plane portrait map."
+    },
+    {
+      "id": "stage-test-orientation",
+      "title": "Test with binary light families",
+      "hours": 2,
+      "capability_result": "Can detect major orientation errors under two declared light directions without five-tone rendering."
+    }
+  ],
+  "schedule_block_ids": [
+    "block-three-plane-map",
+    "block-binary-light-check"
+  ],
+  "main_resource_ids": [
+    "res-proko-light-form",
+    "res-rfa-planes"
+  ],
+  "gaps": [],
+  "conflicts": [],
+  "exclusions": [],
+  "user_skipped": [
+    "node-five-tones"
+  ],
+  "access_issues": [
+    "res-proko-paid-shading"
+  ],
+  "unverified_resources": [],
+  "risks": [
+    "risk-five-tone-skip",
+    "risk-resource-drift"
+  ],
+  "change_request_instructions": "若要修改，只说明目标、每周时间、参考资源或是否恢复五大调；系统应先做局部影响分析，再重算相关节点、阶段、课表、摘要和本页。"
+}

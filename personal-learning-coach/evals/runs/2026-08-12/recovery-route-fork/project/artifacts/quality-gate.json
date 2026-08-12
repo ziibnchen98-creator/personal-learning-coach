@@ -1,0 +1,30 @@
+{
+  "node": "N13",
+  "status": "not_started",
+  "updated_at": "2026-08-12T03:55:30Z",
+  "data": {
+    "status": "BLOCK",
+    "checked_at": null,
+    "blockers": [
+      {
+        "id": "B-18",
+        "reason": "Quality gate not run"
+      }
+    ],
+    "fixes": [],
+    "score": 0,
+    "dimension_scores": {
+      "needs_target": 0,
+      "baseline_diagnosis": 0,
+      "competency_model": 0,
+      "resource_research": 0,
+      "resource_fit_coverage": 0,
+      "route_sequencing": 0,
+      "tasks_mastery": 0,
+      "revision_update": 0,
+      "structured_delivery": 0,
+      "safety_privacy_rights": 0
+    },
+    "acceptance_cases": []
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "node": "N08",
+  "status": "passed",
+  "updated_at": "2026-08-12T08:30:00Z",
+  "data": [
+    {
+      "id": "res-umich-course",
+      "title": "Successful Negotiation: Essential Strategies and Skills",
+      "url": "https://online.umich.edu/courses/successful-negotiation-essential-strategies-and-skills/",
+      "source_type": "university course",
+      "content_kind": "course",
+      "resource_role": "backbone",
+      "author": "University of Michigan / George Siedel",
+      "published_at": null,
+      "checked_at": "2026-08-12T08:30:00Z",
+      "access_status": "login_required",
+      "access_constraints": [
+        "Full syllabus and course activities require enrollment on Coursera or edX",
+        "Audit and certificate options may vary"
+      ],
+      "cost": "Audit availability and certificate pricing can vary",
+      "language": [
+        "en"
+      ],
+      "license": "Link and original summary only; publisher terms apply",
+      "usage_scope": "link",
+      "verification_status": "verified",
+      "coverage_node_ids": [
+        "node-preparation",
+        "node-conversation",
+        "node-followthrough"
+      ],
+      "source_ledger_ids": [
+        "source-umich-course"
+      ],
+      "research_run_ids": [
+        "research-open-web",
+        "research-course-umich"
+      ],
+      "inspection_evidence_ids": [
+        "inspection-umich-overview",
+        "inspection-coursera-sequence"
+      ],
+      "total_duration_hours": null,
+      "selected_duration_hours": 2.5,
+      "prerequisites": [],
+      "applicable_version": "checked 2026-08-12",
+      "subtitle_status": "available",
+      "impact_level": "high",
+      "risk_ids": [
+        "risk-course-access"
+      ],
+      "status": "selected",
+      "fallback_ids": [
+        "res-umich-short",
+        "res-pon-checklist"
+      ],
+      "selection_reason": "Verified four-step backbone matches prepare, negotiate, close, and evaluate; only meeting-relevant units are scheduled",
+      "rejection_reason": null
+    },
+    {
+      "id": "res-pon-checklist",
+      "title": "A Negotiation Preparation Checklist",
+      "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/negotiation-preparation-checklist/",
+      "source_type": "university negotiation-program article",
+      "content_kind": "article",
+      "resource_role": "supplement",
+      "author": "Program on Negotiation at Harvard Law School",
+      "published_at": null,
+      "checked_at": "2026-08-12T08:30:00Z",
+      "access_status": "accessible",
+      "access_constraints": [],
+      "cost": 0,
+      "language": [
+        "en"
+      ],
+      "license": "Link and original summary only; publisher terms apply",
+      "usage_scope": "link",
+      "verification_status": "verified",
+      "coverage_node_ids": [
+        "node-preparation"
+      ],
+      "source_ledger_ids": [
+        "source-pon-checklist"
+      ],
+      "research_run_ids": [
+        "research-open-web",
+        "research-practice-roleplay"
+      ],
+      "inspection_evidence_ids": [
+        "inspection-pon-checklist"
+      ],
+      "total_duration_hours": 0.5,
+      "selected_duration_hours": 0.5,
+      "prerequisites": [],
+      "applicable_version": "checked 2026-08-12",
+      "subtitle_status": "not_applicable",
+      "impact_level": "medium",
+      "risk_ids": [],
+      "status": "selected",
+      "fallback_ids": [],
+      "selection_reason": "Provides a focused preparation worksheet when the full course unit is too broad for the deadline",
+      "rejection_reason": null
+    },
+    {
+      "id": "res-mit-roleplay",
+      "title": "Negotiation Simulation Ground Rules",
+      "url": "https://ocw.mit.edu/courses/15-668-people-and-organizations-fall-2010/9d0d6443a6dbe7ee01c0cfad9b177006_MIT15_668F10_read14.pdf",
+      "source_type": "university open course exercise",
+      "content_kind": "practice",
+      "resource_role": "practice",
+      "author": "MIT OpenCourseWare",
+      "published_at": null,
+      "checked_at": "2026-08-12T08:30:00Z",
+      "access_status": "accessible",
+      "access_constraints": [],
+      "cost": 0,
+      "language": [
+        "en"
+      ],
+      "license": "Link and original summary only; publisher terms apply",
+      "usage_scope": "link",
+      "verification_status": "verified",
+      "coverage_node_ids": [
+        "node-conversation",
+        "node-followthrough"
+      ],
+      "source_ledger_ids": [
+        "source-mit-roleplay"
+      ],
+      "research_run_ids": [
+        "research-open-web",
+        "research-practice-roleplay"
+      ],
+      "inspection_evidence_ids": [
+        "inspection-mit-roleplay"
+      ],
+      "total_duration_hours": 0.5,
+      "selected_duration_hours": 0.5,
+      "prerequisites": [],
+      "applicable_version": "checked 2026-08-12",
+      "subtitle_status": "not_applicable",
+      "impact_level": "medium",
+      "risk_ids": [],
+      "status": "selected",
+      "fallback_ids": [],
+      "selection_reason": "Supplies explicit role-play ground rules so practice and debrief are treated as evidence rather than acting",
+      "rejection_reason": null
+    },
+    {
+      "id": "res-umich-short",
+      "title": "Using Power in Negotiations",
+      "url": "https://online.umich.edu/collections/career-kickoff/short/using-power-in-negotiations/",
+      "source_type": "university-hosted short video with transcript",
+      "content_kind": "video",
+      "resource_role": "fallback",
+      "author": "University of Michigan / George Siedel",
+      "published_at": null,
+      "checked_at": "2026-08-12T08:30:00Z",
+      "access_status": "accessible",
+      "access_constraints": [],
+      "cost": 0,
+      "language": [
+        "en"
+      ],
+      "license": "Link and original summary only; publisher terms apply",
+      "usage_scope": "link",
+      "verification_status": "verified",
+      "coverage_node_ids": [],
+      "source_ledger_ids": [
+        "source-umich-short"
+      ],
+      "research_run_ids": [
+        "research-open-web",
+        "research-youtube-official"
+      ],
+      "inspection_evidence_ids": [
+        "inspection-umich-short"
+      ],
+      "total_duration_hours": 0.26,
+      "selected_duration_hours": null,
+      "prerequisites": [],
+      "applicable_version": "checked 2026-08-12",
+      "subtitle_status": "available",
+      "impact_level": "low",
+      "risk_ids": [],
+      "status": "fallback",
+      "fallback_ids": [],
+      "selection_reason": "Accessible fallback explains information, questions, listening, and BATNA when course enrollment blocks access",
+      "rejection_reason": null
+    },
+    {
+      "id": "res-reddit-course-thread",
+      "title": "Negotiations course recommendations thread",
+      "url": "https://www.reddit.com/r/negotiation/comments/1btw7lr/negotiations_course_recommendations/",
+      "source_type": "community discussion",
+      "content_kind": "community",
+      "resource_role": "rejected",
+      "author": "r/negotiation contributors",
+      "published_at": null,
+      "checked_at": "2026-08-12T08:30:00Z",
+      "access_status": "accessible",
+      "access_constraints": [],
+      "cost": 0,
+      "language": [
+        "en"
+      ],
+      "license": "Link and original summary only; publisher terms apply",
+      "usage_scope": "link",
+      "verification_status": "verified",
+      "coverage_node_ids": [],
+      "source_ledger_ids": [
+        "source-reddit-thread"
+      ],
+      "research_run_ids": [
+        "research-community-practice"
+      ],
+      "inspection_evidence_ids": [
+        "inspection-reddit-thread"
+      ],
+      "total_duration_hours": null,
+      "selected_duration_hours": null,
+      "prerequisites": [],
+      "applicable_version": "checked 2026-08-12",
+      "subtitle_status": "not_applicable",
+      "impact_level": "low",
+      "risk_ids": [],
+      "status": "rejected",
+      "fallback_ids": [],
+      "selection_reason": "Discovery only; used to notice the demand for practice-heavy learning",
+      "rejection_reason": "Recommendations are anecdotal, commercially mixed, and not independently sufficient for selection"
+    }
+  ]
+}

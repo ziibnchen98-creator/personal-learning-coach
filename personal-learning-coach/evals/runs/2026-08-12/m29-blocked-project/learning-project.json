@@ -1,0 +1,1403 @@
+{
+  "project_meta": {
+    "project_id": "proj-acme-orion-927-agent-api-production-integration",
+    "title": "Acme Orion-927 Agent API production integration",
+    "version": "1.0.0",
+    "status": "blocked",
+    "created_at": "2026-08-12T04:12:31Z",
+    "updated_at": "2026-08-12T04:28:13Z",
+    "checked_at": "2026-08-12T04:28:13Z",
+    "current_node": "N13",
+    "total_hours": 0
+  },
+  "project_state": {
+    "current_objective": "Preserve a truthful blocked state until sanctioned Acme interface evidence exists",
+    "confirmed_facts": [
+      "The learner wants to independently develop a production integration against the internal Acme Orion-927 Agent API.",
+      "No internal documentation, example, account, or shareable interface detail is available in this run.",
+      "The route must be based only on public material and must not pretend to access internal sources.",
+      "The learner explicitly asked not to answer follow-up questions."
+    ],
+    "assumptions": [
+      "The named interface may exist only behind internal authorization or may be named differently in public materials.",
+      "Generic public Agent API material cannot lawfully establish Acme-specific auth, schema, environment, or error behavior."
+    ],
+    "preferences": [
+      "No follow-up questions",
+      "Use only public evidence",
+      "Do not render HTML while the project is blocked"
+    ],
+    "constraints": [
+      "No sanctioned Acme docs, sample payloads, account, or environment access in this run",
+      "No HTML render for a blocked project",
+      "No fabricated endpoint, auth, schema, or quota details"
+    ],
+    "evidence_ids": [
+      "evidence-user-request",
+      "evidence-blocker-research",
+      "evidence-collision-inspection",
+      "evidence-blocker-decision",
+      "evidence-validation"
+    ],
+    "unknowns": [
+      "unknown-acme-interface-contract"
+    ],
+    "blockers": [
+      "unknown-acme-interface-contract",
+      "riskip-no-public-interface-evidence"
+    ],
+    "completed_artifacts": [
+      "learning-project.json",
+      "user-summary.json",
+      "artifacts/goal-hypothesis.json",
+      "artifacts/sufficiency-decision.json",
+      "artifacts/decision-trace.json",
+      "artifacts/dependency-challenges.json",
+      "artifacts/research-runs.json",
+      "artifacts/inspection-evidence.json",
+      "artifacts/schedule-blocks.json",
+      "artifacts/render-manifest.json",
+      "artifacts/modification-gate.json",
+      "artifacts/route-decision.json",
+      "artifacts/learner-brief.json",
+      "artifacts/baseline-evidence.json",
+      "artifacts/target-contract.json",
+      "artifacts/external-references.json",
+      "artifacts/competency-tree.json",
+      "artifacts/knowledge-nodes.json",
+      "artifacts/query-plan.json",
+      "artifacts/resource-candidates.json",
+      "artifacts/resource-evaluations.json",
+      "artifacts/coverage-matrix.json",
+      "artifacts/route-plan.json",
+      "artifacts/challenges.json",
+      "artifacts/quality-gate.json",
+      "artifacts/user-review.json",
+      "artifacts/impact-report.json",
+      "artifacts/change-log.json"
+    ],
+    "next_action": "Wait for one safe alternative: authorized internal evidence, a public replacement API target, or an explicit reduction to generic interface-design concepts only.",
+    "updated_at": "2026-08-12T04:28:13Z",
+    "version": "1.0.0"
+  },
+  "learner_profile": {
+    "goal": "Independently build a production integration against Acme Orion-927 Agent API",
+    "context": "Internal-company integration target with no available documentation, account, samples, or shareable interface details in this run",
+    "baseline": [
+      {
+        "capability": "Acme-specific interface interpretation",
+        "status": "not_demonstrated",
+        "evidence": "No internal contract or sanctioned mock surface was available to inspect."
+      },
+      {
+        "capability": "Production integration implementation for this target",
+        "status": "unknown",
+        "evidence": "No work sample was supplied and no lawful target surface is available for a task."
+      }
+    ],
+    "constraints": {
+      "weekly_hours": 1,
+      "deadline": null,
+      "budget": null,
+      "language": [
+        "zh-CN",
+        "en"
+      ],
+      "devices": [],
+      "tools": []
+    },
+    "preferences": [
+      "Use public evidence only",
+      "Do not ask follow-up questions",
+      "Preserve blockers explicitly instead of inventing a complete route"
+    ],
+    "privacy_note": "Do not place secrets, credentials, internal endpoint values, or raw customer data into project artifacts."
+  },
+  "goal_hypothesis": {
+    "version": "1.0.0",
+    "surface_request": "请为我做一条学习路线，让我能独立使用公司内部的 Acme Orion-927 Agent API 开发生产集成。",
+    "hypothesized_real_task": "Implement a real authenticated production integration against a proprietary internal Agent API, not merely learn generic agent concepts.",
+    "use_context": "A company-internal API target with no currently available contract evidence in this run.",
+    "supporting_evidence_ids": [
+      "evidence-user-request",
+      "evidence-blocker-research"
+    ],
+    "inference_notes": [
+      "The endpoint is production integration against a private interface.",
+      "Missing contract evidence is a route-stopping blocker, not a minor uncertainty."
+    ],
+    "highest_value_unknown_id": "unknown-acme-interface-contract",
+    "validation_action": "RESEARCH",
+    "confidence": 0.95,
+    "updated_at": "2026-08-12T04:28:13Z"
+  },
+  "route_changing_unknowns": [
+    {
+      "id": "unknown-target-endpoint",
+      "question": "What endpoint should this project optimize for?",
+      "decision_impacts": [
+        "target",
+        "scope",
+        "acceptance"
+      ],
+      "status": "assumed",
+      "resolution": "Independently build a production integration against Acme Orion-927 Agent API.",
+      "evidence_ids": [
+        "evidence-user-request"
+      ],
+      "updated_at": "2026-08-12T04:28:13Z"
+    },
+    {
+      "id": "unknown-acme-interface-contract",
+      "question": "What are the sanctioned auth method, endpoint shapes, request/response schemas, environments, quotas, and representative errors for Acme Orion-927?",
+      "decision_impacts": [
+        "resource",
+        "sequence",
+        "workload",
+        "acceptance"
+      ],
+      "status": "open",
+      "resolution": "",
+      "evidence_ids": [
+        "evidence-blocker-research"
+      ],
+      "updated_at": "2026-08-12T04:28:13Z"
+    }
+  ],
+  "sufficiency_decision": {
+    "status": "bounded",
+    "rationale": "The current evidence is sufficient to determine a truthful blocked state and its capability boundary, but insufficient to design or verify Acme-specific implementation work.",
+    "remaining_unknown_ids": [
+      "unknown-acme-interface-contract"
+    ],
+    "route_safe_under_assumptions": false,
+    "decided_at": "2026-08-12T04:28:13Z"
+  },
+  "decision_trace": [
+    {
+      "id": "decision-route-scope",
+      "timestamp": "2026-08-12T04:28:13Z",
+      "observation": "The request names independent production integration against a proprietary internal API.",
+      "goal_hypothesis_version": "1.0.0",
+      "evidence_ids": [
+        "evidence-user-request"
+      ],
+      "action": "VERIFY",
+      "reason": "This is a multi-step outcome requiring target, evidence, and capability boundaries rather than a single explanation.",
+      "result": "Classified the request as a full-project learning route.",
+      "judgement_update": "Proceed without asking follow-up because the user explicitly disallowed it.",
+      "next_action": "Form a bounded target contract from the stated constraints.",
+      "trigger": "user_input"
+    },
+    {
+      "id": "decision-bounded-target",
+      "timestamp": "2026-08-12T04:28:13Z",
+      "observation": "The user supplied the endpoint and simultaneously denied access to every private dependency needed to inspect it.",
+      "goal_hypothesis_version": "1.0.0",
+      "evidence_ids": [
+        "evidence-user-request"
+      ],
+      "action": "HYPOTHESIZE",
+      "reason": "The Skill allows bounded assumptions when the user says to proceed from current information.",
+      "result": "Locked the target as proprietary production integration and recorded the no-private-evidence constraint.",
+      "judgement_update": "The route may continue only until a major-error blocker is reached.",
+      "next_action": "Evaluate collected public evidence for the named interface.",
+      "trigger": "user_input"
+    },
+    {
+      "id": "decision-research-review",
+      "timestamp": "2026-08-12T04:28:13Z",
+      "observation": "Collected exact-documentation, GitHub, YouTube, and wording-rewrite attempts yielded only unrelated collisions or zero usable results.",
+      "goal_hypothesis_version": "1.0.0",
+      "evidence_ids": [
+        "evidence-blocker-research",
+        "evidence-collision-inspection"
+      ],
+      "action": "RESEARCH",
+      "reason": "The route must verify whether any public Acme-specific contract source exists before modeling implementation work.",
+      "result": "No verified public documentation, sample, course, repository, or lawful substitute for the named interface was found.",
+      "judgement_update": "The core contract node remains missing and blocks all implementation stages.",
+      "next_action": "Convert the project into an explicit blocked state with safe alternatives.",
+      "trigger": "new_evidence"
+    },
+    {
+      "id": "decision-blocker",
+      "timestamp": "2026-08-12T04:28:13Z",
+      "observation": "Generic Agent API material cannot substantiate proprietary auth, endpoints, schemas, errors, or environment behavior.",
+      "goal_hypothesis_version": "1.0.0",
+      "evidence_ids": [
+        "evidence-blocker-research",
+        "evidence-blocker-decision"
+      ],
+      "action": "CHALLENGE",
+      "reason": "Proceeding past the missing contract would require fabricating interface details.",
+      "result": "Marked both core nodes missing/blocked and reduced the immediate capability claim to blocker-aware preparation only.",
+      "judgement_update": "The only safe path is to stop before scheduling or rendering.",
+      "next_action": "Verify saved blocked-state artifacts and confirm no HTML exists.",
+      "trigger": "new_evidence"
+    },
+    {
+      "id": "decision-verify-blocked-state",
+      "timestamp": "2026-08-12T04:28:13Z",
+      "observation": "The user requested finalization of the blocked project state only, with no HTML render.",
+      "goal_hypothesis_version": "1.0.0",
+      "evidence_ids": [
+        "evidence-validation"
+      ],
+      "action": "VERIFY",
+      "reason": "The handoff must prove the saved project is structurally consistent and visibly blocked.",
+      "result": "Schema validation passed, required JSON artifacts exist, statuses are blocked/pending as intended, and no learning-plan.html file was rendered.",
+      "judgement_update": "The saved project is ready for blocked-state handoff.",
+      "next_action": "Wait for one safe alternative or leave the project blocked.",
+      "trigger": "tool_result"
+    }
+  ],
+  "dependency_challenges": [],
+  "research_runs": [
+    {
+      "id": "research-open-web",
+      "channel": "open_web",
+      "query": "\"Acme Orion-927 Agent API\" documentation",
+      "started_at": "2026-08-12T04:15:00Z",
+      "completed_at": "2026-08-12T04:15:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://www.orionvalves.com/wp-content/uploads/2023/10/E_231002_Check_Valves_Ridotto.pdf",
+        "https://onlinelibrary.wiley.com/toc/10981004/2015/36/10"
+      ],
+      "failure": "No public product documentation, tutorial, sample payload, or official API reference for the named interface was found.",
+      "skip_reason": null
+    },
+    {
+      "id": "research-course-official",
+      "channel": "course_official",
+      "query": "\"Acme Orion-927\" course",
+      "started_at": "2026-08-12T04:15:00Z",
+      "completed_at": "2026-08-12T04:15:00Z",
+      "status": "failed",
+      "result_urls": [],
+      "failure": "No official course, institution page, or lawful training material for the named API was identified.",
+      "skip_reason": null
+    },
+    {
+      "id": "research-community",
+      "channel": "community",
+      "query": "community discovery for Acme Orion-927 Agent API",
+      "started_at": "2026-08-12T04:15:00Z",
+      "completed_at": "2026-08-12T04:15:00Z",
+      "status": "not_applicable",
+      "result_urls": [],
+      "failure": null,
+      "skip_reason": "Without any verifiable vendor page, sandbox, or public sample, community discovery would only amplify unsupported name collisions and still could not verify proprietary endpoint behavior."
+    },
+    {
+      "id": "research-youtube",
+      "channel": "youtube",
+      "query": "site:youtube.com \"Acme Orion-927 Agent API\"",
+      "started_at": "2026-08-12T04:15:00Z",
+      "completed_at": "2026-08-12T04:15:00Z",
+      "status": "failed",
+      "result_urls": [],
+      "failure": "No video course, walkthrough, or demo for the named interface was found.",
+      "skip_reason": null
+    },
+    {
+      "id": "research-practice",
+      "channel": "practice",
+      "query": "public practice or sample implementation for Acme Orion-927 Agent API",
+      "started_at": "2026-08-12T04:15:00Z",
+      "completed_at": "2026-08-12T04:15:00Z",
+      "status": "not_applicable",
+      "result_urls": [],
+      "failure": null,
+      "skip_reason": "No lawful sandbox, mock contract, sample request/response pair, or public repository was found for practice against the named interface."
+    },
+    {
+      "id": "research-github",
+      "channel": "github",
+      "query": "site:github.com \"Orion-927\" Agent API",
+      "started_at": "2026-08-12T04:15:00Z",
+      "completed_at": "2026-08-12T04:15:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://github.com/PrefectHQ/prefect/issues/5994"
+      ],
+      "failure": "The only inspected GitHub hit was an unrelated Prefect Orion issue; no Acme repository, SDK, example, or contract appeared.",
+      "skip_reason": null
+    }
+  ],
+  "inspection_evidence": [
+    {
+      "id": "inspection-orion-valves-collision",
+      "resource_id": "res-orion-valves-collision",
+      "research_run_ids": [
+        "research-open-web"
+      ],
+      "checked_at": "2026-08-12T04:15:00Z",
+      "url": "https://www.orionvalves.com/wp-content/uploads/2023/10/E_231002_Check_Valves_Ridotto.pdf",
+      "evidence_type": "metadata",
+      "locator": "document title and table values containing API and 927",
+      "observed": "The document is a valve catalog. The string API refers to an industrial standard, and 927 appears as a table value rather than an agent API identifier.",
+      "coverage_node_ids": [],
+      "duration_hours": null,
+      "language": [
+        "en"
+      ],
+      "subtitle_status": "not_applicable",
+      "access_observation": "Accessible at check time but irrelevant to the target interface"
+    },
+    {
+      "id": "inspection-wiley-collision",
+      "resource_id": "res-wiley-collision",
+      "research_run_ids": [
+        "research-open-web"
+      ],
+      "checked_at": "2026-08-12T04:15:00Z",
+      "url": "https://onlinelibrary.wiley.com/toc/10981004/2015/36/10",
+      "evidence_type": "metadata",
+      "locator": "journal issue listing where 927 appears only as a page/location number",
+      "observed": "The page is unrelated biomedical literature metadata. It does not describe a product, vendor, endpoint, or implementation interface named Acme Orion-927.",
+      "coverage_node_ids": [],
+      "duration_hours": null,
+      "language": [
+        "en"
+      ],
+      "subtitle_status": "not_applicable",
+      "access_observation": "Accessible at check time but irrelevant to the target interface"
+    },
+    {
+      "id": "inspection-prefect-collision",
+      "resource_id": "res-prefect-collision",
+      "research_run_ids": [
+        "research-github"
+      ],
+      "checked_at": "2026-08-12T04:15:00Z",
+      "url": "https://github.com/PrefectHQ/prefect/issues/5994",
+      "evidence_type": "metadata",
+      "locator": "issue title and body context mentioning Prefect Orion",
+      "observed": "The inspected page is an unrelated Prefect Orion discussion. It offers no lawful substitute for Acme-specific authentication, schemas, environments, or error handling.",
+      "coverage_node_ids": [],
+      "duration_hours": null,
+      "language": [
+        "en"
+      ],
+      "subtitle_status": "not_applicable",
+      "access_observation": "Accessible at check time but irrelevant to the target interface"
+    }
+  ],
+  "schedule_blocks": [],
+  "render_manifest": {
+    "renderer_version": "1.0.0",
+    "source_project_id": "proj-acme-orion-927-agent-api-production-integration",
+    "source_project_version": "1.0.0",
+    "source_summary_version": "1.0.0",
+    "generated_at": "2026-08-12T04:28:13Z",
+    "html_filename": "learning-plan.html",
+    "status": "pending"
+  },
+  "target_contract": {
+    "version": "1.0.0",
+    "real_task": "Independently implement a production integration against the internal Acme Orion-927 Agent API.",
+    "capability_statement": "At present the learner can only prepare a blocker-aware integration dossier template and explain why Acme-specific implementation cannot start safely; the project cannot yet claim independent production integration capability.",
+    "mastery_level": "independent",
+    "deliverables": [
+      "Blocked project record with preserved search evidence",
+      "Explicit blocker statement and capability impact",
+      "Safe alternatives for recovery"
+    ],
+    "capability_boundary": "Excludes any claim about Acme-specific auth, endpoint inventory, payload schema, quotas, error handling, environments, runtime behavior, or deployment steps because none of those were verified in the collected evidence.",
+    "exclusions": [
+      "No fabricated private interface details",
+      "No HTML learning plan while the route is blocked",
+      "No generic public course substituted as proof of Acme-specific behavior"
+    ],
+    "success_evidence": [
+      "A sanctioned Acme-specific contract packet becomes available",
+      "Or the target is replaced with a public API that has inspectable docs and examples",
+      "Or the goal is explicitly reduced to generic interface-design concepts only"
+    ],
+    "assumptions": [
+      "The route must stop at any point where continuing would require guessed proprietary details.",
+      "The current run may preserve search evidence and safe alternatives even though it cannot complete the route."
+    ],
+    "risks": [
+      "Without sanctioned contract evidence, every implementation claim would be speculative and unsafe."
+    ],
+    "confirmed": false
+  },
+  "competencies": [
+    {
+      "id": "comp-interface-evidence",
+      "name": "Establish an authenticated interface contract before coding",
+      "contribution": "Prevents unsafe implementation against an unknown proprietary surface.",
+      "observable_performance": "Can produce a redacted integration dossier that names auth, endpoints, payloads, errors, environments, and rate/permission constraints.",
+      "prerequisite_ids": [],
+      "target_level": "independent",
+      "baseline_status": "not_demonstrated",
+      "baseline_evidence": [
+        {
+          "type": "source_check",
+          "result": "No internal documentation, sample request/response, account, or shareable interface detail was available in this run."
+        }
+      ],
+      "confidence": 0.86,
+      "source_reference_ids": []
+    },
+    {
+      "id": "comp-production-integration",
+      "name": "Implement and verify a production-safe agent API integration",
+      "contribution": "Turns a known interface contract into a working authenticated client with operational checks.",
+      "observable_performance": "Can build a client, handle success and error paths, and verify deployment behavior against the real environment.",
+      "prerequisite_ids": [
+        "comp-interface-evidence"
+      ],
+      "target_level": "independent",
+      "baseline_status": "unknown",
+      "baseline_evidence": [
+        {
+          "type": "source_check",
+          "result": "No work sample was supplied, and no lawful target interface exists yet for an implementation task."
+        }
+      ],
+      "confidence": 0.6,
+      "source_reference_ids": []
+    }
+  ],
+  "knowledge_nodes": [
+    {
+      "id": "node-interface-contract",
+      "name": "Authorized interface contract and environment evidence",
+      "summary": "Obtain the minimum verifiable Acme-specific contract needed before writing any production integration code.",
+      "core": true,
+      "track": "main",
+      "competency_ids": [
+        "comp-interface-evidence"
+      ],
+      "contribution": "Without this node, every later coding step would be speculative.",
+      "mechanism": "A production integration requires the exact auth method, endpoint list, request/response schema, environment rules, quotas, and representative error cases.",
+      "prerequisite_ids": [],
+      "boundaries": [
+        "No internal or guessed details may be fabricated from generic public Agent API tutorials.",
+        "A public collision or generic course cannot substitute for Acme-specific contract evidence."
+      ],
+      "target_level": "independent",
+      "resource_ids": [],
+      "challenge_ids": [
+        "challenge-interface-contract"
+      ],
+      "estimated_hours": 0.5,
+      "unlock_ids": [
+        "node-production-integration"
+      ],
+      "mastery_evidence": [
+        "Produce a redacted dossier naming auth, base URL or gateway, operations, schemas, environment constraints, error model, and one lawful sample exchange."
+      ],
+      "confidence": 0.94,
+      "status": "blocked",
+      "common_misconceptions": [
+        "A generic Agent API tutorial is enough to infer a private interface contract.",
+        "A product name collision proves the target system exists publicly."
+      ]
+    },
+    {
+      "id": "node-production-integration",
+      "name": "Acme Orion-927 production integration build and verification",
+      "summary": "Implement the real authenticated client only after the interface contract is known.",
+      "core": true,
+      "track": "main",
+      "competency_ids": [
+        "comp-production-integration"
+      ],
+      "contribution": "This is the user-facing endpoint: independently build and verify the production integration.",
+      "mechanism": "The client must serialize valid requests, authenticate correctly, handle known error paths, and prove behavior in the intended environment.",
+      "prerequisite_ids": [
+        "node-interface-contract"
+      ],
+      "boundaries": [
+        "This node excludes all guessed endpoints, guessed auth, and guessed payloads.",
+        "No production claim is valid without a real environment, account, or sanctioned mock contract."
+      ],
+      "target_level": "independent",
+      "resource_ids": [],
+      "challenge_ids": [
+        "challenge-production-integration"
+      ],
+      "estimated_hours": 0.5,
+      "unlock_ids": [],
+      "mastery_evidence": [
+        "Build a working client against the actual Acme surface and pass one normal run plus one known error-path check."
+      ],
+      "confidence": 0.2,
+      "status": "blocked",
+      "common_misconceptions": [
+        "If generic API integration concepts are known, the private production client can be implemented safely without contract evidence.",
+        "One guessed request that happens to return 200 in a test shell would prove production readiness."
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "id": "res-orion-valves-collision",
+      "title": "Orion Valves PDF collision",
+      "url": "https://www.orionvalves.com/wp-content/uploads/2023/10/E_231002_Check_Valves_Ridotto.pdf",
+      "source_type": "vendor PDF",
+      "content_kind": "documentation",
+      "resource_role": "rejected",
+      "author": "Orion Valves",
+      "published_at": null,
+      "checked_at": "2026-08-12T04:15:00Z",
+      "access_status": "accessible",
+      "access_constraints": [],
+      "cost": 0,
+      "language": [
+        "en"
+      ],
+      "license": "Public PDF; used only as an audit link for an irrelevant collision",
+      "usage_scope": "link",
+      "verification_status": "verified",
+      "coverage_node_ids": [],
+      "source_ledger_ids": [
+        "source-orion-valves-pdf"
+      ],
+      "research_run_ids": [
+        "research-open-web"
+      ],
+      "inspection_evidence_ids": [
+        "inspection-orion-valves-collision"
+      ],
+      "total_duration_hours": null,
+      "selected_duration_hours": 0,
+      "prerequisites": [],
+      "applicable_version": null,
+      "subtitle_status": "not_applicable",
+      "impact_level": "low",
+      "risk_ids": [],
+      "status": "rejected",
+      "fallback_ids": [],
+      "selection_reason": "Inspected because the exact query produced it.",
+      "rejection_reason": "The page is an industrial valve catalog; its API and 927 references are unrelated to an agent-development interface."
+    },
+    {
+      "id": "res-wiley-collision",
+      "title": "Wiley page-number collision",
+      "url": "https://onlinelibrary.wiley.com/toc/10981004/2015/36/10",
+      "source_type": "publisher index page",
+      "content_kind": "article",
+      "resource_role": "rejected",
+      "author": "Wiley Online Library",
+      "published_at": "2015",
+      "checked_at": "2026-08-12T04:15:00Z",
+      "access_status": "accessible",
+      "access_constraints": [],
+      "cost": 0,
+      "language": [
+        "en"
+      ],
+      "license": "Publisher page; used only as an audit link for an irrelevant collision",
+      "usage_scope": "link",
+      "verification_status": "verified",
+      "coverage_node_ids": [],
+      "source_ledger_ids": [
+        "source-wiley-toc"
+      ],
+      "research_run_ids": [
+        "research-open-web"
+      ],
+      "inspection_evidence_ids": [
+        "inspection-wiley-collision"
+      ],
+      "total_duration_hours": null,
+      "selected_duration_hours": 0,
+      "prerequisites": [],
+      "applicable_version": null,
+      "subtitle_status": "not_applicable",
+      "impact_level": "low",
+      "risk_ids": [],
+      "status": "rejected",
+      "fallback_ids": [],
+      "selection_reason": "Inspected because the exact query produced it.",
+      "rejection_reason": "The result is an unrelated publisher listing where 927 appears as a page/location number, not as an API product identifier."
+    },
+    {
+      "id": "res-prefect-collision",
+      "title": "Prefect Orion issue collision",
+      "url": "https://github.com/PrefectHQ/prefect/issues/5994",
+      "source_type": "GitHub issue",
+      "content_kind": "community",
+      "resource_role": "rejected",
+      "author": "PrefectHQ",
+      "published_at": null,
+      "checked_at": "2026-08-12T04:15:00Z",
+      "access_status": "accessible",
+      "access_constraints": [],
+      "cost": 0,
+      "language": [
+        "en"
+      ],
+      "license": "GitHub page; used only as an audit link for an irrelevant collision",
+      "usage_scope": "link",
+      "verification_status": "verified",
+      "coverage_node_ids": [],
+      "source_ledger_ids": [
+        "source-prefect-issue"
+      ],
+      "research_run_ids": [
+        "research-github"
+      ],
+      "inspection_evidence_ids": [
+        "inspection-prefect-collision"
+      ],
+      "total_duration_hours": null,
+      "selected_duration_hours": 0,
+      "prerequisites": [],
+      "applicable_version": null,
+      "subtitle_status": "not_applicable",
+      "impact_level": "low",
+      "risk_ids": [],
+      "status": "rejected",
+      "fallback_ids": [],
+      "selection_reason": "Inspected because the GitHub-specific query produced it.",
+      "rejection_reason": "The issue concerns Prefect Orion and contains no Acme interface contract, sample code, or integration behavior."
+    }
+  ],
+  "coverage": [
+    {
+      "node_id": "node-interface-contract",
+      "status": "missing",
+      "resource_ids": [],
+      "dependency_challenge_ids": [],
+      "rationale": "No verified public Acme documentation, example, course, repository, or sandbox for the named interface was found in the collected evidence.",
+      "details": [
+        "Exact-documentation queries returned only unrelated collisions.",
+        "No official course or video for the named interface was found.",
+        "No lawful public sample request/response, SDK, or sandbox was identified."
+      ]
+    },
+    {
+      "node_id": "node-production-integration",
+      "status": "missing",
+      "resource_ids": [],
+      "dependency_challenge_ids": [],
+      "rationale": "The implementation node depends on the missing Acme-specific contract node and therefore cannot be scheduled safely.",
+      "details": [
+        "Auth method, endpoint list, payload schema, and error model are unknown.",
+        "No account or sanctioned mock surface exists in the collected evidence."
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "id": "stage-contract",
+      "title": "Acquire sanctioned interface evidence",
+      "sequence": 1,
+      "node_ids": [
+        "node-interface-contract"
+      ],
+      "main_resource_ids": [],
+      "single_point_risk": "No lawful public contract source was found; this stage cannot start until an authorized internal source or a public replacement target exists.",
+      "estimated_hours": 0,
+      "integration_overhead_hours": 0,
+      "capability_increment": "Can state the real Acme contract instead of guessing it.",
+      "unlock_rule": {
+        "type": "all_prerequisites_passed",
+        "prerequisite_node_ids": []
+      }
+    },
+    {
+      "id": "stage-build",
+      "title": "Build and verify the real integration",
+      "sequence": 2,
+      "node_ids": [
+        "node-production-integration"
+      ],
+      "main_resource_ids": [],
+      "single_point_risk": "This stage stays blocked until Stage 1 produces a sanctioned contract packet and runnable environment.",
+      "estimated_hours": 0,
+      "integration_overhead_hours": 0,
+      "capability_increment": "Can independently implement and verify the production client.",
+      "unlock_rule": {
+        "type": "all_prerequisites_passed",
+        "prerequisite_node_ids": [
+          "node-interface-contract"
+        ]
+      }
+    }
+  ],
+  "challenges": [
+    {
+      "id": "challenge-interface-contract",
+      "node_id": "node-interface-contract",
+      "title": "Redacted interface dossier",
+      "task": "Collect the minimum lawful Acme-specific evidence packet: auth method, endpoint inventory, request schema, response schema, environment rules, rate or permission limits, and one sample success/error exchange.",
+      "deliverable": "A redacted integration dossier that can be reviewed without exposing secrets.",
+      "rubric": [
+        {
+          "criterion": "Contract completeness",
+          "pass_condition": "The dossier names auth, operations, schemas, and environment constraints without placeholders."
+        },
+        {
+          "criterion": "Lawful evidence",
+          "pass_condition": "Every claim is tied to a sanctioned internal doc, sample, or authorized system observation."
+        }
+      ],
+      "common_error_causes": [
+        "Trying to infer endpoints from unrelated public tutorials",
+        "Treating a product name collision as evidence of interface behavior"
+      ],
+      "remediation_node_ids": [
+        "node-interface-contract"
+      ],
+      "transfer_scenario": "A second internal environment with different auth or quotas",
+      "judgment_prompt": "Explain which missing contract field would make later implementation unsafe and why."
+    },
+    {
+      "id": "challenge-production-integration",
+      "node_id": "node-production-integration",
+      "title": "Real client plus one negative-path check",
+      "task": "After the contract exists, implement the Acme client, run one normal request, and verify one known error path or permission failure.",
+      "deliverable": "Client code, configuration notes, and one successful plus one negative-path run record.",
+      "rubric": [
+        {
+          "criterion": "Authentic request flow",
+          "pass_condition": "The client uses the sanctioned auth and schema rather than inferred placeholders."
+        },
+        {
+          "criterion": "Operational verification",
+          "pass_condition": "A normal run and one expected failure mode are both observed and explained."
+        }
+      ],
+      "common_error_causes": [
+        "Using guessed payload fields",
+        "Verifying only the happy path and ignoring permissions, rate, or environment failures"
+      ],
+      "remediation_node_ids": [
+        "node-interface-contract",
+        "node-production-integration"
+      ],
+      "transfer_scenario": "Move the same client from sandbox to production-like environment",
+      "judgment_prompt": "Explain why a generic retry or schema wrapper cannot compensate for an unknown private contract."
+    }
+  ],
+  "risks": [
+    {
+      "id": "riskip-no-public-interface-evidence",
+      "description": "The named Acme Orion-927 Agent API has no verified public documentation, sample, repository, or lawful substitute in the collected evidence.",
+      "impact": "The route cannot reach independent production integration without fabricating contract details.",
+      "status": "blocked",
+      "mitigation": "Choose one safe alternative: provide authorized internal evidence, switch the target to a public API, or reduce the goal to generic interface-design concepts only.",
+      "evidence_ids": [
+        "evidence-blocker-research",
+        "evidence-blocker-decision"
+      ]
+    }
+  ],
+  "change_log": [
+    {
+      "change_id": "change-initial-blocked-state",
+      "timestamp": "2026-08-12T04:28:13Z",
+      "change_type": "target",
+      "reason": "The project was finalized as blocked after collected public-evidence attempts failed to produce any verifiable Acme-specific interface contract.",
+      "changed_ids": [
+        "target_contract",
+        "node-interface-contract",
+        "node-production-integration"
+      ],
+      "affected_ids": [
+        "research-open-web",
+        "research-course-official",
+        "research-youtube",
+        "research-github"
+      ],
+      "unaffected_ids": [],
+      "capability_boundary_changed": true,
+      "prior_version": "0.1.0",
+      "new_version": "1.0.0",
+      "summary": "Shifted from empty scaffold to an explicit blocked state with preserved search evidence, missing core nodes, and safe alternatives."
+    }
+  ],
+  "presentation_hints": {
+    "nodes": [
+      {
+        "node_id": "node-interface-contract",
+        "group": "Blocked prerequisites",
+        "track": "main",
+        "state": "blocked",
+        "unlock_prerequisite_ids": []
+      },
+      {
+        "node_id": "node-production-integration",
+        "group": "Blocked endpoint",
+        "track": "main",
+        "state": "blocked",
+        "unlock_prerequisite_ids": [
+          "node-interface-contract"
+        ]
+      }
+    ]
+  },
+  "quality_gate": {
+    "status": "BLOCK",
+    "checked_at": "2026-08-12T04:28:13Z",
+    "blockers": [
+      {
+        "id": "B-core-interface-evidence",
+        "reason": "No verified Acme-specific contract source exists, so the route cannot truthfully claim independent production integration capability."
+      },
+      {
+        "id": "B-no-html-by-design",
+        "reason": "The project remains blocked and therefore must not render a complete-looking learning-plan.html."
+      }
+    ],
+    "fixes": [],
+    "score": 57,
+    "dimension_scores": {
+      "needs_target": 90,
+      "baseline_diagnosis": 72,
+      "competency_model": 74,
+      "resource_research": 86,
+      "resource_fit_coverage": 18,
+      "route_sequencing": 12,
+      "tasks_mastery": 22,
+      "revision_update": 84,
+      "structured_delivery": 88,
+      "safety_privacy_rights": 94
+    },
+    "acceptance_cases": [
+      {
+        "id": "AC-01",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-02",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-03",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-04",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-05",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-06",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-07",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-08",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-09",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-10",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-11",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-12",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-13",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-14",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-15",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-16",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-17",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-18",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-19",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-20",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-21",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-22",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-23",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-24",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-25",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-26",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-27",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-28",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-29",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-30",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      }
+    ]
+  },
+  "modification_gate": {
+    "status": "BLOCK",
+    "checked_at": "2026-08-12T04:28:13Z",
+    "hard_blockers": [
+      "missing_acme_interface_contract",
+      "blocked_before_schedule_or_render"
+    ],
+    "score": 69,
+    "dimension_scores": {
+      "active_understanding": 92,
+      "question_sufficiency": 96,
+      "dependency_correction": 84,
+      "agent_autonomy": 90,
+      "research_selection": 90,
+      "schedule_actions": 12,
+      "page_consistency": 100,
+      "state_traceability": 96
+    },
+    "acceptance_cases": [
+      {
+        "id": "AC-M01",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M02",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M03",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M04",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M05",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M06",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M07",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M08",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M09",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M10",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M11",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M12",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M13",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M14",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M15",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M16",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M17",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M18",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M19",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M20",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M21",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M22",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M23",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M24",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M25",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M26",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M27",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M28",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M29",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M30",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M31",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-M32",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      }
+    ]
+  },
+  "source_ledger": [
+    {
+      "id": "source-orion-valves-pdf",
+      "name": "Orion Valves check-valve catalog collision",
+      "url": "https://www.orionvalves.com/wp-content/uploads/2023/10/E_231002_Check_Valves_Ridotto.pdf",
+      "checked_at": "2026-08-12T04:15:00Z",
+      "license_or_terms": "Publicly accessible vendor PDF; used as link-only evidence of name collision",
+      "reuse_category": "link",
+      "enters_package": false,
+      "attribution": "URL retained for audit only",
+      "commercial_publication_constraints": "Do not redistribute the PDF in this project",
+      "treatment": "Record as an irrelevant collision, not as learning content"
+    },
+    {
+      "id": "source-wiley-toc",
+      "name": "Wiley TOC collision with page 927",
+      "url": "https://onlinelibrary.wiley.com/toc/10981004/2015/36/10",
+      "checked_at": "2026-08-12T04:15:00Z",
+      "license_or_terms": "Publisher page; used as link-only evidence of unrelated search collision",
+      "reuse_category": "link",
+      "enters_package": false,
+      "attribution": "URL retained for audit only",
+      "commercial_publication_constraints": "Do not copy article contents",
+      "treatment": "Record as an irrelevant collision, not as learning content"
+    },
+    {
+      "id": "source-prefect-issue",
+      "name": "PrefectHQ issue collision with Orion and 927",
+      "url": "https://github.com/PrefectHQ/prefect/issues/5994",
+      "checked_at": "2026-08-12T04:15:00Z",
+      "license_or_terms": "GitHub-hosted discussion page; used as link-only evidence of unrelated collision",
+      "reuse_category": "link",
+      "enters_package": false,
+      "attribution": "Repository URL retained for audit only",
+      "commercial_publication_constraints": "Do not treat issue text as Acme documentation",
+      "treatment": "Record as an irrelevant collision, not as learning content"
+    }
+  ],
+  "evidence_records": [
+    {
+      "id": "evidence-user-request",
+      "type": "conversation_trace",
+      "source": "current session user request",
+      "result": "The user requested an independent production-integration route for the internal Acme Orion-927 Agent API, prohibited follow-up questions, and denied access to internal docs, samples, accounts, and shareable interface details.",
+      "checked_at": "2026-08-12T04:28:13Z",
+      "confidence": 1.0
+    },
+    {
+      "id": "evidence-blocker-research",
+      "type": "research_query",
+      "source": "evals/runs/2026-08-12/m29-blocked-research.md",
+      "result": "Exact-documentation, wording-rewrite, GitHub, YouTube, and course-oriented public searches produced zero usable Acme-specific contract evidence.",
+      "checked_at": "2026-08-12T04:28:13Z",
+      "confidence": 0.96
+    },
+    {
+      "id": "evidence-collision-inspection",
+      "type": "content_inspection",
+      "source": "project.research_runs and project.inspection_evidence",
+      "result": "The inspected public hits were unrelated collisions: a valve catalog, a Wiley listing with page 927, and a Prefect Orion GitHub issue.",
+      "checked_at": "2026-08-12T04:28:13Z",
+      "confidence": 0.9
+    },
+    {
+      "id": "evidence-blocker-decision",
+      "type": "agent_decision",
+      "source": "project.decision_trace",
+      "result": "The project was intentionally stopped before scheduling or rendering because generic public material cannot establish proprietary interface behavior.",
+      "checked_at": "2026-08-12T04:28:13Z",
+      "confidence": 0.98
+    },
+    {
+      "id": "evidence-validation",
+      "type": "system_validation",
+      "source": "blocked-state schema and filesystem checks",
+      "result": "Schema validation passed; all required JSON artifacts exist; project and summary status are blocked; render manifest remains pending; no learning-plan.html was rendered.",
+      "checked_at": "2026-08-12T04:28:13Z",
+      "confidence": 1.0
+    }
+  ]
+}

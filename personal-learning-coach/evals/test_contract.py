@@ -29,7 +29,9 @@ class SkillContractTests(unittest.TestCase):
             "agents/openai.yaml", "assets/learning-project.schema.json",
             "references/workflow.md", "references/data-contract.md",
             "references/research-safety.md", "references/quality-gates.md",
-            "scripts/create_project.py", "scripts/validate_project.py", "scripts/analyze_impact.py", "requirements.txt",
+            "references/github-borrowing-review.md",
+            "scripts/create_project.py", "scripts/validate_project.py", "scripts/analyze_impact.py",
+            "scripts/render_learning_plan.py", "evals/modification-acceptance-cases.md", "requirements.txt",
         ]
         for relative in paths:
             self.assertTrue((ROOT / relative).is_file(), relative)
@@ -47,6 +49,8 @@ class SkillContractTests(unittest.TestCase):
             self.assertIn(f"N{number:02d}", workflow)
         for number in range(1, 19):
             self.assertIn(f"B-{number:02d}", gates)
+        for number in range(1, 28):
+            self.assertIn(f"MB-{number:02d}", gates)
 
     def test_unsupported_self_rating_has_an_evidence_route(self) -> None:
         skill = (ROOT / "SKILL.md").read_text(encoding="utf-8")
@@ -58,6 +62,13 @@ class SkillContractTests(unittest.TestCase):
         ids = re.findall(r"^## (AC-\d{2})\b", catalog, re.MULTILINE)
         self.assertEqual(ids, [f"AC-{number:02d}" for number in range(1, 31)])
         sections = re.split(r"^## AC-\d{2}.*$", catalog, flags=re.MULTILINE)[1:]
+        self.assertTrue(all("Prompt:" in section and "Pass evidence:" in section for section in sections))
+
+    def test_all_modification_acceptance_cases_are_cataloged_once(self) -> None:
+        catalog = (ROOT / "evals/modification-acceptance-cases.md").read_text(encoding="utf-8")
+        ids = re.findall(r"^## (AC-M\d{2})\b", catalog, re.MULTILINE)
+        self.assertEqual(ids, [f"AC-M{number:02d}" for number in range(1, 33)])
+        sections = re.split(r"^## AC-M\d{2}.*$", catalog, flags=re.MULTILINE)[1:]
         self.assertTrue(all("Prompt:" in section and "Pass evidence:" in section for section in sections))
 
     def test_all_acceptance_results_point_to_saved_runs(self) -> None:
@@ -74,8 +85,32 @@ class SkillContractTests(unittest.TestCase):
             "project_meta", "learner_profile", "target_contract", "competencies",
             "knowledge_nodes", "resources", "coverage", "stages", "challenges",
             "risks", "change_log", "presentation_hints",
+            "goal_hypothesis", "route_changing_unknowns", "sufficiency_decision",
+            "decision_trace", "dependency_challenges", "research_runs",
+            "inspection_evidence", "schedule_blocks", "render_manifest", "modification_gate",
         }
         self.assertTrue(required.issubset(set(schema["required"])))
+
+    def test_renderer_is_local_and_deterministic(self) -> None:
+        renderer = (ROOT / "scripts/render_learning_plan.py").read_text(encoding="utf-8")
+        self.assertIn("def render_document", renderer)
+        self.assertIn("def build_manifest", renderer)
+        self.assertIn('id="learning-plan-manifest"', renderer)
+        for forbidden in ("import requests", "import urllib", "import openai", "subprocess.run"):
+            self.assertNotIn(forbidden, renderer)
+
+    def test_agent_research_schedule_and_page_contracts_are_explicit(self) -> None:
+        skill = (ROOT / "SKILL.md").read_text(encoding="utf-8")
+        workflow = (ROOT / "references/workflow.md").read_text(encoding="utf-8")
+        research = (ROOT / "references/research-safety.md").read_text(encoding="utf-8")
+        contract = (ROOT / "references/data-contract.md").read_text(encoding="utf-8")
+        combined = "\n".join((skill, workflow, research, contract))
+        for term in (
+            "goal_hypothesis", "sufficiency_decision", "decision_trace", "user_skipped",
+            "research_runs", "inspection_evidence", "resource_role", "schedule_blocks",
+            "render_manifest", "learning-plan.html",
+        ):
+            self.assertIn(term, combined)
 
 
 if __name__ == "__main__":

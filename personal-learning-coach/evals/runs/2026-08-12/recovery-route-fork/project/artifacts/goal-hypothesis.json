@@ -1,0 +1,21 @@
+{
+  "node": "AGENT",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:04:43Z",
+  "data": {
+    "version": "0.2.0",
+    "surface_request": "我想学 Agent，但两个终点同样重要",
+    "hypothesized_real_task": "学习 Agent 用于产品判断或 Python 开发，当前无法推断优先终点",
+    "use_context": "产品判断与 Python 开发的真实分叉",
+    "supporting_evidence_ids": [
+      "evidence-route-fork"
+    ],
+    "inference_notes": [
+      "The endpoint cannot be inferred because the saved options require different routes"
+    ],
+    "highest_value_unknown_id": "unknown-route-fork",
+    "validation_action": "ASK",
+    "confidence": 0.5,
+    "updated_at": "2026-08-12T04:04:43Z"
+  }
+}

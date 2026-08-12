@@ -51,7 +51,9 @@ def main() -> int:
     resources = {item["id"]: item for item in project.get("resources", [])}
     competencies = {item["id"]: item for item in project.get("competencies", [])}
     challenges = {item["id"]: item for item in project.get("challenges", [])}
+    dependency_challenges = {item["id"]: item for item in project.get("dependency_challenges", [])}
     stages = {item["id"]: item for item in project.get("stages", [])}
+    schedule_blocks = {item["id"]: item for item in project.get("schedule_blocks", [])}
     constraint_ids = {"learner_constraints", "constraint:time", "constraint:language", "constraint:budget", "constraint:device"}
     known = set(nodes) | set(resources) | set(competencies) | set(challenges) | set(stages) | {"target_contract"} | constraint_ids
     unknown = sorted(set(args.changed_id) - known)
@@ -107,6 +109,23 @@ def main() -> int:
     affected_resources = sorted(item["id"] for item in resources.values() if affected_nodes.intersection(item.get("coverage_node_ids", [])))
     affected_challenges = sorted(item["id"] for item in challenges.values() if item.get("node_id") in affected_nodes)
     affected_stages = sorted(forced_stages | {item["id"] for item in stages.values() if affected_nodes.intersection(item.get("node_ids", []))})
+    constraint_change = bool(set(args.changed_id).intersection(constraint_ids))
+    affected_dependency_challenges = sorted(
+        item["id"]
+        for item in dependency_challenges.values()
+        if constraint_change or affected_nodes.intersection(item.get("node_ids", []))
+    )
+    affected_schedule_blocks = sorted(
+        item["id"]
+        for item in schedule_blocks.values()
+        if (
+            constraint_change
+            or item.get("stage_id") in affected_stages
+            or affected_nodes.intersection(item.get("node_ids", []))
+            or any(resource_range.get("resource_id") in args.changed_id for resource_range in item.get("resource_ranges", []))
+            or set(item.get("fallback_resource_ids", [])).intersection(args.changed_id)
+        )
+    )
     report = {
         "changed_ids": sorted(set(args.changed_id)),
         "directly_affected_node_ids": sorted(direct_nodes),
@@ -114,9 +133,35 @@ def main() -> int:
         "prerequisite_recheck_node_ids": sorted(prerequisite_rechecks),
         "affected_resource_ids": affected_resources,
         "affected_challenge_ids": affected_challenges,
+        "affected_dependency_challenge_ids": affected_dependency_challenges,
         "affected_stage_ids": affected_stages,
+        "affected_schedule_block_ids": affected_schedule_blocks,
         "earliest_reentry_node": earliest,
-        "required_rechecks": ["dependencies", "resource_fit", "coverage", "tasks_and_rubrics", "workload", "capability_boundary", "summary_consistency", "global_quality_gate"],
+        "required_rechecks": [
+            "dependencies",
+            "dependency_challenges",
+            "resource_fit",
+            "coverage",
+            "schedule_blocks",
+            "tasks_and_rubrics",
+            "workload",
+            "capability_boundary",
+            "user_summary",
+            "render_manifest",
+            "learning_plan_html",
+            "global_quality_gate",
+            "modification_gate",
+        ],
+        "affected_artifacts": [
+            "learning-project.json#dependency_challenges",
+            "learning-project.json#schedule_blocks",
+            "user-summary.json",
+            "artifacts/dependency-challenges.json",
+            "artifacts/schedule-blocks.json",
+            "artifacts/render-manifest.json",
+            "artifacts/quality-gate.json#modification_gate",
+            "learning-plan.html",
+        ],
     }
     rendered = json.dumps(report, ensure_ascii=False, indent=2) + "\n"
     if args.output:

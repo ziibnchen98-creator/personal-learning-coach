@@ -1,0 +1,30 @@
+{
+  "node": "N10",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:28:13Z",
+  "data": [
+    {
+      "node_id": "node-interface-contract",
+      "status": "missing",
+      "resource_ids": [],
+      "dependency_challenge_ids": [],
+      "rationale": "No verified public Acme documentation, example, course, repository, or sandbox for the named interface was found in the collected evidence.",
+      "details": [
+        "Exact-documentation queries returned only unrelated collisions.",
+        "No official course or video for the named interface was found.",
+        "No lawful public sample request/response, SDK, or sandbox was identified."
+      ]
+    },
+    {
+      "node_id": "node-production-integration",
+      "status": "missing",
+      "resource_ids": [],
+      "dependency_challenge_ids": [],
+      "rationale": "The implementation node depends on the missing Acme-specific contract node and therefore cannot be scheduled safely.",
+      "details": [
+        "Auth method, endpoint list, payload schema, and error model are unknown.",
+        "No account or sanctioned mock surface exists in the collected evidence."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "node": "N15",
+  "status": "passed",
+  "updated_at": "2026-08-12T10:30:00Z",
+  "data": {
+    "renderer_version": "1.0.0",
+    "source_project_id": "proj-commercial-short-video",
+    "source_project_version": "1.0.0",
+    "source_summary_version": "1.0.0",
+    "generated_at": "2026-08-12T10:30:00Z",
+    "html_filename": "learning-plan.html",
+    "status": "rendered"
+  }
+}

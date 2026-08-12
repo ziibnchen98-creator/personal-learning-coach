@@ -1,0 +1,19 @@
+{
+  "node": "N15",
+  "status": "passed",
+  "updated_at": "2026-08-12T08:30:00Z",
+  "data": {
+    "changed_ids": [
+      "target-contract"
+    ],
+    "affected_ids": [
+      "node-preparation",
+      "node-conversation",
+      "node-followthrough",
+      "learning-plan.html"
+    ],
+    "unaffected_ids": [
+      "privacy-note"
+    ]
+  }
+}

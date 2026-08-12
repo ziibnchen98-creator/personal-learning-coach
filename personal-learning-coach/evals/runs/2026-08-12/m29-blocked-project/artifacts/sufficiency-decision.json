@@ -1,0 +1,14 @@
+{
+  "node": "AGENT",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:28:13Z",
+  "data": {
+    "status": "bounded",
+    "rationale": "The current evidence is sufficient to determine a truthful blocked state and its capability boundary, but insufficient to design or verify Acme-specific implementation work.",
+    "remaining_unknown_ids": [
+      "unknown-acme-interface-contract"
+    ],
+    "route_safe_under_assumptions": false,
+    "decided_at": "2026-08-12T04:28:13Z"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "node": "N12",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:28:13Z",
+  "data": [
+    {
+      "id": "challenge-interface-contract",
+      "node_id": "node-interface-contract",
+      "title": "Redacted interface dossier",
+      "task": "Collect the minimum lawful Acme-specific evidence packet: auth method, endpoint inventory, request schema, response schema, environment rules, rate or permission limits, and one sample success/error exchange.",
+      "deliverable": "A redacted integration dossier that can be reviewed without exposing secrets.",
+      "rubric": [
+        {
+          "criterion": "Contract completeness",
+          "pass_condition": "The dossier names auth, operations, schemas, and environment constraints without placeholders."
+        },
+        {
+          "criterion": "Lawful evidence",
+          "pass_condition": "Every claim is tied to a sanctioned internal doc, sample, or authorized system observation."
+        }
+      ],
+      "common_error_causes": [
+        "Trying to infer endpoints from unrelated public tutorials",
+        "Treating a product name collision as evidence of interface behavior"
+      ],
+      "remediation_node_ids": [
+        "node-interface-contract"
+      ],
+      "transfer_scenario": "A second internal environment with different auth or quotas",
+      "judgment_prompt": "Explain which missing contract field would make later implementation unsafe and why."
+    },
+    {
+      "id": "challenge-production-integration",
+      "node_id": "node-production-integration",
+      "title": "Real client plus one negative-path check",
+      "task": "After the contract exists, implement the Acme client, run one normal request, and verify one known error path or permission failure.",
+      "deliverable": "Client code, configuration notes, and one successful plus one negative-path run record.",
+      "rubric": [
+        {
+          "criterion": "Authentic request flow",
+          "pass_condition": "The client uses the sanctioned auth and schema rather than inferred placeholders."
+        },
+        {
+          "criterion": "Operational verification",
+          "pass_condition": "A normal run and one expected failure mode are both observed and explained."
+        }
+      ],
+      "common_error_causes": [
+        "Using guessed payload fields",
+        "Verifying only the happy path and ignoring permissions, rate, or environment failures"
+      ],
+      "remediation_node_ids": [
+        "node-interface-contract",
+        "node-production-integration"
+      ],
+      "transfer_scenario": "Move the same client from sandbox to production-like environment",
+      "judgment_prompt": "Explain why a generic retry or schema wrapper cannot compensate for an unknown private contract."
+    }
+  ]
+}

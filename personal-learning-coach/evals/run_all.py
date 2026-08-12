@@ -17,11 +17,17 @@ QUICK_VALIDATE = CODEX_ROOT / "skills" / ".system" / "skill-creator" / "scripts"
 def main() -> int:
     commands = [
         [sys.executable, str(QUICK_VALIDATE), str(ROOT)],
-        [sys.executable, "-m", "unittest", "-v", "evals/test_contract.py", "evals/test_scripts.py"],
+        [sys.executable, "-m", "unittest", "-v", "evals/test_contract.py", "evals/test_modification_contract.py", "evals/test_scripts.py"],
     ]
-    e2e = ROOT / "evals" / "runs" / "2026-08-11" / "end-to-end-git-project"
-    if e2e.is_dir():
-        commands.append([sys.executable, str(ROOT / "scripts" / "validate_project.py"), str(e2e / "learning-project.json"), "--summary", str(e2e / "user-summary.json")])
+    e2e_root = ROOT / "evals" / "runs" / "2026-08-12"
+    for name in ("technical-agent-build", "creative-three-planes", "nontechnical-negotiation"):
+        e2e = e2e_root / name
+        if name == "technical-agent-build":
+            e2e = e2e / "project"
+        if not e2e.is_dir():
+            print(f"FAIL: required E2E fixture is missing: {e2e}")
+            return 1
+        commands.append([sys.executable, str(ROOT / "scripts" / "validate_project.py"), str(e2e / "learning-project.json"), "--summary", str(e2e / "user-summary.json"), "--html", str(e2e / "learning-plan.html")])
     for command in commands:
         result = subprocess.run(command, cwd=ROOT)
         if result.returncode:

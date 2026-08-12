@@ -1,0 +1,14 @@
+{
+  "node": "N14",
+  "status": "passed",
+  "updated_at": "2026-08-12T10:30:00Z",
+  "data": {
+    "status": "confirmed",
+    "decisions": [
+      "support-triage CLI",
+      "four hours weekly",
+      "minimum guardrail retained"
+    ],
+    "evidence_id": "evidence-goal-confirmation"
+  }
+}

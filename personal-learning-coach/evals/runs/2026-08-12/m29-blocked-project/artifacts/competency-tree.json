@@ -1,0 +1,43 @@
+{
+  "node": "N05",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:28:13Z",
+  "data": [
+    {
+      "id": "comp-interface-evidence",
+      "name": "Establish an authenticated interface contract before coding",
+      "contribution": "Prevents unsafe implementation against an unknown proprietary surface.",
+      "observable_performance": "Can produce a redacted integration dossier that names auth, endpoints, payloads, errors, environments, and rate/permission constraints.",
+      "prerequisite_ids": [],
+      "target_level": "independent",
+      "baseline_status": "not_demonstrated",
+      "baseline_evidence": [
+        {
+          "type": "source_check",
+          "result": "No internal documentation, sample request/response, account, or shareable interface detail was available in this run."
+        }
+      ],
+      "confidence": 0.86,
+      "source_reference_ids": []
+    },
+    {
+      "id": "comp-production-integration",
+      "name": "Implement and verify a production-safe agent API integration",
+      "contribution": "Turns a known interface contract into a working authenticated client with operational checks.",
+      "observable_performance": "Can build a client, handle success and error paths, and verify deployment behavior against the real environment.",
+      "prerequisite_ids": [
+        "comp-interface-evidence"
+      ],
+      "target_level": "independent",
+      "baseline_status": "unknown",
+      "baseline_evidence": [
+        {
+          "type": "source_check",
+          "result": "No work sample was supplied, and no lawful target interface exists yet for an implementation task."
+        }
+      ],
+      "confidence": 0.6,
+      "source_reference_ids": []
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "node": "N02",
+  "status": "passed",
+  "updated_at": "2026-08-12T10:30:00Z",
+  "data": {
+    "baseline": [
+      {
+        "status": "partially_mastered",
+        "evidence": "Learner reports basic Python functions; no async or SDK work sample was supplied"
+      },
+      {
+        "status": "not_demonstrated",
+        "evidence": "No agent, guardrail, or trace implementation was supplied"
+      }
+    ],
+    "competencies": [
+      {
+        "id": "comp-runtime",
+        "name": "Compose and run an agent loop",
+        "contribution": "Turns a user request into a tool-assisted, inspectable result",
+        "observable_performance": "Defines Agent, Runner, instructions, and typed tools and explains each runtime step",
+        "prerequisite_ids": [],
+        "target_level": "independent",
+        "baseline_status": "partially_mastered",
+        "baseline_evidence": [
+          {
+            "type": "self_report",
+            "result": "Basic Python functions only; SDK behavior not demonstrated"
+          }
+        ],
+        "confidence": 0.82,
+        "source_reference_ids": [
+          "source-agents-docs",
+          "source-video-course"
+        ]
+      },
+      {
+        "id": "comp-safety",
+        "name": "Bound and observe agent behavior",
+        "contribution": "Makes failures visible and blocks a known out-of-scope request",
+        "observable_performance": "Implements one input guardrail and diagnoses a run from trace spans",
+        "prerequisite_ids": [
+          "comp-runtime"
+        ],
+        "target_level": "independent",
+        "baseline_status": "not_demonstrated",
+        "baseline_evidence": [
+          {
+            "type": "work_sample",
+            "result": "No guardrail or trace artifact supplied"
+          }
+        ],
+        "confidence": 0.92,
+        "source_reference_ids": [
+          "source-guardrails-docs",
+          "source-tracing-docs"
+        ]
+      },
+      {
+        "id": "comp-delivery",
+        "name": "Verify an agent prototype",
+        "contribution": "Converts examples into a repeatable, reviewable working artifact",
+        "observable_performance": "Passes happy-path, blocked-input, and tool-error scenarios and explains failures",
+        "prerequisite_ids": [
+          "comp-runtime",
+          "comp-safety"
+        ],
+        "target_level": "judge",
+        "baseline_status": "not_demonstrated",
+        "baseline_evidence": [
+          {
+            "type": "work_sample",
+            "result": "No agent test suite supplied"
+          }
+        ],
+        "confidence": 0.9,
+        "source_reference_ids": [
+          "source-examples-docs"
+        ]
+      }
+    ]
+  }
+}

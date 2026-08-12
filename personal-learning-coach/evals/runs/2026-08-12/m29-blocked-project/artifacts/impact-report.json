@@ -1,0 +1,28 @@
+{
+  "node": "N15",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:28:13Z",
+  "data": {
+    "status": "initial_delivery_blocked",
+    "computed_scope": [
+      "target_contract",
+      "research_runs",
+      "inspection_evidence",
+      "coverage",
+      "quality_gate",
+      "modification_gate"
+    ],
+    "earliest_return_node": "N07",
+    "required_rechecks": [
+      "N07",
+      "N08",
+      "N09",
+      "N10",
+      "N11",
+      "N12",
+      "N13"
+    ],
+    "no_change_result": false,
+    "reason": "Any future unblock changes the research, selection, coverage, schedule, challenge, and quality nodes downstream."
+  }
+}

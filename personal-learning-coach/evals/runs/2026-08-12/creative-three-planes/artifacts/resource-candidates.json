@@ -1,0 +1,11 @@
+{
+  "node": "N08",
+  "status": "passed",
+  "updated_at": "2026-08-12T05:00:00Z",
+  "data": {
+    "summary": "Selected, fallback-capable, and rejected candidates preserved.",
+    "evidence_ids": [
+      "evidence-system"
+    ]
+  }
+}

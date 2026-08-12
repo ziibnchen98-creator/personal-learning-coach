@@ -1,0 +1,14 @@
+{
+  "node": "AGENT",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:04:43Z",
+  "data": {
+    "status": "insufficient",
+    "rationale": "The saved endpoint choice materially changes the route",
+    "remaining_unknown_ids": [
+      "unknown-route-fork"
+    ],
+    "route_safe_under_assumptions": false,
+    "decided_at": "2026-08-12T04:04:43Z"
+  }
+}

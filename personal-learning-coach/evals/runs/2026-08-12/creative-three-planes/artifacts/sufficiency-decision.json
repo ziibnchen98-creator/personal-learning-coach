@@ -1,0 +1,12 @@
+{
+  "node": "AGENT",
+  "status": "passed",
+  "updated_at": "2026-08-12T05:00:00Z",
+  "data": {
+    "status": "bounded",
+    "rationale": "Real task, baseline limitation, time, no-paid constraint, and explicit skip decision are known; the route is safe after shrinking capability and acceptance to plane analysis plus binary light/shadow diagnostics.",
+    "remaining_unknown_ids": [],
+    "route_safe_under_assumptions": true,
+    "decided_at": "2026-08-12T03:00:00Z"
+  }
+}

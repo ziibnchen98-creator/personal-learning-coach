@@ -1,0 +1,86 @@
+{
+  "node": "N07",
+  "status": "passed",
+  "updated_at": "2026-08-12T05:00:00Z",
+  "data": [
+    {
+      "id": "research-open-web-planes",
+      "channel": "open_web",
+      "query": "portrait drawing planes light shadow beginner practice Proko",
+      "started_at": "2026-08-12T03:00:00Z",
+      "completed_at": "2026-08-12T03:00:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://www.proko.com/course-lesson/shading-light-and-form-basics",
+        "https://rapidfireart.com/2016/07/19/how-to-shade-the-ultimate-tutorial/"
+      ],
+      "failure": null,
+      "skip_reason": null
+    },
+    {
+      "id": "research-course-proko",
+      "channel": "course_official",
+      "query": "site:proko.com course shading light form lessons assignments",
+      "started_at": "2026-08-12T03:00:00Z",
+      "completed_at": "2026-08-12T03:00:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://www.proko.com/course-lesson/shading-light-and-form-basics",
+        "https://www.proko.com/course/the-shading-course"
+      ],
+      "failure": null,
+      "skip_reason": null
+    },
+    {
+      "id": "research-community-learnart",
+      "channel": "community",
+      "query": "site:reddit.com/r/learnart rendering shading course recommendations planes 3 values",
+      "started_at": "2026-08-12T03:00:00Z",
+      "completed_at": "2026-08-12T03:00:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://www.reddit.com/r/learnart/comments/18wipxm/renderingshading_course_recommendations/"
+      ],
+      "failure": null,
+      "skip_reason": null
+    },
+    {
+      "id": "research-youtube-proko",
+      "channel": "youtube",
+      "query": "Proko Shading Light and Form Basics YouTube V3WmrWUEIJo",
+      "started_at": "2026-08-12T03:00:00Z",
+      "completed_at": "2026-08-12T03:00:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://www.youtube.com/watch?v=V3WmrWUEIJo"
+      ],
+      "failure": null,
+      "skip_reason": null
+    },
+    {
+      "id": "research-practice-planes",
+      "channel": "practice",
+      "query": "drawing planes practice worksheet light shadow portrait",
+      "started_at": "2026-08-12T03:00:00Z",
+      "completed_at": "2026-08-12T03:00:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://rapidfireart.com/2016/07/19/how-to-shade-the-ultimate-tutorial/",
+        "https://www.proko.com/course-lesson/shading-light-and-form-basics"
+      ],
+      "failure": null,
+      "skip_reason": null
+    },
+    {
+      "id": "research-github-na",
+      "channel": "github",
+      "query": "not applicable: content route, not software implementation",
+      "started_at": "2026-08-12T03:00:00Z",
+      "completed_at": "2026-08-12T03:00:00Z",
+      "status": "not_applicable",
+      "result_urls": [],
+      "failure": null,
+      "skip_reason": "This learner route selects instructional content rather than modifying software; GitHub code is not relevant to the learning target."
+    }
+  ]
+}

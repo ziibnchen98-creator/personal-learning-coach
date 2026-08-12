@@ -1,0 +1,141 @@
+{
+  "node": "N08",
+  "status": "passed",
+  "updated_at": "2026-08-12T10:30:00Z",
+  "data": [
+    {
+      "id": "inspection-video-course",
+      "resource_id": "res-video-course",
+      "research_run_ids": [
+        "research-youtube"
+      ],
+      "checked_at": "2026-08-12T10:30:00Z",
+      "url": "https://www.youtube.com/watch?v=gFcAfU3V1Zo",
+      "evidence_type": "chapter",
+      "locator": "00:06:37 setup; 00:16:10 agents; 00:26:35 tools; 00:50:32 tracing; 01:04:41 guardrails; 01:14:47 multi-turn; 01:34:20 patterns; 01:43:02 project",
+      "observed": "The description exposes a 1:43:02 sequence covering setup, Agent creation, tool calls, handoffs, tracing, streaming, guardrails, multi-turn context, patterns, and a final project. Only the listed runtime and safety chapters enter this route.",
+      "coverage_node_ids": [
+        "node-runtime",
+        "node-safety"
+      ],
+      "duration_hours": 1.72,
+      "language": [
+        "en"
+      ],
+      "subtitle_status": "available",
+      "access_observation": "Accessible without login at check time"
+    },
+    {
+      "id": "inspection-quickstart",
+      "resource_id": "res-quickstart",
+      "research_run_ids": [
+        "research-open-web",
+        "research-course-official",
+        "research-github"
+      ],
+      "checked_at": "2026-08-12T10:30:00Z",
+      "url": "https://openai.github.io/openai-agents-python/quickstart/",
+      "evidence_type": "body",
+      "locator": "Install; Create your first agent; Run your first agent; Give your agent tools; second-turn state choices; View your traces",
+      "observed": "The page specifies Python 3.10+, package installation, Agent plus Runner, function tools, RunResult, state-continuation choices, and trace viewing. It also distinguishes handoffs from an orchestrator retaining final-answer ownership.",
+      "coverage_node_ids": [
+        "node-runtime",
+        "node-integration"
+      ],
+      "duration_hours": 0.75,
+      "language": [
+        "en"
+      ],
+      "subtitle_status": "not_applicable",
+      "access_observation": "Accessible without login at check time"
+    },
+    {
+      "id": "inspection-guardrails",
+      "resource_id": "res-guardrails",
+      "research_run_ids": [
+        "research-open-web",
+        "research-course-official",
+        "research-github"
+      ],
+      "checked_at": "2026-08-12T10:30:00Z",
+      "url": "https://openai.github.io/openai-agents-python/guardrails/",
+      "evidence_type": "body",
+      "locator": "Workflow boundaries; Input guardrails; Execution modes; Output guardrails; Tool guardrails",
+      "observed": "Input guardrails run only for the first agent, output guardrails only for the final-output agent, and tool guardrails wrap custom function tools. Blocking input guardrails finish before agent execution, while parallel mode can already consume tokens or execute work.",
+      "coverage_node_ids": [
+        "node-safety"
+      ],
+      "duration_hours": 0.6,
+      "language": [
+        "en"
+      ],
+      "subtitle_status": "not_applicable",
+      "access_observation": "Accessible without login at check time"
+    },
+    {
+      "id": "inspection-tracing",
+      "resource_id": "res-tracing",
+      "research_run_ids": [
+        "research-open-web",
+        "research-course-official",
+        "research-github"
+      ],
+      "checked_at": "2026-08-12T10:30:00Z",
+      "url": "https://openai.github.io/openai-agents-python/tracing/",
+      "evidence_type": "body",
+      "locator": "Traces and spans; Default tracing; Sensitive data; lines describing Runner, task, turn, agent, generation, function, guardrail, and handoff spans",
+      "observed": "Tracing records the Runner workflow and nested model, function, guardrail, and handoff events. The page warns that generation and function spans may capture inputs/outputs and documents trace_include_sensitive_data controls.",
+      "coverage_node_ids": [
+        "node-safety",
+        "node-integration"
+      ],
+      "duration_hours": 0.75,
+      "language": [
+        "en"
+      ],
+      "subtitle_status": "not_applicable",
+      "access_observation": "Accessible without login at check time"
+    },
+    {
+      "id": "inspection-examples",
+      "resource_id": "res-examples",
+      "research_run_ids": [
+        "research-practice",
+        "research-github"
+      ],
+      "checked_at": "2026-08-12T10:30:00Z",
+      "url": "https://openai.github.io/openai-agents-python/examples/",
+      "evidence_type": "exercise",
+      "locator": "agent_patterns and basic categories: deterministic workflows, tools, tool guardrails, lifecycle, routing, and human-in-the-loop",
+      "observed": "The index points to runnable examples for deterministic workflows, basic tools, tool guardrails, lifecycle hooks, routing, and approval flows. The learner will adapt mechanisms to a new support scenario rather than treat example execution as mastery.",
+      "coverage_node_ids": [
+        "node-integration"
+      ],
+      "duration_hours": 1.0,
+      "language": [
+        "en"
+      ],
+      "subtitle_status": "not_applicable",
+      "access_observation": "Accessible without login at check time"
+    },
+    {
+      "id": "inspection-academy-access",
+      "resource_id": "res-academy-intro",
+      "research_run_ids": [
+        "research-course-official"
+      ],
+      "checked_at": "2026-08-12T10:30:00Z",
+      "url": "https://academy.openai.com/en/public/clubs/builders-etkn1/videos/unlock-agentic-power-with-the-agents-sdk",
+      "evidence_type": "official_page",
+      "locator": "Page title, posted date, summary, and access gate",
+      "observed": "The public page identifies a foundational Agents SDK overview covering agents, tools, memory, and fit, posted 2025-08-07; the observed page also says sign in or join the community to continue, so it was not selected as a main path.",
+      "coverage_node_ids": [],
+      "duration_hours": null,
+      "language": [
+        "en"
+      ],
+      "subtitle_status": "unknown",
+      "access_observation": "Public metadata visible; viewing the full video is gated by sign-in or community membership"
+    }
+  ]
+}

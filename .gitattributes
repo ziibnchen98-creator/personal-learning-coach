@@ -1,0 +1,2 @@
+# Preserve raw acceptance transcripts and tool traces byte-for-byte.
+personal-learning-coach/evals/runs/** -whitespace

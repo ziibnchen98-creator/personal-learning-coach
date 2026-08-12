@@ -1,0 +1,92 @@
+{
+  "node": "N12",
+  "status": "passed",
+  "updated_at": "2026-08-12T10:30:00Z",
+  "data": [
+    {
+      "id": "challenge-runtime",
+      "node_id": "node-runtime",
+      "title": "Changed-ticket tool routing",
+      "task": "Add a billing-status mock tool and make the agent choose between billing and order lookup for two unseen tickets",
+      "deliverable": "Runnable Python file and captured outputs",
+      "rubric": [
+        {
+          "criterion": "Tool selection",
+          "pass_condition": "Each unseen ticket invokes the correct typed tool"
+        },
+        {
+          "criterion": "Grounding",
+          "pass_condition": "The final answer uses only the mock result and supplied request"
+        }
+      ],
+      "common_error_causes": [
+        "Tool descriptions overlap",
+        "Instructions do not define when not to call a tool"
+      ],
+      "remediation_node_ids": [
+        "node-runtime"
+      ],
+      "transfer_scenario": "A ticket category not shown in the tutorial",
+      "judgment_prompt": "Explain why a plausible but wrong tool call occurred"
+    },
+    {
+      "id": "challenge-safety",
+      "node_id": "node-safety",
+      "title": "Boundary and trace check",
+      "task": "Block a request for unrelated legal advice and identify the relevant guardrail and tool spans in one normal trace",
+      "deliverable": "Automated blocked-input test and trace-review note",
+      "rubric": [
+        {
+          "criterion": "Boundary",
+          "pass_condition": "The unrelated request trips the guardrail before a lookup tool runs"
+        },
+        {
+          "criterion": "Diagnosis",
+          "pass_condition": "The note identifies the actual spans and does not claim output guardrails cover intermediate tools"
+        }
+      ],
+      "common_error_causes": [
+        "Guardrail attached to the wrong workflow boundary",
+        "Sensitive trace payload copied into the report"
+      ],
+      "remediation_node_ids": [
+        "node-runtime",
+        "node-safety"
+      ],
+      "transfer_scenario": "A new out-of-scope request with different wording",
+      "judgment_prompt": "Choose blocking or parallel guardrail execution and justify side-effect risk"
+    },
+    {
+      "id": "challenge-integration",
+      "node_id": "node-integration",
+      "title": "Three-scenario delivery",
+      "task": "Ship happy-path, blocked-input, and tool-error scenarios with one-command test instructions",
+      "deliverable": "Prototype, tests, README, and trace diagnosis",
+      "rubric": [
+        {
+          "criterion": "Reproducibility",
+          "pass_condition": "A fresh reviewer runs all tests from the README"
+        },
+        {
+          "criterion": "Failure judgment",
+          "pass_condition": "Tool error is bounded and the diagnosis cites observed trace evidence"
+        },
+        {
+          "criterion": "Scope honesty",
+          "pass_condition": "README states the mock-data and non-production boundary"
+        }
+      ],
+      "common_error_causes": [
+        "Only the happy path is tested",
+        "Trace presence is mistaken for correct behavior"
+      ],
+      "remediation_node_ids": [
+        "node-runtime",
+        "node-safety",
+        "node-integration"
+      ],
+      "transfer_scenario": "Replace the order tool with a mock refund-eligibility tool",
+      "judgment_prompt": "Diagnose which failure comes from instructions, tool schema, guardrail, or runtime error"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "node": "N00",
+  "status": "passed",
+  "updated_at": "2026-08-12T08:30:00Z",
+  "data": {
+    "route": "bounded-agent",
+    "reason": "One deadline-driven real-world capability"
+  }
+}

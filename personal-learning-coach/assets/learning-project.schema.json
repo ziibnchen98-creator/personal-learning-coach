@@ -7,6 +7,15 @@
     "project_meta",
     "project_state",
     "learner_profile",
+    "goal_hypothesis",
+    "route_changing_unknowns",
+    "sufficiency_decision",
+    "decision_trace",
+    "dependency_challenges",
+    "research_runs",
+    "inspection_evidence",
+    "schedule_blocks",
+    "render_manifest",
     "target_contract",
     "competencies",
     "knowledge_nodes",
@@ -18,6 +27,7 @@
     "change_log",
     "presentation_hints",
     "quality_gate",
+    "modification_gate",
     "source_ledger",
     "evidence_records"
   ],
@@ -82,6 +92,15 @@
       },
       "additionalProperties": true
     },
+    "goal_hypothesis": {"$ref": "#/$defs/goalHypothesis"},
+    "route_changing_unknowns": {"type": "array", "items": {"$ref": "#/$defs/routeChangingUnknown"}},
+    "sufficiency_decision": {"$ref": "#/$defs/sufficiencyDecision"},
+    "decision_trace": {"type": "array", "items": {"$ref": "#/$defs/decisionTraceEntry"}},
+    "dependency_challenges": {"type": "array", "items": {"$ref": "#/$defs/dependencyChallenge"}},
+    "research_runs": {"type": "array", "items": {"$ref": "#/$defs/researchRun"}},
+    "inspection_evidence": {"type": "array", "items": {"$ref": "#/$defs/inspectionEvidence"}},
+    "schedule_blocks": {"type": "array", "items": {"$ref": "#/$defs/scheduleBlock"}},
+    "render_manifest": {"$ref": "#/$defs/renderManifest"},
     "target_contract": {
       "type": "object",
       "required": ["version", "real_task", "capability_statement", "mastery_level", "deliverables", "capability_boundary", "exclusions", "success_evidence", "assumptions", "risks", "confirmed"],
@@ -155,10 +174,120 @@
       },
       "additionalProperties": true
     },
+    "modification_gate": {
+      "type": "object",
+      "required": ["status", "checked_at", "hard_blockers", "score", "dimension_scores", "acceptance_cases"],
+      "properties": {
+        "status": {"enum": ["BLOCK", "FIX", "SHIP"]},
+        "checked_at": {"type": ["string", "null"], "format": "date-time"},
+        "hard_blockers": {"type": "array", "items": {"type": "string"}},
+        "score": {"type": "number", "minimum": 0, "maximum": 100},
+        "dimension_scores": {
+          "type": "object",
+          "required": ["active_understanding", "question_sufficiency", "dependency_correction", "agent_autonomy", "research_selection", "schedule_actions", "page_consistency", "state_traceability"],
+          "properties": {
+            "active_understanding": {"type": "number", "minimum": 0, "maximum": 100},
+            "question_sufficiency": {"type": "number", "minimum": 0, "maximum": 100},
+            "dependency_correction": {"type": "number", "minimum": 0, "maximum": 100},
+            "agent_autonomy": {"type": "number", "minimum": 0, "maximum": 100},
+            "research_selection": {"type": "number", "minimum": 0, "maximum": 100},
+            "schedule_actions": {"type": "number", "minimum": 0, "maximum": 100},
+            "page_consistency": {"type": "number", "minimum": 0, "maximum": 100},
+            "state_traceability": {"type": "number", "minimum": 0, "maximum": 100}
+          },
+          "additionalProperties": false
+        },
+        "acceptance_cases": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "status", "evidence_refs"],
+            "properties": {
+              "id": {"type": "string", "pattern": "^AC-M(0[1-9]|[12][0-9]|3[0-2])$"},
+              "status": {"enum": ["passed", "failed", "not_run"]},
+              "evidence_refs": {"type": "array", "items": {"type": "string"}}
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": true
+    },
     "source_ledger": {"type": "array", "items": {"$ref": "#/$defs/sourceLedger"}}
     ,"evidence_records": {"type": "array", "items": {"$ref": "#/$defs/evidenceRecord"}}
   },
   "$defs": {
+    "goalHypothesis": {
+      "type": "object",
+      "required": ["version", "surface_request", "hypothesized_real_task", "use_context", "supporting_evidence_ids", "inference_notes", "highest_value_unknown_id", "validation_action", "confidence", "updated_at"],
+      "properties": {
+        "version": {"type": "string"}, "surface_request": {"type": "string"},
+        "hypothesized_real_task": {"type": "string"}, "use_context": {"type": "string"},
+        "supporting_evidence_ids": {"type": "array", "items": {"type": "string"}},
+        "inference_notes": {"type": "array", "items": {"type": "string"}},
+        "highest_value_unknown_id": {"type": ["string", "null"]},
+        "validation_action": {"enum": ["ANSWER", "ASK", "HYPOTHESIZE", "EXAMPLE", "TEST", "CHALLENGE", "VERIFY", "RESEARCH", "MODEL", "EVALUATE", "REVISE", "RENDER", "DELIVER"]},
+        "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+        "updated_at": {"type": "string", "format": "date-time"}
+      }, "additionalProperties": true
+    },
+    "routeChangingUnknown": {
+      "type": "object",
+      "required": ["id", "question", "decision_impacts", "status", "resolution", "evidence_ids", "updated_at"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^unknown-[a-z0-9-]+$"}, "question": {"type": "string"},
+        "decision_impacts": {"type": "array", "items": {"enum": ["target", "scope", "sequence", "resource", "workload", "acceptance"]}},
+        "status": {"enum": ["open", "resolved", "assumed", "not_applicable"]}, "resolution": {"type": "string"},
+        "evidence_ids": {"type": "array", "items": {"type": "string"}}, "updated_at": {"type": "string", "format": "date-time"}
+      }, "additionalProperties": true
+    },
+    "sufficiencyDecision": {
+      "type": "object", "required": ["status", "rationale", "remaining_unknown_ids", "route_safe_under_assumptions", "decided_at"],
+      "properties": {"status": {"enum": ["insufficient", "sufficient", "bounded"]}, "rationale": {"type": "string"}, "remaining_unknown_ids": {"type": "array", "items": {"type": "string"}}, "route_safe_under_assumptions": {"type": "boolean"}, "decided_at": {"type": "string", "format": "date-time"}},
+      "additionalProperties": true
+    },
+    "decisionTraceEntry": {
+      "type": "object",
+      "required": ["id", "timestamp", "observation", "goal_hypothesis_version", "evidence_ids", "action", "reason", "result", "judgement_update", "next_action", "trigger"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^decision-[a-z0-9-]+$"}, "timestamp": {"type": "string", "format": "date-time"}, "observation": {"type": "string"}, "goal_hypothesis_version": {"type": "string"}, "evidence_ids": {"type": "array", "items": {"type": "string"}},
+        "action": {"enum": ["ANSWER", "ASK", "HYPOTHESIZE", "EXAMPLE", "TEST", "CHALLENGE", "VERIFY", "RESEARCH", "MODEL", "EVALUATE", "REVISE", "RENDER", "DELIVER"]},
+        "reason": {"type": "string"}, "result": {"type": "string"}, "judgement_update": {"type": "string"}, "next_action": {"type": "string"},
+        "trigger": {"enum": ["user_input", "new_evidence", "tool_result", "quality_failure", "resume"]}
+      }, "additionalProperties": true
+    },
+    "dependencyChallenge": {
+      "type": "object",
+      "required": ["id", "node_ids", "conflict", "dependency_relation", "impact_if_skipped", "full_path", "minimal_path", "recommendation", "user_decision", "decision_evidence_ids", "capability_boundary_impact", "task_impact", "acceptance_impact", "status"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^dependency-[a-z0-9-]+$"}, "node_ids": {"type": "array", "items": {"type": "string"}}, "conflict": {"type": "string"}, "dependency_relation": {"type": "string"}, "impact_if_skipped": {"type": "string"}, "full_path": {"type": "string"}, "minimal_path": {"type": "string"}, "recommendation": {"type": "string"},
+        "user_decision": {"enum": ["pending", "accepted_full", "accepted_minimum", "insisted_skip"]}, "decision_evidence_ids": {"type": "array", "items": {"type": "string"}}, "capability_boundary_impact": {"type": "string"}, "task_impact": {"type": "string"}, "acceptance_impact": {"type": "string"}, "status": {"enum": ["open", "resolved"]}
+      }, "additionalProperties": true
+    },
+    "researchRun": {
+      "type": "object", "required": ["id", "channel", "query", "started_at", "completed_at", "status", "result_urls", "failure", "skip_reason"],
+      "properties": {"id": {"type": "string", "pattern": "^research-[a-z0-9-]+$"}, "channel": {"enum": ["open_web", "course_official", "community", "youtube", "practice", "github"]}, "query": {"type": "string"}, "started_at": {"type": "string", "format": "date-time"}, "completed_at": {"type": ["string", "null"], "format": "date-time"}, "status": {"enum": ["completed", "failed", "not_applicable"]}, "result_urls": {"type": "array", "items": {"type": "string", "format": "uri"}}, "failure": {"type": ["string", "null"]}, "skip_reason": {"type": ["string", "null"]}}, "additionalProperties": true
+    },
+    "inspectionEvidence": {
+      "type": "object", "required": ["id", "resource_id", "research_run_ids", "checked_at", "url", "evidence_type", "locator", "observed", "coverage_node_ids", "duration_hours", "language", "subtitle_status", "access_observation"],
+      "properties": {"id": {"type": "string", "pattern": "^inspection-[a-z0-9-]+$"}, "resource_id": {"type": "string"}, "research_run_ids": {"type": "array", "items": {"type": "string"}}, "checked_at": {"type": "string", "format": "date-time"}, "url": {"type": "string", "format": "uri"}, "evidence_type": {"enum": ["official_page", "outline", "playlist", "chapter", "transcript", "sample", "body", "exercise", "error_case", "result_check", "metadata"]}, "locator": {"type": "string"}, "observed": {"type": "string"}, "coverage_node_ids": {"type": "array", "items": {"type": "string"}}, "duration_hours": {"type": ["number", "null"], "minimum": 0}, "language": {"type": "array", "items": {"type": "string"}}, "subtitle_status": {"enum": ["available", "unavailable", "not_applicable", "unknown"]}, "access_observation": {"type": "string"}}, "additionalProperties": true
+    },
+    "scheduleBlock": {
+      "type": "object", "required": ["id", "sequence", "week_or_date", "stage_id", "node_ids", "goal", "resource_ranges", "practice_hours", "integration_hours", "total_hours", "how_to_learn", "can_do_after", "task", "deliverable", "pass_criteria", "remediation", "fallback_resource_ids"],
+      "properties": {"id": {"type": "string", "pattern": "^block-[a-z0-9-]+$"}, "sequence": {"type": "integer", "minimum": 1}, "week_or_date": {"type": "string"}, "stage_id": {"type": "string"}, "node_ids": {"type": "array", "items": {"type": "string"}}, "goal": {"type": "string"}, "resource_ranges": {"type": "array", "items": {"$ref": "#/$defs/resourceRange"}}, "practice_hours": {"type": "number", "minimum": 0}, "integration_hours": {"type": "number", "minimum": 0}, "total_hours": {"type": "number", "exclusiveMinimum": 0}, "how_to_learn": {"type": "array", "items": {"type": "string"}}, "can_do_after": {"type": "string"}, "task": {"type": "string"}, "deliverable": {"type": "string"}, "pass_criteria": {"type": "array", "items": {"type": "string"}}, "remediation": {"$ref": "#/$defs/remediation"}, "fallback_resource_ids": {"type": "array", "items": {"type": "string"}}}, "additionalProperties": true
+    },
+    "resourceRange": {
+      "type": "object", "required": ["resource_id", "url", "locator", "duration_hours", "why_selected"],
+      "properties": {"resource_id": {"type": "string"}, "url": {"type": "string", "format": "uri"}, "locator": {"type": "string"}, "duration_hours": {"type": "number", "minimum": 0}, "why_selected": {"type": "string"}}, "additionalProperties": false
+    },
+    "remediation": {
+      "type": "object", "required": ["action", "resource_ids"],
+      "properties": {"action": {"type": "string"}, "resource_ids": {"type": "array", "items": {"type": "string"}}}, "additionalProperties": false
+    },
+    "renderManifest": {
+      "type": "object", "required": ["renderer_version", "source_project_id", "source_project_version", "source_summary_version", "generated_at", "html_filename", "status"],
+      "properties": {"renderer_version": {"type": "string"}, "source_project_id": {"type": "string"}, "source_project_version": {"type": "string"}, "source_summary_version": {"type": "string"}, "generated_at": {"type": "string", "format": "date-time"}, "html_filename": {"const": "learning-plan.html"}, "status": {"enum": ["pending", "rendered"]}}, "additionalProperties": true
+    },
     "competency": {
       "type": "object",
       "required": ["id", "name", "contribution", "observable_performance", "prerequisite_ids", "target_level", "baseline_status", "baseline_evidence", "confidence", "source_reference_ids"],
@@ -204,12 +333,14 @@
     },
     "resource": {
       "type": "object",
-      "required": ["id", "title", "url", "source_type", "author", "published_at", "checked_at", "access_status", "access_constraints", "cost", "language", "license", "usage_scope", "verification_status", "coverage_node_ids", "source_ledger_ids", "status", "fallback_ids", "selection_reason", "rejection_reason"],
+      "required": ["id", "title", "url", "source_type", "content_kind", "resource_role", "author", "published_at", "checked_at", "access_status", "access_constraints", "cost", "language", "license", "usage_scope", "verification_status", "coverage_node_ids", "source_ledger_ids", "research_run_ids", "inspection_evidence_ids", "total_duration_hours", "selected_duration_hours", "prerequisites", "applicable_version", "subtitle_status", "impact_level", "risk_ids", "status", "fallback_ids", "selection_reason", "rejection_reason"],
       "properties": {
         "id": {"type": "string", "pattern": "^res-[a-z0-9-]+$"},
         "title": {"type": "string"},
         "url": {"type": "string", "format": "uri"},
         "source_type": {"type": "string"},
+        "content_kind": {"enum": ["course", "video", "playlist", "article", "documentation", "book", "practice", "community"]},
+        "resource_role": {"enum": ["backbone", "stage_main", "fallback", "supplement", "practice", "reference", "rejected"]},
         "author": {"type": "string"},
         "published_at": {"type": ["string", "null"]},
         "checked_at": {"type": "string", "format": "date-time"},
@@ -222,6 +353,15 @@
         "verification_status": {"enum": ["verified", "needs_verification", "failed"]},
         "coverage_node_ids": {"type": "array", "items": {"type": "string"}},
         "source_ledger_ids": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "research_run_ids": {"type": "array", "items": {"type": "string"}},
+        "inspection_evidence_ids": {"type": "array", "items": {"type": "string"}},
+        "total_duration_hours": {"type": ["number", "null"], "minimum": 0},
+        "selected_duration_hours": {"type": ["number", "null"], "minimum": 0},
+        "prerequisites": {"type": "array", "items": {"type": "string"}},
+        "applicable_version": {"type": ["string", "null"]},
+        "subtitle_status": {"enum": ["available", "unavailable", "not_applicable", "unknown"]},
+        "impact_level": {"enum": ["low", "medium", "high"]},
+        "risk_ids": {"type": "array", "items": {"type": "string"}},
         "status": {"enum": ["selected", "fallback", "supplementary", "rejected", "unavailable", "needs_verification"]},
         "fallback_ids": {"type": "array", "items": {"type": "string"}},
         "selection_reason": {"type": "string"},
@@ -231,11 +371,12 @@
     },
     "coverage": {
       "type": "object",
-      "required": ["node_id", "status", "resource_ids", "rationale", "details"],
+      "required": ["node_id", "status", "resource_ids", "dependency_challenge_ids", "rationale", "details"],
       "properties": {
         "node_id": {"type": "string"},
         "status": {"enum": ["covered", "single_source", "conflicted", "missing", "excluded", "user_skipped"]},
         "resource_ids": {"type": "array", "items": {"type": "string"}},
+        "dependency_challenge_ids": {"type": "array", "items": {"type": "string"}},
         "rationale": {"type": "string"},
         "details": {"type": "array", "items": {"type": "string"}}
       },
@@ -243,12 +384,14 @@
     },
     "stage": {
       "type": "object",
-      "required": ["id", "title", "sequence", "node_ids", "estimated_hours", "integration_overhead_hours", "capability_increment", "unlock_rule"],
+      "required": ["id", "title", "sequence", "node_ids", "main_resource_ids", "single_point_risk", "estimated_hours", "integration_overhead_hours", "capability_increment", "unlock_rule"],
       "properties": {
         "id": {"type": "string", "pattern": "^stage-[a-z0-9-]+$"},
         "title": {"type": "string"},
         "sequence": {"type": "integer", "minimum": 1},
         "node_ids": {"type": "array", "items": {"type": "string"}},
+        "main_resource_ids": {"type": "array", "items": {"type": "string"}},
+        "single_point_risk": {"type": ["string", "null"]},
         "estimated_hours": {"type": "number", "minimum": 0},
         "integration_overhead_hours": {"type": "number", "minimum": 0},
         "capability_increment": {"type": "string"},
@@ -338,7 +481,7 @@
       "required": ["id", "type", "source", "result", "checked_at", "confidence"],
       "properties": {
         "id": {"type": "string", "pattern": "^evidence-[a-z0-9-]+$"},
-        "type": {"enum": ["work_sample", "micro_task", "short_test", "verified_record", "self_report", "source_check", "user_confirmation", "system_validation"]},
+        "type": {"enum": ["work_sample", "micro_task", "short_test", "verified_record", "self_report", "source_check", "user_confirmation", "system_validation", "research_query", "content_inspection", "page_validation", "conversation_trace", "tool_trace", "license_check", "agent_decision"]},
         "source": {"type": "string"},
         "result": {"type": "string"},
         "checked_at": {"type": "string", "format": "date-time"},

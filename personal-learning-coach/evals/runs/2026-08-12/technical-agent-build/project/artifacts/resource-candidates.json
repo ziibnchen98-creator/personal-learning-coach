@@ -1,0 +1,345 @@
+{
+  "node": "N08",
+  "status": "passed",
+  "updated_at": "2026-08-12T10:30:00Z",
+  "data": [
+    {
+      "id": "res-video-course",
+      "title": "OpenAI Agents SDK Tutorial (FULL SERIES)",
+      "url": "https://www.youtube.com/watch?v=gFcAfU3V1Zo",
+      "source_type": "YouTube chaptered tutorial",
+      "content_kind": "course",
+      "resource_role": "backbone",
+      "author": "Kody Simpson",
+      "published_at": "2025-04-15",
+      "checked_at": "2026-08-12T10:30:00Z",
+      "access_status": "accessible",
+      "access_constraints": [],
+      "cost": 0,
+      "language": [
+        "en"
+      ],
+      "license": "YouTube standard terms; route links to the video and paraphrases observations only",
+      "usage_scope": "link",
+      "verification_status": "verified",
+      "coverage_node_ids": [
+        "node-runtime",
+        "node-safety"
+      ],
+      "source_ledger_ids": [
+        "source-video-course"
+      ],
+      "research_run_ids": [
+        "research-youtube",
+        "research-open-web"
+      ],
+      "inspection_evidence_ids": [
+        "inspection-video-course"
+      ],
+      "total_duration_hours": 1.72,
+      "selected_duration_hours": 0.9,
+      "prerequisites": [
+        "Basic Python"
+      ],
+      "applicable_version": "Published 2025-04-15",
+      "subtitle_status": "available",
+      "impact_level": "high",
+      "risk_ids": [
+        "risk-version-drift"
+      ],
+      "status": "selected",
+      "fallback_ids": [
+        "res-quickstart",
+        "res-guardrails"
+      ],
+      "selection_reason": "The single chaptered sequence supplies a coherent spine from setup through tools, guardrails, context, tracing, and a project; official docs independently verify behavior",
+      "rejection_reason": null
+    },
+    {
+      "id": "res-quickstart",
+      "title": "OpenAI Agents SDK Python Quickstart",
+      "url": "https://openai.github.io/openai-agents-python/quickstart/",
+      "source_type": "official documentation",
+      "content_kind": "documentation",
+      "resource_role": "stage_main",
+      "author": "OpenAI",
+      "published_at": null,
+      "checked_at": "2026-08-12T10:30:00Z",
+      "access_status": "accessible",
+      "access_constraints": [],
+      "cost": 0,
+      "language": [
+        "en"
+      ],
+      "license": "Repository documentation is MIT licensed; route uses links and original summaries",
+      "usage_scope": "link",
+      "verification_status": "verified",
+      "coverage_node_ids": [
+        "node-runtime",
+        "node-integration"
+      ],
+      "source_ledger_ids": [
+        "source-agents-docs"
+      ],
+      "research_run_ids": [
+        "research-open-web",
+        "research-course-official",
+        "research-github"
+      ],
+      "inspection_evidence_ids": [
+        "inspection-quickstart"
+      ],
+      "total_duration_hours": 0.75,
+      "selected_duration_hours": 0.6,
+      "prerequisites": [
+        "Python 3.10+",
+        "OpenAI API key"
+      ],
+      "applicable_version": "Main branch checked 2026-08-12",
+      "subtitle_status": "not_applicable",
+      "impact_level": "high",
+      "risk_ids": [
+        "risk-version-drift"
+      ],
+      "status": "selected",
+      "fallback_ids": [
+        "res-video-course"
+      ],
+      "selection_reason": "Authoritative sequence for installation, Agent, Runner, tools, multi-turn state, and trace viewing",
+      "rejection_reason": null
+    },
+    {
+      "id": "res-guardrails",
+      "title": "OpenAI Agents SDK Guardrails",
+      "url": "https://openai.github.io/openai-agents-python/guardrails/",
+      "source_type": "official documentation",
+      "content_kind": "documentation",
+      "resource_role": "stage_main",
+      "author": "OpenAI",
+      "published_at": null,
+      "checked_at": "2026-08-12T10:30:00Z",
+      "access_status": "accessible",
+      "access_constraints": [],
+      "cost": 0,
+      "language": [
+        "en"
+      ],
+      "license": "Repository documentation is MIT licensed; route uses links and original summaries",
+      "usage_scope": "link",
+      "verification_status": "verified",
+      "coverage_node_ids": [
+        "node-safety"
+      ],
+      "source_ledger_ids": [
+        "source-guardrails-docs"
+      ],
+      "research_run_ids": [
+        "research-open-web",
+        "research-course-official",
+        "research-github"
+      ],
+      "inspection_evidence_ids": [
+        "inspection-guardrails"
+      ],
+      "total_duration_hours": 0.6,
+      "selected_duration_hours": 0.45,
+      "prerequisites": [
+        "Agent and Runner basics"
+      ],
+      "applicable_version": "Main documentation checked 2026-08-12",
+      "subtitle_status": "not_applicable",
+      "impact_level": "high",
+      "risk_ids": [
+        "risk-version-drift"
+      ],
+      "status": "selected",
+      "fallback_ids": [
+        "res-video-course"
+      ],
+      "selection_reason": "Authoritative boundary semantics distinguish input, output, and tool guardrails and blocking versus parallel execution",
+      "rejection_reason": null
+    },
+    {
+      "id": "res-tracing",
+      "title": "OpenAI Agents SDK Tracing",
+      "url": "https://openai.github.io/openai-agents-python/tracing/",
+      "source_type": "official documentation",
+      "content_kind": "documentation",
+      "resource_role": "stage_main",
+      "author": "OpenAI",
+      "published_at": null,
+      "checked_at": "2026-08-12T10:30:00Z",
+      "access_status": "accessible",
+      "access_constraints": [],
+      "cost": 0,
+      "language": [
+        "en"
+      ],
+      "license": "Repository documentation is MIT licensed; route uses links and original summaries",
+      "usage_scope": "link",
+      "verification_status": "verified",
+      "coverage_node_ids": [
+        "node-safety",
+        "node-integration"
+      ],
+      "source_ledger_ids": [
+        "source-tracing-docs"
+      ],
+      "research_run_ids": [
+        "research-open-web",
+        "research-course-official",
+        "research-github"
+      ],
+      "inspection_evidence_ids": [
+        "inspection-tracing"
+      ],
+      "total_duration_hours": 0.75,
+      "selected_duration_hours": 0.45,
+      "prerequisites": [
+        "A runnable Runner invocation"
+      ],
+      "applicable_version": "Main documentation checked 2026-08-12",
+      "subtitle_status": "not_applicable",
+      "impact_level": "high",
+      "risk_ids": [
+        "risk-sensitive-traces"
+      ],
+      "status": "selected",
+      "fallback_ids": [
+        "res-video-course"
+      ],
+      "selection_reason": "Authoritative explanation of trace/span hierarchy, default events, flush behavior, and sensitive-data controls",
+      "rejection_reason": null
+    },
+    {
+      "id": "res-examples",
+      "title": "OpenAI Agents SDK examples index",
+      "url": "https://openai.github.io/openai-agents-python/examples/",
+      "source_type": "official runnable examples",
+      "content_kind": "practice",
+      "resource_role": "practice",
+      "author": "OpenAI",
+      "published_at": null,
+      "checked_at": "2026-08-12T10:30:00Z",
+      "access_status": "accessible",
+      "access_constraints": [],
+      "cost": 0,
+      "language": [
+        "en"
+      ],
+      "license": "MIT licensed repository examples; learner writes original prototype and does not redistribute copied examples",
+      "usage_scope": "link",
+      "verification_status": "verified",
+      "coverage_node_ids": [
+        "node-integration"
+      ],
+      "source_ledger_ids": [
+        "source-examples-docs"
+      ],
+      "research_run_ids": [
+        "research-practice",
+        "research-github"
+      ],
+      "inspection_evidence_ids": [
+        "inspection-examples"
+      ],
+      "total_duration_hours": 1.0,
+      "selected_duration_hours": 0.35,
+      "prerequisites": [
+        "Quickstart complete"
+      ],
+      "applicable_version": "Main examples index checked 2026-08-12",
+      "subtitle_status": "not_applicable",
+      "impact_level": "medium",
+      "risk_ids": [],
+      "status": "selected",
+      "fallback_ids": [
+        "res-quickstart"
+      ],
+      "selection_reason": "Provides inspectable patterns for tools, guardrails, deterministic workflows, lifecycle, and human-in-the-loop without prescribing the learner's final solution",
+      "rejection_reason": null
+    },
+    {
+      "id": "res-academy-intro",
+      "title": "Introduction to Agentic Workflows",
+      "url": "https://academy.openai.com/en/public/clubs/builders-etkn1/videos/unlock-agentic-power-with-the-agents-sdk",
+      "source_type": "official OpenAI Academy video",
+      "content_kind": "video",
+      "resource_role": "rejected",
+      "author": "OpenAI Academy",
+      "published_at": "2025-08-07",
+      "checked_at": "2026-08-12T10:30:00Z",
+      "access_status": "login_required",
+      "access_constraints": [
+        "Page displays 'Sign in or Join the community to continue'"
+      ],
+      "cost": 0,
+      "language": [
+        "en"
+      ],
+      "license": "OpenAI Academy terms; link only",
+      "usage_scope": "link",
+      "verification_status": "needs_verification",
+      "coverage_node_ids": [],
+      "source_ledger_ids": [
+        "source-academy"
+      ],
+      "research_run_ids": [
+        "research-course-official"
+      ],
+      "inspection_evidence_ids": [
+        "inspection-academy-access"
+      ],
+      "total_duration_hours": null,
+      "selected_duration_hours": null,
+      "prerequisites": [],
+      "applicable_version": "Posted 2025-08-07",
+      "subtitle_status": "unknown",
+      "impact_level": "low",
+      "risk_ids": [],
+      "status": "unavailable",
+      "fallback_ids": [],
+      "selection_reason": "Not selected because the check reached a sign-in gate; the public summary was useful only for discovery",
+      "rejection_reason": null
+    },
+    {
+      "id": "res-community-deep-research",
+      "title": "Community deep-research implementation discussion",
+      "url": "https://www.reddit.com/r/OpenAI/comments/1jj0439",
+      "source_type": "community discussion",
+      "content_kind": "community",
+      "resource_role": "rejected",
+      "author": "Reddit community post",
+      "published_at": "2025-03-24",
+      "checked_at": "2026-08-12T10:30:00Z",
+      "access_status": "accessible",
+      "access_constraints": [],
+      "cost": 0,
+      "language": [
+        "en"
+      ],
+      "license": "User-generated community content; link and original summary only",
+      "usage_scope": "link",
+      "verification_status": "verified",
+      "coverage_node_ids": [],
+      "source_ledger_ids": [
+        "source-community"
+      ],
+      "research_run_ids": [
+        "research-community"
+      ],
+      "inspection_evidence_ids": [],
+      "total_duration_hours": null,
+      "selected_duration_hours": null,
+      "prerequisites": [],
+      "applicable_version": "Community snapshot checked 2026-08-12",
+      "subtitle_status": "not_applicable",
+      "impact_level": "low",
+      "risk_ids": [],
+      "status": "rejected",
+      "fallback_ids": [],
+      "selection_reason": "Used only to discover implementation concerns around tracing and workflow decomposition",
+      "rejection_reason": "Community experience is not authoritative enough to define SDK behavior or acceptance criteria"
+    }
+  ]
+}

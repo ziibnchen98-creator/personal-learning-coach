@@ -1,0 +1,92 @@
+{
+  "node": "N12",
+  "status": "passed",
+  "updated_at": "2026-08-12T08:30:00Z",
+  "data": [
+    {
+      "id": "challenge-preparation",
+      "node_id": "node-preparation",
+      "title": "One-page boundary preparation",
+      "task": "Convert the live situation into facts, interests, boundary, minimum ask, BATNA, and three objections",
+      "deliverable": "One-page preparation sheet",
+      "rubric": [
+        {
+          "criterion": "Specificity",
+          "pass_condition": "Separates observable facts from interpretations and states one bounded request"
+        },
+        {
+          "criterion": "Resilience",
+          "pass_condition": "Includes a feasible follow-up/BATNA and responses to three objections"
+        }
+      ],
+      "common_error_causes": [
+        "Listing complaints instead of observable work ownership",
+        "Treating BATNA as a threat"
+      ],
+      "remediation_node_ids": [
+        "node-preparation"
+      ],
+      "transfer_scenario": "A colleague, rather than the manager, repeatedly shifts work ownership",
+      "judgment_prompt": "Choose which of two requests is specific enough to negotiate and explain why"
+    },
+    {
+      "id": "challenge-conversation",
+      "node_id": "node-conversation",
+      "title": "Three-branch manager role play",
+      "task": "Run a ten-minute rehearsal covering deflection, urgency pressure, and ownership disagreement",
+      "deliverable": "Audio or written transcript of a consented mock conversation plus rubric",
+      "rubric": [
+        {
+          "criterion": "Inquiry",
+          "pass_condition": "Asks at least two information-seeking questions before rebuttal"
+        },
+        {
+          "criterion": "Boundary",
+          "pass_condition": "States observation, impact, request, and next step without blame"
+        },
+        {
+          "criterion": "Pushback",
+          "pass_condition": "Acknowledges concern and returns to the concrete ownership decision in all three branches"
+        }
+      ],
+      "common_error_causes": [
+        "Overexplaining",
+        "Accepting vague follow-up language",
+        "Using listening as silent agreement"
+      ],
+      "remediation_node_ids": [
+        "node-preparation",
+        "node-conversation"
+      ],
+      "transfer_scenario": "Manager agrees with the concern but refuses to assign an owner",
+      "judgment_prompt": "Identify the reply that preserves relationship and boundary without escalating"
+    },
+    {
+      "id": "challenge-followthrough",
+      "node_id": "node-followthrough",
+      "title": "Neutral recap and transfer",
+      "task": "Draft a five-sentence recap and adapt it to a changed colleague-boundary scenario",
+      "deliverable": "Meeting recap plus changed-context version",
+      "rubric": [
+        {
+          "criterion": "Agreement trace",
+          "pass_condition": "Names owner, scope, due point, and unresolved issue without blame"
+        },
+        {
+          "criterion": "Transfer",
+          "pass_condition": "Keeps the mechanism while changing language and stakeholders"
+        }
+      ],
+      "common_error_causes": [
+        "Recap re-argues the conversation",
+        "Leaving ownership implicit"
+      ],
+      "remediation_node_ids": [
+        "node-conversation",
+        "node-followthrough"
+      ],
+      "transfer_scenario": "A peer asks for recurring help outside the agreed boundary",
+      "judgment_prompt": "Diagnose which recap sentence invites future ambiguity"
+    }
+  ]
+}

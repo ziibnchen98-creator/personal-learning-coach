@@ -1,0 +1,14 @@
+{
+  "node": "N11",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:28:13Z",
+  "data": {
+    "status": "blocked_before_scheduling",
+    "reason": "No stage can be scheduled safely until node-interface-contract is resolved.",
+    "safe_alternatives": [
+      "Provide an authorized internal contract packet or redacted sample set.",
+      "Replace Acme Orion-927 with a public API that has inspectable documentation and examples.",
+      "Reduce the project goal to generic interface-design concepts only."
+    ]
+  }
+}

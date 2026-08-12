@@ -1,0 +1,32 @@
+{
+  "project_id": "proj-agent-learning-route-fork",
+  "project_version": "0.1.0",
+  "summary_version": "0.1.0",
+  "status": "discovering",
+  "goal": "我想学 Agent，但两个终点同样重要",
+  "real_task": "Awaiting endpoint decision",
+  "assumptions": [
+    "Both candidate directions matter equally at the current moment",
+    "No additional distinguishing context is available yet"
+  ],
+  "can_do": "Awaiting endpoint decision",
+  "capability_boundary": "No route is selected until the user resolves the saved fork",
+  "total_hours": 0,
+  "weekly_hours": 0,
+  "estimated_weeks": 0,
+  "stages": [],
+  "schedule_block_ids": [],
+  "main_resource_ids": [],
+  "gaps": [
+    "unknown-endpoint-choice"
+  ],
+  "conflicts": [],
+  "exclusions": [],
+  "user_skipped": [],
+  "access_issues": [],
+  "unverified_resources": [],
+  "risks": [
+    "The route cannot be modeled safely until one immediate endpoint is chosen"
+  ],
+  "change_request_instructions": "Reply with one endpoint choice only: product judgement or Python development."
+}

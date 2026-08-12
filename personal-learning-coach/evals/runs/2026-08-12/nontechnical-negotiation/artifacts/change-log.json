@@ -1,0 +1,34 @@
+{
+  "node": "N15",
+  "status": "passed",
+  "updated_at": "2026-08-12T08:30:00Z",
+  "data": [
+    {
+      "change_id": "change-scope-boundary-only",
+      "timestamp": "2026-08-12T08:30:00Z",
+      "change_type": "target",
+      "reason": "Learner clarified boundary setting, not compensation or promotion",
+      "changed_ids": [
+        "target-contract",
+        "node-preparation",
+        "node-conversation",
+        "node-followthrough"
+      ],
+      "affected_ids": [
+        "stage-prepare",
+        "stage-rehearse",
+        "stage-close",
+        "block-preparation",
+        "block-conversation",
+        "block-followthrough"
+      ],
+      "unaffected_ids": [
+        "privacy-note"
+      ],
+      "capability_boundary_changed": true,
+      "prior_version": "0.1.0",
+      "new_version": "1.0.0",
+      "summary": "Narrowed route to one upcoming boundary conversation and removed compensation content"
+    }
+  ]
+}

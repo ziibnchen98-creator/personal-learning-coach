@@ -1,0 +1,27 @@
+{
+  "node": "AGENT",
+  "status": "passed",
+  "updated_at": "2026-08-12T10:30:00Z",
+  "data": [
+    {
+      "id": "dependency-guardrails-minimum",
+      "node_ids": [
+        "node-safety"
+      ],
+      "conflict": "The learner wanted the fastest possible build and proposed skipping guardrails",
+      "dependency_relation": "The target claims bounded tool-assisted behavior; at least one enforced boundary and negative test are necessary evidence",
+      "impact_if_skipped": "The route could only claim a happy-path demo, not a bounded support-triage agent",
+      "full_path": "Study input, output, and tool guardrails and build a policy matrix",
+      "minimal_path": "Implement one blocking input guardrail for unrelated advice and one negative test in 45 minutes",
+      "recommendation": "Keep the minimum path now and defer the policy matrix until after the prototype",
+      "user_decision": "accepted_minimum",
+      "decision_evidence_ids": [
+        "evidence-dependency-decision"
+      ],
+      "capability_boundary_impact": "No shrink: bounded single-agent prototype remains supported; comprehensive policy safety stays excluded",
+      "task_impact": "One out-of-scope request becomes a required scenario",
+      "acceptance_impact": "Pass requires the guardrail to trip before a lookup tool runs",
+      "status": "resolved"
+    }
+  ]
+}

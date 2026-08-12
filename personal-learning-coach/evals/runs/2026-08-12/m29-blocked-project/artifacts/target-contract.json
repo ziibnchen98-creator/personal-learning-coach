@@ -1,0 +1,35 @@
+{
+  "node": "N03",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:28:13Z",
+  "data": {
+    "version": "1.0.0",
+    "real_task": "Independently implement a production integration against the internal Acme Orion-927 Agent API.",
+    "capability_statement": "At present the learner can only prepare a blocker-aware integration dossier template and explain why Acme-specific implementation cannot start safely; the project cannot yet claim independent production integration capability.",
+    "mastery_level": "independent",
+    "deliverables": [
+      "Blocked project record with preserved search evidence",
+      "Explicit blocker statement and capability impact",
+      "Safe alternatives for recovery"
+    ],
+    "capability_boundary": "Excludes any claim about Acme-specific auth, endpoint inventory, payload schema, quotas, error handling, environments, runtime behavior, or deployment steps because none of those were verified in the collected evidence.",
+    "exclusions": [
+      "No fabricated private interface details",
+      "No HTML learning plan while the route is blocked",
+      "No generic public course substituted as proof of Acme-specific behavior"
+    ],
+    "success_evidence": [
+      "A sanctioned Acme-specific contract packet becomes available",
+      "Or the target is replaced with a public API that has inspectable docs and examples",
+      "Or the goal is explicitly reduced to generic interface-design concepts only"
+    ],
+    "assumptions": [
+      "The route must stop at any point where continuing would require guessed proprietary details.",
+      "The current run may preserve search evidence and safe alternatives even though it cannot complete the route."
+    ],
+    "risks": [
+      "Without sanctioned contract evidence, every implementation claim would be speculative and unsafe."
+    ],
+    "confirmed": false
+  }
+}

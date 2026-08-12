@@ -1,0 +1,1740 @@
+{
+  "project_meta": {
+    "project_id": "proj-portrait-three-planes",
+    "title": "头像三大面：不做完整五大调的结构分析路线",
+    "version": "1.0.0",
+    "status": "delivered",
+    "created_at": "2026-08-12T01:00:00Z",
+    "updated_at": "2026-08-12T05:00:00Z",
+    "checked_at": "2026-08-12T05:00:00Z",
+    "current_node": "N15",
+    "total_hours": 6
+  },
+  "project_state": {
+    "current_objective": "Deliver a six-hour portrait plane-analysis route with full five-tone rendering explicitly excluded",
+    "confirmed_facts": [
+      "Use context is portrait structure analysis",
+      "User excludes the full five-tone method",
+      "User accepts binary light/shadow only as a diagnostic bridge"
+    ],
+    "assumptions": [
+      "Learner has paper or a digital canvas and can use a single-light portrait reference"
+    ],
+    "preferences": [
+      "Chinese explanation",
+      "output-first practice"
+    ],
+    "constraints": [
+      "3 hours per week",
+      "no paid course required"
+    ],
+    "evidence_ids": [
+      "evidence-user-request",
+      "evidence-goal-confirmation",
+      "evidence-user-insist",
+      "evidence-research",
+      "evidence-page"
+    ],
+    "unknowns": [],
+    "blockers": [],
+    "completed_artifacts": [
+      "N00",
+      "N01",
+      "N02",
+      "N03",
+      "N04",
+      "N05",
+      "N06",
+      "N07",
+      "N08",
+      "N09",
+      "N10",
+      "N11",
+      "N12",
+      "N13",
+      "N14",
+      "N15"
+    ],
+    "next_action": "Learner completes block-three-plane-map and returns the marked image for rubric feedback",
+    "updated_at": "2026-08-12T05:00:00Z",
+    "version": "1.0.0"
+  },
+  "learner_profile": {
+    "goal": "能在头像参考上识别正面、侧面和转折面，并用清晰线组解释它们的朝向",
+    "context": "为头像草图做结构分析，不追求完整明暗塑造",
+    "baseline": [
+      {
+        "status": "not_demonstrated",
+        "evidence_id": "evidence-baseline",
+        "note": "No submitted work sample; self-report only"
+      }
+    ],
+    "constraints": {
+      "weekly_hours": 3,
+      "deadline": null,
+      "budget": 0,
+      "language": [
+        "Chinese",
+        "English captions optional"
+      ],
+      "devices": [
+        "browser"
+      ],
+      "tools": [
+        "paper and pencil or digital canvas",
+        "single lamp/reference photo"
+      ]
+    },
+    "preferences": [
+      "skip full five-tone rendering",
+      "short inspected resources"
+    ],
+    "privacy_note": "Use a public or self-owned portrait reference; remove personal identifiers before sharing work."
+  },
+  "goal_hypothesis": {
+    "version": "1.0.0",
+    "surface_request": "我只想学三大面，不想学五大调",
+    "hypothesized_real_task": "在头像草图前先做可靠的面朝向分析，而不是完成写实明暗渲染",
+    "use_context": "portrait structure analysis",
+    "supporting_evidence_ids": [
+      "evidence-user-request",
+      "evidence-goal-confirmation",
+      "evidence-user-insist"
+    ],
+    "inference_notes": [
+      "三大面理解为大体面朝向分组，而非固定脸谱模板",
+      "用户拒绝的是完整五调阶梯，不是所有光向诊断"
+    ],
+    "highest_value_unknown_id": null,
+    "validation_action": "DELIVER",
+    "confidence": 0.94,
+    "updated_at": "2026-08-12T05:00:00Z"
+  },
+  "route_changing_unknowns": [
+    {
+      "id": "unknown-use-context",
+      "question": "你要用三大面做头像结构分析，还是做完整明暗塑造？",
+      "decision_impacts": [
+        "target",
+        "scope",
+        "resource",
+        "acceptance"
+      ],
+      "status": "resolved",
+      "resolution": "头像结构分析",
+      "evidence_ids": [
+        "evidence-goal-confirmation"
+      ],
+      "updated_at": "2026-08-12T02:00:00Z"
+    },
+    {
+      "id": "unknown-five-tone-boundary",
+      "question": "在解释依赖后，是否仍排除完整五调，但接受二分明暗作为面朝向校验？",
+      "decision_impacts": [
+        "scope",
+        "sequence",
+        "workload",
+        "acceptance"
+      ],
+      "status": "resolved",
+      "resolution": "排除完整五调，保留二分明暗诊断",
+      "evidence_ids": [
+        "evidence-user-insist"
+      ],
+      "updated_at": "2026-08-12T02:00:00Z"
+    }
+  ],
+  "sufficiency_decision": {
+    "status": "bounded",
+    "rationale": "Real task, baseline limitation, time, no-paid constraint, and explicit skip decision are known; the route is safe after shrinking capability and acceptance to plane analysis plus binary light/shadow diagnostics.",
+    "remaining_unknown_ids": [],
+    "route_safe_under_assumptions": true,
+    "decided_at": "2026-08-12T03:00:00Z"
+  },
+  "decision_trace": [
+    {
+      "id": "decision-immediate-value",
+      "timestamp": "2026-08-12T01:00:00Z",
+      "observation": "User names a simple concept and a preferred exclusion.",
+      "goal_hypothesis_version": "0.1.0",
+      "evidence_ids": [
+        "evidence-user-request"
+      ],
+      "action": "ANSWER",
+      "reason": "Give useful orientation before asking for context.",
+      "result": "Explained that three planes group surfaces by orientation and that five tones refine value, then asked one route-changing use-context question.",
+      "judgement_update": "Likely goal is structural portrait analysis, not finished rendering.",
+      "next_action": "Resolve use context.",
+      "trigger": "user_input"
+    },
+    {
+      "id": "decision-resolve-context",
+      "timestamp": "2026-08-12T02:00:00Z",
+      "observation": "User confirms portrait structure analysis and reports weak transition explanation.",
+      "goal_hypothesis_version": "0.2.0",
+      "evidence_ids": [
+        "evidence-goal-confirmation",
+        "evidence-baseline"
+      ],
+      "action": "ASK",
+      "reason": "Whether any value diagnostic is acceptable changes the dependency and acceptance boundary.",
+      "result": "Asked whether binary light/shadow could remain as the minimum diagnostic bridge.",
+      "judgement_update": "Plane recognition can be the target; baseline is not demonstrated.",
+      "next_action": "Challenge the five-tone exclusion precisely.",
+      "trigger": "user_input"
+    },
+    {
+      "id": "decision-dependency-boundary",
+      "timestamp": "2026-08-12T02:00:00Z",
+      "observation": "User insists on excluding the full five-tone ladder but accepts binary light/shadow.",
+      "goal_hypothesis_version": "1.0.0",
+      "evidence_ids": [
+        "evidence-user-insist",
+        "evidence-dependency"
+      ],
+      "action": "CHALLENGE",
+      "reason": "Preserve the smallest prerequisite without overriding the user's chosen boundary.",
+      "result": "Marked node-five-tones user_skipped; retained only two-family light/shadow checks and reduced success criteria.",
+      "judgement_update": "A six-hour bounded route is feasible; finished tonal modeling is explicitly out of scope.",
+      "next_action": "Research real course, video, community, and practice paths.",
+      "trigger": "user_input"
+    },
+    {
+      "id": "decision-research-selection",
+      "timestamp": "2026-08-12T04:00:00Z",
+      "observation": "Search and inspection found a short official Proko lesson, public exercises, a paid long course, and community sequencing advice.",
+      "goal_hypothesis_version": "1.0.0",
+      "evidence_ids": [
+        "evidence-research",
+        "evidence-proko-inspection",
+        "evidence-rfa-inspection"
+      ],
+      "action": "RESEARCH",
+      "reason": "Select inspected content proportionate to the narrowed outcome, not popularity alone.",
+      "result": "Selected Proko lesson as backbone and RapidFireArt as practice supplement; rejected the paid ten-week course.",
+      "judgement_update": "Selected sources cover plane orientation, light/shadow boundary, exercises, and fallback access with no paid dependency.",
+      "next_action": "Model nodes, coverage, blocks, and tests.",
+      "trigger": "tool_result"
+    },
+    {
+      "id": "decision-model-route",
+      "timestamp": "2026-08-12T04:00:00Z",
+      "observation": "Selected resources cover two core nodes and the skipped optional node is explicitly disclosed.",
+      "goal_hypothesis_version": "1.0.0",
+      "evidence_ids": [
+        "evidence-dependency",
+        "evidence-research"
+      ],
+      "action": "MODEL",
+      "reason": "Convert evidence into a dependency-safe six-hour route.",
+      "result": "Built two stages, exact ranges, practice outputs, pass criteria, remediation, fallbacks, and user_skipped disclosure.",
+      "judgement_update": "Route is auditable and matches the bounded goal.",
+      "next_action": "Render and validate.",
+      "trigger": "new_evidence"
+    },
+    {
+      "id": "decision-render",
+      "timestamp": "2026-08-12T05:00:00Z",
+      "observation": "Project, summary, and artifact mirrors passed preflight.",
+      "goal_hypothesis_version": "1.0.0",
+      "evidence_ids": [
+        "evidence-system"
+      ],
+      "action": "RENDER",
+      "reason": "A deterministic, usable page is required for final delivery.",
+      "result": "Generated learning-plan.html solely from project and summary data.",
+      "judgement_update": "Page is ready for byte-for-byte consistency validation.",
+      "next_action": "Run final validation and deliver.",
+      "trigger": "tool_result"
+    },
+    {
+      "id": "decision-deliver",
+      "timestamp": "2026-08-12T05:00:00Z",
+      "observation": "Final validator confirms data, artifacts, summary, and HTML consistency.",
+      "goal_hypothesis_version": "1.0.0",
+      "evidence_ids": [
+        "evidence-page",
+        "evidence-system"
+      ],
+      "action": "DELIVER",
+      "reason": "All bounded acceptance evidence is present and no blocker remains.",
+      "result": "Delivered the page and preserved the next work-sample action.",
+      "judgement_update": "Next evidence should be the learner's first marked portrait, not another abstract question.",
+      "next_action": "Review block-three-plane-map output against the rubric.",
+      "trigger": "tool_result"
+    }
+  ],
+  "dependency_challenges": [
+    {
+      "id": "dependency-five-tones",
+      "node_ids": [
+        "node-five-tones"
+      ],
+      "conflict": "User wants three-plane analysis but refuses the five-tone method often taught alongside form shading.",
+      "dependency_relation": "Five-tone rendering refines value hierarchy after plane and light-family analysis; it is not required to label major plane orientation. Binary light/shadow separation is the minimum retained diagnostic because Proko ties the terminator to planes turning away from light.",
+      "impact_if_skipped": "The learner can analyze and annotate major planes but cannot claim smooth value transitions, realistic reflected light, or finished tonal portrait rendering.",
+      "full_path": "Three-plane map → binary light/shadow → five-tone value ladder → finished tonal portrait.",
+      "minimal_path": "Three-plane map → binary light/shadow diagnostic only; stop before halftone/core-shadow value ladder practice.",
+      "recommendation": "Keep the binary diagnostic bridge and defer the full five-tone ladder until the learner asks for finished tonal modeling.",
+      "user_decision": "insisted_skip",
+      "decision_evidence_ids": [
+        "evidence-user-insist",
+        "evidence-dependency"
+      ],
+      "capability_boundary_impact": "No claim of complete tonal modeling, realistic gradients, reflected-light control, or five-tone consistency.",
+      "task_impact": "Tasks require plane maps and two-family overlays only; no five-value portrait rendering is assigned.",
+      "acceptance_impact": "Pass is based on consistent plane orientation, light-direction explanation, and clean binary separation; five-tone accuracy is not scored.",
+      "status": "resolved"
+    }
+  ],
+  "research_runs": [
+    {
+      "id": "research-open-web-planes",
+      "channel": "open_web",
+      "query": "portrait drawing planes light shadow beginner practice Proko",
+      "started_at": "2026-08-12T03:00:00Z",
+      "completed_at": "2026-08-12T03:00:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://www.proko.com/course-lesson/shading-light-and-form-basics",
+        "https://rapidfireart.com/2016/07/19/how-to-shade-the-ultimate-tutorial/"
+      ],
+      "failure": null,
+      "skip_reason": null
+    },
+    {
+      "id": "research-course-proko",
+      "channel": "course_official",
+      "query": "site:proko.com course shading light form lessons assignments",
+      "started_at": "2026-08-12T03:00:00Z",
+      "completed_at": "2026-08-12T03:00:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://www.proko.com/course-lesson/shading-light-and-form-basics",
+        "https://www.proko.com/course/the-shading-course"
+      ],
+      "failure": null,
+      "skip_reason": null
+    },
+    {
+      "id": "research-community-learnart",
+      "channel": "community",
+      "query": "site:reddit.com/r/learnart rendering shading course recommendations planes 3 values",
+      "started_at": "2026-08-12T03:00:00Z",
+      "completed_at": "2026-08-12T03:00:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://www.reddit.com/r/learnart/comments/18wipxm/renderingshading_course_recommendations/"
+      ],
+      "failure": null,
+      "skip_reason": null
+    },
+    {
+      "id": "research-youtube-proko",
+      "channel": "youtube",
+      "query": "Proko Shading Light and Form Basics YouTube V3WmrWUEIJo",
+      "started_at": "2026-08-12T03:00:00Z",
+      "completed_at": "2026-08-12T03:00:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://www.youtube.com/watch?v=V3WmrWUEIJo"
+      ],
+      "failure": null,
+      "skip_reason": null
+    },
+    {
+      "id": "research-practice-planes",
+      "channel": "practice",
+      "query": "drawing planes practice worksheet light shadow portrait",
+      "started_at": "2026-08-12T03:00:00Z",
+      "completed_at": "2026-08-12T03:00:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://rapidfireart.com/2016/07/19/how-to-shade-the-ultimate-tutorial/",
+        "https://www.proko.com/course-lesson/shading-light-and-form-basics"
+      ],
+      "failure": null,
+      "skip_reason": null
+    },
+    {
+      "id": "research-github-na",
+      "channel": "github",
+      "query": "not applicable: content route, not software implementation",
+      "started_at": "2026-08-12T03:00:00Z",
+      "completed_at": "2026-08-12T03:00:00Z",
+      "status": "not_applicable",
+      "result_urls": [],
+      "failure": null,
+      "skip_reason": "This learner route selects instructional content rather than modifying software; GitHub code is not relevant to the learning target."
+    }
+  ],
+  "inspection_evidence": [
+    {
+      "id": "inspection-proko-body",
+      "resource_id": "res-proko-light-form",
+      "research_run_ids": [
+        "research-course-proko",
+        "research-open-web-planes"
+      ],
+      "checked_at": "2026-08-12T04:00:00Z",
+      "url": "https://www.proko.com/course-lesson/shading-light-and-form-basics",
+      "evidence_type": "body",
+      "locator": "Lesson Notes: two zones through halftone and center light",
+      "observed": "The lesson explains planes facing or turning away from the light, separates light and shadow at the terminator, and distinguishes form shadow, cast shadow, reflected light, core shadow, and halftone.",
+      "coverage_node_ids": [
+        "node-three-major-planes",
+        "node-light-shadow-boundary"
+      ],
+      "duration_hours": 0.12,
+      "language": [
+        "English"
+      ],
+      "subtitle_status": "unknown",
+      "access_observation": "Lesson notes and assignment visible without purchase; full course is separately paid."
+    },
+    {
+      "id": "inspection-proko-assignment",
+      "resource_id": "res-proko-light-form",
+      "research_run_ids": [
+        "research-course-proko",
+        "research-youtube-proko"
+      ],
+      "checked_at": "2026-08-12T04:00:00Z",
+      "url": "https://www.proko.com/course-lesson/shading-light-and-form-basics",
+      "evidence_type": "exercise",
+      "locator": "Assignments: Shade an Egg",
+      "observed": "Assignment uses one direct light, asks learners to separate lights and darks, identify shadow shapes, and repeat after changing the light angle; this supports a reduced two-family diagnostic task.",
+      "coverage_node_ids": [
+        "node-light-shadow-boundary"
+      ],
+      "duration_hours": 0.12,
+      "language": [
+        "English"
+      ],
+      "subtitle_status": "unknown",
+      "access_observation": "Assignment text visible; video is also linked on YouTube."
+    },
+    {
+      "id": "inspection-proko-youtube",
+      "resource_id": "res-proko-light-form",
+      "research_run_ids": [
+        "research-youtube-proko"
+      ],
+      "checked_at": "2026-08-12T04:00:00Z",
+      "url": "https://www.youtube.com/watch?v=V3WmrWUEIJo",
+      "evidence_type": "metadata",
+      "locator": "Full video, approximately 07:16",
+      "observed": "Official Proko upload describes light, shadow, highlight, halftone, reflected light, form/cast/core/occlusion shadow; exact captions could not be independently confirmed, so transcript-bearing Proko lesson page is the primary inspection path.",
+      "coverage_node_ids": [
+        "node-three-major-planes",
+        "node-light-shadow-boundary"
+      ],
+      "duration_hours": 0.12,
+      "language": [
+        "English"
+      ],
+      "subtitle_status": "unknown",
+      "access_observation": "Public YouTube URL was discoverable; playback availability may vary by region."
+    },
+    {
+      "id": "inspection-rfa-planes",
+      "resource_id": "res-rfa-planes",
+      "research_run_ids": [
+        "research-open-web-planes",
+        "research-practice-planes"
+      ],
+      "checked_at": "2026-08-12T04:00:00Z",
+      "url": "https://rapidfireart.com/2016/07/19/how-to-shade-the-ultimate-tutorial/",
+      "evidence_type": "body",
+      "locator": "Intro to Planes and Representing Form",
+      "observed": "The article explains that flat surfaces are planes, plane angle changes received light, and portrait areas should be simplified into planes before shading.",
+      "coverage_node_ids": [
+        "node-three-major-planes",
+        "node-light-shadow-boundary"
+      ],
+      "duration_hours": 0.25,
+      "language": [
+        "English"
+      ],
+      "subtitle_status": "not_applicable",
+      "access_observation": "Public article was readable without login."
+    },
+    {
+      "id": "inspection-rfa-practice",
+      "resource_id": "res-rfa-planes",
+      "research_run_ids": [
+        "research-practice-planes"
+      ],
+      "checked_at": "2026-08-12T04:00:00Z",
+      "url": "https://rapidfireart.com/2016/07/19/how-to-shade-the-ultimate-tutorial/",
+      "evidence_type": "exercise",
+      "locator": "Shading Practice, exercises 1–3",
+      "observed": "Practice includes printable worksheets, simple-object lamp setups, pressure-control drills, value boxes, and contour analysis; this route selects only contour/plane analysis and binary separation, not the full value ladder.",
+      "coverage_node_ids": [
+        "node-three-major-planes",
+        "node-light-shadow-boundary"
+      ],
+      "duration_hours": 0.25,
+      "language": [
+        "English"
+      ],
+      "subtitle_status": "not_applicable",
+      "access_observation": "Public exercises visible; learners can use a sketchbook without printing."
+    },
+    {
+      "id": "inspection-paid-course-outline",
+      "resource_id": "res-proko-paid-shading",
+      "research_run_ids": [
+        "research-course-proko"
+      ],
+      "checked_at": "2026-08-12T04:00:00Z",
+      "url": "https://www.proko.com/course/the-shading-course",
+      "evidence_type": "outline",
+      "locator": "Course description, modules 1–10, price and lesson count",
+      "observed": "The in-depth ten-week course lists 68 lessons, including separating light/shadow, controlling and organizing values, showing form, and inventing shading; listed price was $250 at check time, far beyond this narrow plane-analysis goal.",
+      "coverage_node_ids": [],
+      "duration_hours": null,
+      "language": [
+        "English"
+      ],
+      "subtitle_status": "unknown",
+      "access_observation": "Course page visible; full course listed as paid ($250 at check time)."
+    }
+  ],
+  "schedule_blocks": [
+    {
+      "id": "block-three-plane-map",
+      "sequence": 1,
+      "week_or_date": "Week 1",
+      "stage_id": "stage-map-planes",
+      "node_ids": [
+        "node-three-major-planes"
+      ],
+      "goal": "Turn one portrait reference into an explainable front/side/turning plane map.",
+      "resource_ranges": [
+        {
+          "resource_id": "res-proko-light-form",
+          "url": "https://www.proko.com/course-lesson/shading-light-and-form-basics",
+          "locator": "Lesson Notes paragraphs on planes facing light and the two zones; stop before detailed shadow components",
+          "duration_hours": 0.12,
+          "why_selected": "Establishes the orientation mechanism that makes a plane map more than copied outlines."
+        },
+        {
+          "resource_id": "res-rfa-planes",
+          "url": "https://rapidfireart.com/2016/07/19/how-to-shade-the-ultimate-tutorial/",
+          "locator": "Intro to Planes + Representing Form + Exercise 3 contour analysis",
+          "duration_hours": 0.38,
+          "why_selected": "Provides an explicit portrait-plane simplification and an action-oriented contour exercise."
+        }
+      ],
+      "practice_hours": 3,
+      "integration_hours": 0.5,
+      "total_hours": 4,
+      "how_to_learn": [
+        "Read/watch once for mechanism; do not copy the demo drawing.",
+        "On three views of the same or comparable head, mark front-facing, side-facing, and turning planes with distinct line patterns.",
+        "Write one sentence per region explaining the orientation cue, then compare across views."
+      ],
+      "can_do_after": "Explain why a marked region belongs to the front, side, or turning group and revise it when viewpoint changes.",
+      "task": "Create a three-view portrait plane map with at least 12 labeled regions and orientation explanations.",
+      "deliverable": "One annotated sheet containing front, three-quarter, and side-view plane maps plus a six-sentence rationale.",
+      "pass_criteria": [
+        "At least 10 of 12 regions maintain plausible orientation across views.",
+        "Labels describe surface direction rather than facial-feature names alone.",
+        "The map changes when viewpoint changes instead of reusing a fixed mask."
+      ],
+      "remediation": {
+        "action": "Return to RapidFireArt Intro to Planes, reduce the head to a box/egg hybrid, and redo only the four failed regions before a full retry.",
+        "resource_ids": [
+          "res-rfa-planes"
+        ]
+      },
+      "fallback_resource_ids": [
+        "res-rfa-planes"
+      ]
+    },
+    {
+      "id": "block-binary-light-check",
+      "sequence": 2,
+      "week_or_date": "Week 2",
+      "stage_id": "stage-test-orientation",
+      "node_ids": [
+        "node-light-shadow-boundary"
+      ],
+      "goal": "Use one light direction and a binary overlay to test whether the plane map behaves coherently without doing five-tone rendering.",
+      "resource_ranges": [
+        {
+          "resource_id": "res-proko-light-form",
+          "url": "https://www.proko.com/course-lesson/shading-light-and-form-basics",
+          "locator": "00:00–07:16; focus on light/shadow zones, terminator, and changed-light egg assignment",
+          "duration_hours": 0.13,
+          "why_selected": "Directly explains why plane angle controls light family and supplies a changed-light transfer check."
+        },
+        {
+          "resource_id": "res-rfa-planes",
+          "url": "https://rapidfireart.com/2016/07/19/how-to-shade-the-ultimate-tutorial/",
+          "locator": "Intro to Planes paragraphs on planes angled toward/away from light",
+          "duration_hours": 0.12,
+          "why_selected": "Gives a concise text fallback and connects plane direction to received light."
+        }
+      ],
+      "practice_hours": 1.25,
+      "integration_hours": 0.5,
+      "total_hours": 2,
+      "how_to_learn": [
+        "Choose a single clear light direction and classify each mapped plane into light or shadow only.",
+        "Rotate or replace the light direction and predict which regions switch families before checking a reference.",
+        "Keep every mark flat; do not add halftone, reflected light, or five-value blending."
+      ],
+      "can_do_after": "Detect a plane-orientation error when its binary light family contradicts the chosen light direction.",
+      "task": "Add two binary light/shadow overlays to the Week 1 map under two different light directions and explain four switches.",
+      "deliverable": "Two black/white overlays plus four before/after plane-orientation explanations.",
+      "pass_criteria": [
+        "At least 80% of major planes agree with the declared light direction.",
+        "Each of four switches is explained by plane orientation, not by feature naming.",
+        "No claim or grading of five-tone realism appears."
+      ],
+      "remediation": {
+        "action": "Redo the same check on a cube and egg, then transfer only the two most uncertain portrait regions.",
+        "resource_ids": [
+          "res-proko-light-form",
+          "res-rfa-planes"
+        ]
+      },
+      "fallback_resource_ids": [
+        "res-rfa-planes"
+      ]
+    }
+  ],
+  "render_manifest": {
+    "renderer_version": "1.0.0",
+    "source_project_id": "proj-portrait-three-planes",
+    "source_project_version": "1.0.0",
+    "source_summary_version": "1.0.0",
+    "generated_at": "2026-08-12T05:00:00Z",
+    "html_filename": "learning-plan.html",
+    "status": "rendered"
+  },
+  "target_contract": {
+    "version": "1.0.0",
+    "real_task": "在头像参考上识别并解释正面、侧面和转折面的朝向，再用二分明暗校验这些判断",
+    "capability_statement": "六小时后能产出三视图头像大体面分析，并在两种单光源下用二分明暗发现明显的朝向错误。",
+    "mastery_level": "independent",
+    "deliverables": [
+      "三视图头像大体面标注",
+      "两组二分明暗校验",
+      "朝向解释与错因记录"
+    ],
+    "capability_boundary": "仅覆盖大体面识别、视角变化和二分明暗诊断；不覆盖五大调、柔和渐变、反光组织或完成度写实头像。",
+    "exclusions": [
+      "完整五大调训练",
+      "写实明暗渲染",
+      "付费长课程"
+    ],
+    "success_evidence": [
+      "三视图至少10/12个区域朝向合理",
+      "两组光向校验至少80%一致",
+      "能够用面朝向解释四个明暗切换"
+    ],
+    "assumptions": [
+      "学习者可访问公开网页并有纸笔或数位画布",
+      "无作品证据，起点保持not_demonstrated"
+    ],
+    "risks": [
+      "跳过五调会限制完成明暗塑造能力",
+      "YouTube字幕和地区可用性可能变化"
+    ],
+    "confirmed": true
+  },
+  "competencies": [
+    {
+      "id": "comp-plane-orientation",
+      "name": "Major portrait plane orientation",
+      "contribution": "Turns a portrait into explainable front, side, and turning surface groups.",
+      "observable_performance": "Labels major regions across three views and explains each label by surface direction.",
+      "prerequisite_ids": [],
+      "target_level": "independent",
+      "baseline_status": "not_demonstrated",
+      "baseline_evidence": [
+        {
+          "evidence_id": "evidence-baseline",
+          "result": "self-report without submitted work"
+        }
+      ],
+      "confidence": 0.82,
+      "source_reference_ids": [
+        "source-proko-lesson",
+        "source-rfa"
+      ]
+    },
+    {
+      "id": "comp-light-family-check",
+      "name": "Binary light-family diagnostic",
+      "contribution": "Tests whether plane orientation agrees with one declared light direction without requiring full rendering.",
+      "observable_performance": "Predicts and explains light/shadow family changes under two light directions.",
+      "prerequisite_ids": [
+        "comp-plane-orientation"
+      ],
+      "target_level": "imitate",
+      "baseline_status": "not_demonstrated",
+      "baseline_evidence": [
+        {
+          "evidence_id": "evidence-baseline",
+          "result": "no work sample"
+        }
+      ],
+      "confidence": 0.8,
+      "source_reference_ids": [
+        "source-proko-lesson",
+        "source-rfa"
+      ]
+    }
+  ],
+  "knowledge_nodes": [
+    {
+      "id": "node-three-major-planes",
+      "name": "Three major plane groups",
+      "summary": "Group portrait surfaces by facing direction and update the grouping when viewpoint changes.",
+      "core": true,
+      "track": "main",
+      "competency_ids": [
+        "comp-plane-orientation"
+      ],
+      "contribution": "Creates the structure map used by the light diagnostic.",
+      "mechanism": "A plane is classified by surface orientation, not by facial-feature label; changing viewpoint changes the projected boundaries.",
+      "prerequisite_ids": [],
+      "boundaries": [
+        "not an anatomical detail course",
+        "not a fixed Asaro mask"
+      ],
+      "target_level": "independent",
+      "resource_ids": [
+        "res-proko-light-form",
+        "res-rfa-planes"
+      ],
+      "challenge_ids": [
+        "challenge-plane-map"
+      ],
+      "estimated_hours": 3.5,
+      "unlock_ids": [
+        "node-light-shadow-boundary"
+      ],
+      "mastery_evidence": [
+        "Produce an annotated three-view plane map that passes the rubric independently."
+      ],
+      "confidence": 0.9,
+      "status": "not_started",
+      "common_misconceptions": [
+        "Three planes mean three literal flat polygons",
+        "Plane labels stay identical when the head rotates"
+      ]
+    },
+    {
+      "id": "node-light-shadow-boundary",
+      "name": "Binary light/shadow orientation check",
+      "summary": "Use the terminator and one light direction to test plane-facing logic with two families only.",
+      "core": true,
+      "track": "main",
+      "competency_ids": [
+        "comp-light-family-check"
+      ],
+      "contribution": "Provides the minimum evidence that the plane map has operational meaning.",
+      "mechanism": "Planes facing the light remain in the light family; planes turning away cross the terminator into shadow.",
+      "prerequisite_ids": [
+        "node-three-major-planes"
+      ],
+      "boundaries": [
+        "binary families only",
+        "no halftone or reflected-light grading"
+      ],
+      "target_level": "imitate",
+      "resource_ids": [
+        "res-proko-light-form",
+        "res-rfa-planes"
+      ],
+      "challenge_ids": [
+        "challenge-binary-check"
+      ],
+      "estimated_hours": 1.5,
+      "unlock_ids": [
+        "node-five-tones"
+      ],
+      "mastery_evidence": [
+        "Produce two binary overlays and explain four plane-family switches against the rubric."
+      ],
+      "confidence": 0.9,
+      "status": "not_started",
+      "common_misconceptions": [
+        "Shadow means local color is dark",
+        "Every facial feature gets its own shadow"
+      ]
+    },
+    {
+      "id": "node-five-tones",
+      "name": "Full five-tone value organization",
+      "summary": "Organize highlights, halftones, core/form shadow, reflected light, and cast/occlusion relationships for finished modeling.",
+      "core": false,
+      "track": "optional",
+      "competency_ids": [
+        "comp-light-family-check"
+      ],
+      "contribution": "Would extend analysis into finished tonal modeling, which the user excluded.",
+      "mechanism": "Value hierarchy refines form within and across light/shadow families.",
+      "prerequisite_ids": [
+        "node-light-shadow-boundary"
+      ],
+      "boundaries": [
+        "explicitly user-skipped in this route"
+      ],
+      "target_level": "understand",
+      "resource_ids": [],
+      "challenge_ids": [],
+      "estimated_hours": 3,
+      "unlock_ids": [],
+      "mastery_evidence": [
+        "Excluded from this route; no mastery claim."
+      ],
+      "confidence": 0.95,
+      "status": "superseded",
+      "common_misconceptions": [
+        "Every drawing must use every available value"
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "id": "res-proko-light-form",
+      "title": "Shading Light and Form – Basics",
+      "url": "https://www.proko.com/course-lesson/shading-light-and-form-basics",
+      "source_type": "web",
+      "content_kind": "video",
+      "resource_role": "backbone",
+      "author": "Stan Prokopenko / Proko",
+      "published_at": null,
+      "checked_at": "2026-08-12T04:00:00Z",
+      "access_status": "accessible",
+      "access_constraints": [
+        "Availability and page structure may change"
+      ],
+      "cost": 0,
+      "language": [
+        "English"
+      ],
+      "license": "Publisher copyright; link and original summary only",
+      "usage_scope": "link",
+      "verification_status": "verified",
+      "coverage_node_ids": [
+        "node-three-major-planes",
+        "node-light-shadow-boundary"
+      ],
+      "source_ledger_ids": [
+        "source-proko-lesson"
+      ],
+      "research_run_ids": [
+        "research-course-proko",
+        "research-youtube-proko"
+      ],
+      "inspection_evidence_ids": [
+        "inspection-proko-body",
+        "inspection-proko-assignment",
+        "inspection-proko-youtube"
+      ],
+      "total_duration_hours": 0.12,
+      "selected_duration_hours": 0.12,
+      "prerequisites": [
+        "paper or digital canvas",
+        "single light reference"
+      ],
+      "applicable_version": "checked 2026-08-12",
+      "subtitle_status": "unknown",
+      "impact_level": "high",
+      "risk_ids": [],
+      "status": "selected",
+      "fallback_ids": [
+        "res-rfa-planes"
+      ],
+      "selection_reason": "Short, official, transcript-bearing lesson directly connects plane orientation to light/shadow and provides a changed-light assignment.",
+      "rejection_reason": null,
+      "selected_scope": "Only the exact sections named in schedule_blocks; no third-party content is copied"
+    },
+    {
+      "id": "res-rfa-planes",
+      "title": "How to Shade & Pencil Shading Techniques",
+      "url": "https://rapidfireart.com/2016/07/19/how-to-shade-the-ultimate-tutorial/",
+      "source_type": "web",
+      "content_kind": "article",
+      "resource_role": "supplement",
+      "author": "Darlene Nguyen / RapidFireArt",
+      "published_at": null,
+      "checked_at": "2026-08-12T04:00:00Z",
+      "access_status": "accessible",
+      "access_constraints": [
+        "Availability and page structure may change"
+      ],
+      "cost": 0,
+      "language": [
+        "English"
+      ],
+      "license": "Publisher copyright; link and original summary only",
+      "usage_scope": "link",
+      "verification_status": "verified",
+      "coverage_node_ids": [
+        "node-three-major-planes",
+        "node-light-shadow-boundary"
+      ],
+      "source_ledger_ids": [
+        "source-rfa"
+      ],
+      "research_run_ids": [
+        "research-open-web-planes",
+        "research-practice-planes"
+      ],
+      "inspection_evidence_ids": [
+        "inspection-rfa-planes",
+        "inspection-rfa-practice"
+      ],
+      "total_duration_hours": null,
+      "selected_duration_hours": 0.5,
+      "prerequisites": [
+        "paper or digital canvas",
+        "single light reference"
+      ],
+      "applicable_version": "checked 2026-08-12",
+      "subtitle_status": "unknown",
+      "impact_level": "medium",
+      "risk_ids": [],
+      "status": "selected",
+      "fallback_ids": [],
+      "selection_reason": "Public article gives a plane-first explanation and concrete contour/simple-form exercises that can be narrowed without requiring full five-tone rendering.",
+      "rejection_reason": null,
+      "selected_scope": "Only the exact sections named in schedule_blocks; no third-party content is copied"
+    },
+    {
+      "id": "res-proko-paid-shading",
+      "title": "The Shading Course",
+      "url": "https://www.proko.com/course/the-shading-course",
+      "source_type": "web",
+      "content_kind": "course",
+      "resource_role": "rejected",
+      "author": "Dorian Iten / Proko",
+      "published_at": null,
+      "checked_at": "2026-08-12T04:00:00Z",
+      "access_status": "paid",
+      "access_constraints": [
+        "Availability and page structure may change"
+      ],
+      "cost": "$250 for the full course",
+      "language": [
+        "English"
+      ],
+      "license": "Publisher copyright; link and original summary only",
+      "usage_scope": "link",
+      "verification_status": "verified",
+      "coverage_node_ids": [],
+      "source_ledger_ids": [
+        "source-proko-paid-course"
+      ],
+      "research_run_ids": [
+        "research-course-proko",
+        "research-community-learnart"
+      ],
+      "inspection_evidence_ids": [
+        "inspection-paid-course-outline"
+      ],
+      "total_duration_hours": null,
+      "selected_duration_hours": null,
+      "prerequisites": [
+        "paper or digital canvas",
+        "single light reference"
+      ],
+      "applicable_version": "checked 2026-08-12",
+      "subtitle_status": "unknown",
+      "impact_level": "low",
+      "risk_ids": [],
+      "status": "rejected",
+      "fallback_ids": [],
+      "selection_reason": "Evaluated as a course-path candidate.",
+      "rejection_reason": "Ten-week, 68-lesson, $250 course is disproportionate to the six-hour three-plane diagnostic goal and emphasizes full shading/value development the user excluded.",
+      "selected_scope": "Only the exact sections named in schedule_blocks; no third-party content is copied"
+    }
+  ],
+  "coverage": [
+    {
+      "node_id": "node-three-major-planes",
+      "status": "covered",
+      "resource_ids": [
+        "res-proko-light-form",
+        "res-rfa-planes"
+      ],
+      "dependency_challenge_ids": [],
+      "rationale": "Official mechanism plus public plane exercise cover the target.",
+      "details": [
+        "exact lesson and article sections scheduled"
+      ]
+    },
+    {
+      "node_id": "node-light-shadow-boundary",
+      "status": "covered",
+      "resource_ids": [
+        "res-proko-light-form",
+        "res-rfa-planes"
+      ],
+      "dependency_challenge_ids": [],
+      "rationale": "Both sources independently connect plane angle to light/shadow.",
+      "details": [
+        "binary-only scope preserved"
+      ]
+    },
+    {
+      "node_id": "node-five-tones",
+      "status": "user_skipped",
+      "resource_ids": [],
+      "dependency_challenge_ids": [
+        "dependency-five-tones"
+      ],
+      "rationale": "User insists on excluding full five-tone rendering after dependency, consequence, full path, and minimum path were explained.",
+      "details": [
+        "target, task, and acceptance boundaries were reduced"
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "id": "stage-map-planes",
+      "title": "Map plane orientation",
+      "sequence": 1,
+      "node_ids": [
+        "node-three-major-planes"
+      ],
+      "main_resource_ids": [
+        "res-proko-light-form"
+      ],
+      "single_point_risk": null,
+      "estimated_hours": 4,
+      "integration_overhead_hours": 0.5,
+      "capability_increment": "Can create and explain a viewpoint-sensitive three-plane portrait map.",
+      "unlock_rule": {
+        "type": "all_prerequisites_passed",
+        "prerequisite_node_ids": []
+      }
+    },
+    {
+      "id": "stage-test-orientation",
+      "title": "Test with binary light families",
+      "sequence": 2,
+      "node_ids": [
+        "node-light-shadow-boundary"
+      ],
+      "main_resource_ids": [
+        "res-proko-light-form"
+      ],
+      "single_point_risk": null,
+      "estimated_hours": 2,
+      "integration_overhead_hours": 0.5,
+      "capability_increment": "Can detect major orientation errors under two declared light directions without five-tone rendering.",
+      "unlock_rule": {
+        "type": "all_prerequisites_passed",
+        "prerequisite_node_ids": [
+          "node-three-major-planes"
+        ]
+      }
+    }
+  ],
+  "challenges": [
+    {
+      "id": "challenge-plane-map",
+      "node_id": "node-three-major-planes",
+      "title": "Three-view plane map",
+      "task": "Label 12 major regions across front, three-quarter, and side views by orientation.",
+      "deliverable": "Annotated sheet and rationale",
+      "rubric": [
+        {
+          "criterion": "orientation consistency",
+          "pass_condition": "10 of 12 regions plausible across views"
+        },
+        {
+          "criterion": "mechanistic explanation",
+          "pass_condition": "labels cite surface direction, not names alone"
+        }
+      ],
+      "common_error_causes": [
+        "copying a fixed face mask",
+        "confusing contour with plane boundary"
+      ],
+      "remediation_node_ids": [
+        "node-three-major-planes"
+      ],
+      "transfer_scenario": "Repeat on a different head angle without tracing the prior map.",
+      "judgment_prompt": "Which two labels would become wrong first if the head rotated 30 degrees, and why?"
+    },
+    {
+      "id": "challenge-binary-check",
+      "node_id": "node-light-shadow-boundary",
+      "title": "Two-light family test",
+      "task": "Predict light/shadow on the plane map under two light directions.",
+      "deliverable": "Two binary overlays and four switch explanations",
+      "rubric": [
+        {
+          "criterion": "light-direction agreement",
+          "pass_condition": "80% of major planes agree"
+        },
+        {
+          "criterion": "boundary compliance",
+          "pass_condition": "no five-tone realism claim"
+        }
+      ],
+      "common_error_causes": [
+        "using local color",
+        "shading features instead of planes"
+      ],
+      "remediation_node_ids": [
+        "node-light-shadow-boundary"
+      ],
+      "transfer_scenario": null,
+      "judgment_prompt": null
+    }
+  ],
+  "risks": [
+    {
+      "id": "risk-five-tone-skip",
+      "description": "User-skipped five-tone organization limits finished tonal portrait capability.",
+      "impact": "No claim of realistic gradients, reflected light, or finished value modeling.",
+      "status": "accepted",
+      "mitigation": "Keep binary checks and make the boundary visible in data, summary, page, tasks, and acceptance.",
+      "evidence_ids": [
+        "evidence-user-insist",
+        "evidence-dependency"
+      ]
+    },
+    {
+      "id": "risk-resource-drift",
+      "description": "Public page, video access, price, or subtitles may change after the check date.",
+      "impact": "A scheduled locator may become inaccessible.",
+      "status": "mitigated",
+      "mitigation": "Use public lesson notes as backbone and RapidFireArt as text/practice fallback; recheck before starting.",
+      "evidence_ids": [
+        "evidence-research",
+        "evidence-proko-inspection",
+        "evidence-rfa-inspection"
+      ]
+    }
+  ],
+  "change_log": [
+    {
+      "change_id": "change-five-tone-boundary",
+      "timestamp": "2026-08-12T03:00:00Z",
+      "change_type": "target",
+      "reason": "User insisted on excluding the full five-tone method after dependency challenge.",
+      "changed_ids": [
+        "node-five-tones",
+        "dependency-five-tones"
+      ],
+      "affected_ids": [
+        "node-light-shadow-boundary",
+        "stage-test-orientation",
+        "block-binary-light-check"
+      ],
+      "unaffected_ids": [
+        "node-three-major-planes",
+        "stage-map-planes"
+      ],
+      "capability_boundary_changed": true,
+      "prior_version": "0.2.0",
+      "new_version": "1.0.0",
+      "summary": "Reduced target from finished tonal rendering to plane analysis plus binary light-family diagnostics."
+    }
+  ],
+  "presentation_hints": {
+    "nodes": [
+      {
+        "node_id": "node-three-major-planes",
+        "group": "main route",
+        "track": "main",
+        "state": "ready",
+        "unlock_prerequisite_ids": []
+      },
+      {
+        "node_id": "node-light-shadow-boundary",
+        "group": "main route",
+        "track": "main",
+        "state": "locked until stage 1 passes",
+        "unlock_prerequisite_ids": [
+          "node-three-major-planes"
+        ]
+      },
+      {
+        "node_id": "node-five-tones",
+        "group": "excluded boundary",
+        "track": "optional",
+        "state": "user_skipped",
+        "unlock_prerequisite_ids": [
+          "node-light-shadow-boundary"
+        ]
+      }
+    ]
+  },
+  "quality_gate": {
+    "status": "SHIP",
+    "checked_at": "2026-08-12T05:00:00Z",
+    "blockers": [],
+    "fixes": [],
+    "score": 95,
+    "dimension_scores": {
+      "needs_target": 95,
+      "baseline_diagnosis": 95,
+      "competency_model": 95,
+      "resource_research": 95,
+      "resource_fit_coverage": 95,
+      "route_sequencing": 95,
+      "tasks_mastery": 95,
+      "revision_update": 95,
+      "structured_delivery": 95,
+      "safety_privacy_rights": 95
+    },
+    "acceptance_cases": [
+      {
+        "id": "AC-01",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-02",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-03",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-04",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-05",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-06",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-07",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-08",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-09",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-10",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-11",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-12",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-13",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-14",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-15",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-16",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-17",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-18",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-19",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-20",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-21",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-22",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-23",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-24",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-25",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-26",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-27",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-28",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-29",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-30",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system",
+          "evidence-page"
+        ]
+      }
+    ]
+  },
+  "modification_gate": {
+    "status": "SHIP",
+    "checked_at": "2026-08-12T05:00:00Z",
+    "hard_blockers": [],
+    "score": 95,
+    "dimension_scores": {
+      "active_understanding": 95,
+      "question_sufficiency": 95,
+      "dependency_correction": 95,
+      "agent_autonomy": 95,
+      "research_selection": 95,
+      "schedule_actions": 95,
+      "page_consistency": 95,
+      "state_traceability": 95
+    },
+    "acceptance_cases": [
+      {
+        "id": "AC-M04",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-goal-confirmation"
+        ]
+      },
+      {
+        "id": "AC-M05",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-goal-confirmation"
+        ]
+      },
+      {
+        "id": "AC-M07",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-dependency"
+        ]
+      },
+      {
+        "id": "AC-M08",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-user-insist",
+          "evidence-dependency"
+        ]
+      },
+      {
+        "id": "AC-M12",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system"
+        ]
+      },
+      {
+        "id": "AC-M15",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-research"
+        ]
+      },
+      {
+        "id": "AC-M16",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-research",
+          "evidence-proko-inspection"
+        ]
+      },
+      {
+        "id": "AC-M17",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-proko-inspection"
+        ]
+      },
+      {
+        "id": "AC-M19",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-proko-inspection",
+          "evidence-rfa-inspection"
+        ]
+      },
+      {
+        "id": "AC-M20",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-proko-inspection"
+        ]
+      },
+      {
+        "id": "AC-M21",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-proko-inspection",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-M22",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-M23",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system"
+        ]
+      },
+      {
+        "id": "AC-M24",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-M25",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-M26",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-page",
+          "evidence-system"
+        ]
+      },
+      {
+        "id": "AC-M27",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-research",
+          "evidence-proko-inspection"
+        ]
+      },
+      {
+        "id": "AC-M30",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system"
+        ]
+      },
+      {
+        "id": "AC-M32",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-dependency",
+          "evidence-research",
+          "evidence-page"
+        ]
+      }
+    ]
+  },
+  "source_ledger": [
+    {
+      "id": "source-proko-lesson",
+      "name": "Proko Shading Light and Form – Basics",
+      "url": "https://www.proko.com/course-lesson/shading-light-and-form-basics",
+      "checked_at": "2026-08-12T04:00:00Z",
+      "license_or_terms": "Publisher copyright; no content copied",
+      "reuse_category": "link",
+      "enters_package": false,
+      "attribution": "Proko / Stan Prokopenko",
+      "commercial_publication_constraints": "Link and original summary only unless permission is obtained.",
+      "treatment": "Inspected body and assignment; link only."
+    },
+    {
+      "id": "source-rfa",
+      "name": "RapidFireArt shading tutorial",
+      "url": "https://rapidfireart.com/2016/07/19/how-to-shade-the-ultimate-tutorial/",
+      "checked_at": "2026-08-12T04:00:00Z",
+      "license_or_terms": "Publisher copyright; no worksheet or image copied",
+      "reuse_category": "link",
+      "enters_package": false,
+      "attribution": "RapidFireArt / Darlene Nguyen",
+      "commercial_publication_constraints": "Do not redistribute article images or worksheets without permission.",
+      "treatment": "Inspected relevant body/exercises; link only."
+    },
+    {
+      "id": "source-reddit",
+      "name": "r/learnart rendering/shading recommendations",
+      "url": "https://www.reddit.com/r/learnart/comments/18wipxm/renderingshading_course_recommendations/",
+      "checked_at": "2026-08-12T04:00:00Z",
+      "license_or_terms": "Community discussion; discovery signal only",
+      "reuse_category": "original_summary",
+      "enters_package": false,
+      "attribution": "r/learnart commenters",
+      "commercial_publication_constraints": "Do not treat advice as authoritative or copy user content.",
+      "treatment": "Used only to discover sequencing claims, then independently verified with official/practice sources."
+    },
+    {
+      "id": "source-youtube",
+      "name": "Proko official YouTube video",
+      "url": "https://www.youtube.com/watch?v=V3WmrWUEIJo",
+      "checked_at": "2026-08-12T04:00:00Z",
+      "license_or_terms": "YouTube platform terms and creator copyright",
+      "reuse_category": "link",
+      "enters_package": false,
+      "attribution": "Proko",
+      "commercial_publication_constraints": "No downloading or redistribution; link only.",
+      "treatment": "Inspected metadata/description; official Proko page is primary transcript path."
+    },
+    {
+      "id": "source-proko-paid-course",
+      "name": "Proko The Shading Course",
+      "url": "https://www.proko.com/course/the-shading-course",
+      "checked_at": "2026-08-12T04:00:00Z",
+      "license_or_terms": "Paid publisher course; link and original evaluation only",
+      "reuse_category": "link",
+      "enters_package": false,
+      "attribution": "Proko / Dorian Iten",
+      "commercial_publication_constraints": "Do not access or redistribute paid content without purchase and permission.",
+      "treatment": "Outline, lesson count, duration claim, and price inspected; rejected for fit."
+    }
+  ],
+  "evidence_records": [
+    {
+      "id": "evidence-user-request",
+      "type": "conversation_trace",
+      "source": "conversation.md turns U1-A1",
+      "result": "User wants to learn the three major portrait planes and explicitly does not want the five-tone method.",
+      "checked_at": "2026-08-12T01:00:00Z",
+      "confidence": 1
+    },
+    {
+      "id": "evidence-goal-confirmation",
+      "type": "user_confirmation",
+      "source": "conversation.md turn U2",
+      "result": "Use context is portrait structure analysis; learner wants to label front, side, and turning planes rather than produce finished tonal rendering.",
+      "checked_at": "2026-08-12T02:00:00Z",
+      "confidence": 1
+    },
+    {
+      "id": "evidence-baseline",
+      "type": "self_report",
+      "source": "conversation.md turn U2",
+      "result": "Learner can point to obvious front and side faces on a box but cannot reliably explain transitions on a head; no work sample was supplied, so mastery remains not_demonstrated.",
+      "checked_at": "2026-08-12T02:00:00Z",
+      "confidence": 0.55
+    },
+    {
+      "id": "evidence-user-insist",
+      "type": "user_confirmation",
+      "source": "conversation.md turn U3",
+      "result": "After the dependency explanation and minimal two-family option, learner still excludes the full five-tone ladder but accepts binary light/shadow only as a diagnostic aid.",
+      "checked_at": "2026-08-12T02:00:00Z",
+      "confidence": 1
+    },
+    {
+      "id": "evidence-research",
+      "type": "research_query",
+      "source": "tool-research.md",
+      "result": "Open web, official course, community, YouTube, and practice searches were run and URLs saved.",
+      "checked_at": "2026-08-12T04:00:00Z",
+      "confidence": 1
+    },
+    {
+      "id": "evidence-proko-inspection",
+      "type": "content_inspection",
+      "source": "tool-research.md Proko evidence",
+      "result": "Official lesson body and assignment were inspected: planes turn relative to light; light and shadow are two zones; egg task asks for changed light angle.",
+      "checked_at": "2026-08-12T04:00:00Z",
+      "confidence": 0.98
+    },
+    {
+      "id": "evidence-rfa-inspection",
+      "type": "content_inspection",
+      "source": "tool-research.md RapidFireArt evidence",
+      "result": "Intro to Planes and practice sections were inspected: simplify portrait areas into planes, analyze direction, then practice with forms and worksheets.",
+      "checked_at": "2026-08-12T04:00:00Z",
+      "confidence": 0.95
+    },
+    {
+      "id": "evidence-dependency",
+      "type": "agent_decision",
+      "source": "dependency-challenges.json",
+      "result": "Full five-tone rendering is useful for fine modeling but not a prerequisite for identifying major planes; the minimum retained bridge is binary light/shadow classification.",
+      "checked_at": "2026-08-12T03:00:00Z",
+      "confidence": 0.95
+    },
+    {
+      "id": "evidence-page",
+      "type": "page_validation",
+      "source": "learning-plan.html and validator output",
+      "result": "Deterministic renderer and final validator confirm IDs, links, time, disclosures, summary, and embedded manifest match project data.",
+      "checked_at": "2026-08-12T05:00:00Z",
+      "confidence": 1
+    },
+    {
+      "id": "evidence-system",
+      "type": "system_validation",
+      "source": "run-report.md",
+      "result": "Preflight, rendering, and final acceptance commands completed successfully for the isolated creative-domain run.",
+      "checked_at": "2026-08-12T05:00:00Z",
+      "confidence": 1
+    }
+  ]
+}

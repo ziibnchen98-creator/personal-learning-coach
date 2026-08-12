@@ -1,0 +1,20 @@
+{
+  "node": "N02",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:28:13Z",
+  "data": {
+    "baseline": [
+      {
+        "capability": "Acme-specific interface interpretation",
+        "status": "not_demonstrated",
+        "evidence": "No internal contract or sanctioned mock surface was available to inspect."
+      },
+      {
+        "capability": "Production integration implementation for this target",
+        "status": "unknown",
+        "evidence": "No work sample was supplied and no lawful target surface is available for a task."
+      }
+    ],
+    "micro_task_route": "Defer any implementation micro-task until a sanctioned Acme contract or public replacement target exists; otherwise the task would test guessing, not mastery."
+  }
+}

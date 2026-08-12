@@ -1,0 +1,48 @@
+{
+  "node": "N10",
+  "status": "passed",
+  "updated_at": "2026-08-12T08:30:00Z",
+  "data": [
+    {
+      "node_id": "node-preparation",
+      "status": "covered",
+      "resource_ids": [
+        "res-umich-course",
+        "res-pon-checklist"
+      ],
+      "dependency_challenge_ids": [
+        "dependency-preparation-before-script"
+      ],
+      "rationale": "Course backbone plus a focused university checklist cover mechanism and immediate output",
+      "details": [
+        "Full course access risk is backed by a public Michigan transcript and PON checklist"
+      ]
+    },
+    {
+      "node_id": "node-conversation",
+      "status": "covered",
+      "resource_ids": [
+        "res-umich-course",
+        "res-mit-roleplay"
+      ],
+      "dependency_challenge_ids": [],
+      "rationale": "Course tactics are converted into role-play evidence using MIT ground rules",
+      "details": [
+        "Three objection branches bound the unknown manager style"
+      ]
+    },
+    {
+      "node_id": "node-followthrough",
+      "status": "covered",
+      "resource_ids": [
+        "res-umich-course",
+        "res-mit-roleplay"
+      ],
+      "dependency_challenge_ids": [],
+      "rationale": "Course evaluate step and role-play debrief support close, recap, and transfer",
+      "details": [
+        "Real meeting recording is excluded unless consent and policy permit"
+      ]
+    }
+  ]
+}

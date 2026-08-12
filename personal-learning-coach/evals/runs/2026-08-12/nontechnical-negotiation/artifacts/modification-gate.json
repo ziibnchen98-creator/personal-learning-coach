@@ -1,0 +1,151 @@
+{
+  "node": "N13",
+  "status": "passed",
+  "updated_at": "2026-08-12T08:30:00Z",
+  "data": {
+    "status": "SHIP",
+    "checked_at": "2026-08-12T08:30:00Z",
+    "hard_blockers": [],
+    "score": 94,
+    "dimension_scores": {
+      "active_understanding": 94,
+      "question_sufficiency": 94,
+      "dependency_correction": 94,
+      "agent_autonomy": 94,
+      "research_selection": 94,
+      "schedule_actions": 94,
+      "page_consistency": 94,
+      "state_traceability": 94
+    },
+    "acceptance_cases": [
+      {
+        "id": "AC-M04",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-user-answer"
+        ]
+      },
+      {
+        "id": "AC-M05",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-user-answer"
+        ]
+      },
+      {
+        "id": "AC-M12",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-tool-run"
+        ]
+      },
+      {
+        "id": "AC-M15",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-research-log",
+          "evidence-tool-run"
+        ]
+      },
+      {
+        "id": "AC-M16",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-research-log",
+          "evidence-content-inspection"
+        ]
+      },
+      {
+        "id": "AC-M18",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-research-log",
+          "evidence-content-inspection"
+        ]
+      },
+      {
+        "id": "AC-M19",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-content-inspection"
+        ]
+      },
+      {
+        "id": "AC-M20",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-content-inspection"
+        ]
+      },
+      {
+        "id": "AC-M21",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-content-inspection",
+          "evidence-page-validation"
+        ]
+      },
+      {
+        "id": "AC-M22",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-page-validation"
+        ]
+      },
+      {
+        "id": "AC-M23",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system-validation"
+        ]
+      },
+      {
+        "id": "AC-M24",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-page-validation"
+        ]
+      },
+      {
+        "id": "AC-M25",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-page-validation"
+        ]
+      },
+      {
+        "id": "AC-M26",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-page-validation",
+          "evidence-system-validation"
+        ]
+      },
+      {
+        "id": "AC-M27",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-research-log",
+          "evidence-content-inspection",
+          "evidence-tool-run"
+        ]
+      },
+      {
+        "id": "AC-M30",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-M32",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-user-request",
+          "evidence-research-log",
+          "evidence-tool-run"
+        ]
+      }
+    ]
+  }
+}

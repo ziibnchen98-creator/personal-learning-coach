@@ -1,0 +1,24 @@
+{
+  "node": "AGENT",
+  "status": "passed",
+  "updated_at": "2026-08-12T08:30:00Z",
+  "data": {
+    "version": "1.0.0",
+    "surface_request": "我下周要跟上级谈职责边界，平时回避冲突。不要问太多，直接给我计划。",
+    "hypothesized_real_task": "Conduct one calm, specific, and resilient boundary-setting conversation that produces a documented next-step agreement",
+    "use_context": "A manager conversation next week; clarification first, with the ability to respond to resistance",
+    "supporting_evidence_ids": [
+      "evidence-user-request",
+      "evidence-user-answer",
+      "evidence-dependency-decision"
+    ],
+    "inference_notes": [
+      "The route must combine negotiation preparation, active listening, assertion, pushback rehearsal, and written follow-through",
+      "The deadline makes a focused two-week sequence more valuable than a full general negotiation curriculum"
+    ],
+    "highest_value_unknown_id": "unknown-counterpart-style",
+    "validation_action": "DELIVER",
+    "confidence": 0.88,
+    "updated_at": "2026-08-12T08:30:00Z"
+  }
+}

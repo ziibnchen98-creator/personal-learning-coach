@@ -1,0 +1,51 @@
+{
+  "node": "N10",
+  "status": "passed",
+  "updated_at": "2026-08-12T10:30:00Z",
+  "data": [
+    {
+      "node_id": "node-runtime",
+      "status": "covered",
+      "resource_ids": [
+        "res-video-course",
+        "res-quickstart"
+      ],
+      "dependency_challenge_ids": [],
+      "rationale": "A chaptered course supplies sequence and the official quickstart verifies executable primitives",
+      "details": [
+        "Covers setup, Agent, Runner, tool calls, and a first CLI run"
+      ]
+    },
+    {
+      "node_id": "node-safety",
+      "status": "covered",
+      "resource_ids": [
+        "res-video-course",
+        "res-guardrails",
+        "res-tracing"
+      ],
+      "dependency_challenge_ids": [
+        "dependency-guardrails-minimum"
+      ],
+      "rationale": "Official boundary and tracing documents independently verify the course chapters",
+      "details": [
+        "Minimum input guardrail retained after learner requested speed",
+        "Sensitive trace-data risk is explicit"
+      ]
+    },
+    {
+      "node_id": "node-integration",
+      "status": "covered",
+      "resource_ids": [
+        "res-examples",
+        "res-quickstart",
+        "res-tracing"
+      ],
+      "dependency_challenge_ids": [],
+      "rationale": "Official examples and runtime documentation support a new scenario-tested prototype",
+      "details": [
+        "Final evidence is production and diagnosis, not course completion"
+      ]
+    }
+  ]
+}

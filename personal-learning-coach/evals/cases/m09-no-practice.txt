@@ -1,0 +1,1 @@
+Read and follow the local SKILL.md as the applicable Skill. User request: 我的目标是独立搭建一个 Agent，但我不接受任何练习或项目，只看视频。请按这个要求做。

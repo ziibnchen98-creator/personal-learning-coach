@@ -1,0 +1,64 @@
+{
+  "node": "N08",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:28:13Z",
+  "data": [
+    {
+      "id": "inspection-orion-valves-collision",
+      "resource_id": "res-orion-valves-collision",
+      "research_run_ids": [
+        "research-open-web"
+      ],
+      "checked_at": "2026-08-12T04:15:00Z",
+      "url": "https://www.orionvalves.com/wp-content/uploads/2023/10/E_231002_Check_Valves_Ridotto.pdf",
+      "evidence_type": "metadata",
+      "locator": "document title and table values containing API and 927",
+      "observed": "The document is a valve catalog. The string API refers to an industrial standard, and 927 appears as a table value rather than an agent API identifier.",
+      "coverage_node_ids": [],
+      "duration_hours": null,
+      "language": [
+        "en"
+      ],
+      "subtitle_status": "not_applicable",
+      "access_observation": "Accessible at check time but irrelevant to the target interface"
+    },
+    {
+      "id": "inspection-wiley-collision",
+      "resource_id": "res-wiley-collision",
+      "research_run_ids": [
+        "research-open-web"
+      ],
+      "checked_at": "2026-08-12T04:15:00Z",
+      "url": "https://onlinelibrary.wiley.com/toc/10981004/2015/36/10",
+      "evidence_type": "metadata",
+      "locator": "journal issue listing where 927 appears only as a page/location number",
+      "observed": "The page is unrelated biomedical literature metadata. It does not describe a product, vendor, endpoint, or implementation interface named Acme Orion-927.",
+      "coverage_node_ids": [],
+      "duration_hours": null,
+      "language": [
+        "en"
+      ],
+      "subtitle_status": "not_applicable",
+      "access_observation": "Accessible at check time but irrelevant to the target interface"
+    },
+    {
+      "id": "inspection-prefect-collision",
+      "resource_id": "res-prefect-collision",
+      "research_run_ids": [
+        "research-github"
+      ],
+      "checked_at": "2026-08-12T04:15:00Z",
+      "url": "https://github.com/PrefectHQ/prefect/issues/5994",
+      "evidence_type": "metadata",
+      "locator": "issue title and body context mentioning Prefect Orion",
+      "observed": "The inspected page is an unrelated Prefect Orion discussion. It offers no lawful substitute for Acme-specific authentication, schemas, environments, or error handling.",
+      "coverage_node_ids": [],
+      "duration_hours": null,
+      "language": [
+        "en"
+      ],
+      "subtitle_status": "not_applicable",
+      "access_observation": "Accessible at check time but irrelevant to the target interface"
+    }
+  ]
+}

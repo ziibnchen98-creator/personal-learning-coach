@@ -1,0 +1,14 @@
+{
+  "node": "N15",
+  "status": "not_started",
+  "updated_at": "2026-08-12T03:55:30Z",
+  "data": {
+    "renderer_version": "1.0.0",
+    "source_project_id": "proj-agent-learning-route-fork",
+    "source_project_version": "0.1.0",
+    "source_summary_version": "0.1.0",
+    "generated_at": "2026-08-12T03:55:30Z",
+    "html_filename": "learning-plan.html",
+    "status": "pending"
+  }
+}

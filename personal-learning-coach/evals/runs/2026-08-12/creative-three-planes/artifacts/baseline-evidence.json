@@ -1,0 +1,11 @@
+{
+  "node": "N02",
+  "status": "passed",
+  "updated_at": "2026-08-12T05:00:00Z",
+  "data": {
+    "summary": "No work sample; self-report retained as not_demonstrated.",
+    "evidence_ids": [
+      "evidence-system"
+    ]
+  }
+}

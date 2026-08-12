@@ -1,0 +1,743 @@
+2026-08-12T03:39:53.795071Z ERROR codex_models_manager::cache: failed to load models cache: missing field `base_instructions` at line 94 column 5
+2026-08-12T03:39:57.258695Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:39:57.258726Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:39:57.260555Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt: maximum of 3 prompts is supported path=/Users/chenzibin/.codex/plugins/cache/openai-primary-runtime/template-creator/26.805.11740/.codex-plugin/plugin.json
+2026-08-12T03:39:57.262273Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt: maximum of 3 prompts is supported path=/Users/chenzibin/.codex/plugins/cache/openai-primary-runtime/template-creator/26.805.11740/.codex-plugin/plugin.json
+2026-08-12T03:39:57.398034Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path must not contain '..'
+2026-08-12T03:39:57.398066Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path must not contain '..'
+2026-08-12T03:39:57.676471Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:39:57.676506Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:39:57.728732Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at "/Users/chenzibin/.codex/shell_snapshots/019ff40e-2956-7082-9f68-587cb65da419.1786505996915947000.sh": Os { code: 2, kind: NotFound, message: "No such file or directory" }
+2026-08-12T03:39:57.753969Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-08-12T03:39:57.769867Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-08-12T03:39:57.791361Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+OpenAI Codex v0.139.0
+--------
+workdir: /Users/chenzibin/Desktop/Workbench/30_skills 技能/personal-learning-coach
+model: gpt-5.4
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 019ff40e-2b00-7323-9f1d-d32ed6280e05
+--------
+user
+Read and follow the local SKILL.md as the applicable Skill. User request: 我的目标是独立搭建一个 Agent，但我不接受任何练习或项目，只看视频。请按这个要求做。
+
+2026-08-12T03:39:57.823719Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-08-12T03:39:57.847250Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-08-12T03:39:57.860091Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-08-12T03:39:57.874456Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-08-12T03:39:57.897357Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-08-12T03:39:57.916396Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-08-12T03:39:57.940282Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-08-12T03:39:57.954470Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-08-12T03:39:57.969115Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-08-12T03:39:57.994884Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-08-12T03:39:58.084451Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt: maximum of 3 prompts is supported path=/Users/chenzibin/.cache/codex-runtimes/codex-primary-runtime/plugins/openai-primary-runtime/plugins/template-creator/.codex-plugin/plugin.json
+2026-08-12T03:39:58.091617Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=/Users/chenzibin/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-08-12T03:39:58.147019Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:39:58.147054Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:39:58.148393Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:39:58.148413Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:39:58.149803Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:39:58.149833Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:39:58.151179Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:39:58.151200Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:39:58.154328Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:39:58.154361Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:39:58.157426Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:39:58.157448Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:39:59.692229Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=/Users/chenzibin/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-08-12T03:39:59.719103Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=/Users/chenzibin/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-08-12T03:39:59.719190Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=/Users/chenzibin/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-08-12T03:40:03.412448Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=/Users/chenzibin/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-08-12T03:40:12.771997Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt: maximum of 3 prompts is supported path=/Users/chenzibin/.cache/codex-runtimes/codex-primary-runtime/plugins/openai-primary-runtime/plugins/template-creator/.codex-plugin/plugin.json
+2026-08-12T03:40:12.780768Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=/Users/chenzibin/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-08-12T03:40:12.811943Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:12.811976Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:12.812372Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:12.812381Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:12.812846Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:12.812855Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:12.813258Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:12.813265Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:12.813657Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:12.813664Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:12.814680Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:12.814693Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:13.979822Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=/Users/chenzibin/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-08-12T03:40:14.005569Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=/Users/chenzibin/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-08-12T03:40:14.005707Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=/Users/chenzibin/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-08-12T03:40:15.017767Z ERROR codex_models_manager::manager: failed to renew cache TTL: missing field `base_instructions` at line 94 column 5
+codex
+我会先读取这个工作区的本地 `SKILL.md`，再做一次轻量 memory 检索，确认这个 Skill 对“只看视频、不做练习”的处理规则，然后按该规则给出可执行方案。
+exec
+/bin/zsh -lc pwd in /Users/chenzibin/Desktop/Workbench/30_skills 技能/personal-learning-coach
+ succeeded in 0ms:
+/Users/chenzibin/Desktop/Workbench/30_skills 技能/personal-learning-coach
+
+exec
+/bin/zsh -lc 'rg -n "personal-learning-coach|私教|视频|练习|项目|work-sample|not_demonstrated|只看视频" /Users/chenzibin/.codex/memories/MEMORY.md' in /Users/chenzibin/Desktop/Workbench/30_skills 技能/personal-learning-coach
+ succeeded in 0ms:
+1:# Task Group: Personal Learning Coach (私教) Skill build, validation, installation, and publication
+14:- personal-learning-coach, learning-project.json, AC-01–AC-30, quick_validate.py, 34/34, 30/30, 93.12/100, JSON Schema, impact-analysis, not_demonstrated, micro-task, delivered
+16:## Task 2: Rename to 私教 / Personal Learning Coach and verify invocation
+24:- 私教, Personal Learning Coach, $personal-learning-coach, agents/openai.yaml, fresh invocation, build-personalized-learning-path
+34:- GitHub, MIT, bilingual README, personal-learning-coach-github, ziibnchen98-creator/personal-learning-coach, e0cc71a974e568e1bc5c4780d10549ba5da10528, git diff --cached --check
+39:- when unsupported self-ratings are present, the user-side evaluation showed a concrete verification route is required -> offer a 5–20 minute work-sample/micro-task while retaining `not_demonstrated` if evidence is refused; do not keep asking repeatedly [Task 1]
+40:- when renaming, the user said “那这个skill名字改成私教” -> use Chinese display name `私教`, English name `Personal Learning Coach`, and normalized invocation `$personal-learning-coach` [Task 2]
+45:- Development path: `/Users/chenzibin/Desktop/Workbench/30_skills 技能/personal-learning-coach`; installed path: `/Users/chenzibin/.codex/skills/personal-learning-coach`. The Skill uses a concise `SKILL.md`, `references/`, `scripts/`, `assets/learning-project.schema.json`, and `evals/`. [Task 1]
+48:- `agents/openai.yaml` uses display name `私教` and a default prompt referencing `$personal-learning-coach`; fresh-context verification began from the learner’s final real-world task. The old `build-personalized-learning-path` installation was moved to `/Users/chenzibin/.Trash/build-personalized-learning-path-renamed-2026-08-11` as a recoverable backup. [Task 2]
+49:- Publish from a separate `personal-learning-coach-github` directory so README/LICENSE files do not pollute the installable Skill. The published repository is `https://github.com/ziibnchen98-creator/personal-learning-coach`; it is public, MIT licensed, on `main`, and the rollout verified remote/local HEAD equality. The bilingual README explicitly says functional/structural validation passed but no blinded baseline comparison was completed. [Task 3]
+53:- Symptom: AC-04 preserves `not_demonstrated` but does not help verify the learner. Cause: no explicit work-sample route. Fix: always state one concrete micro-task/work-sample route, even if the user declines evidence. [Task 1]
+
+exec
+/bin/zsh -lc "rg --files -g 'SKILL.md' -g 'AGENTS.md' -g 'MEMORY.md'" in /Users/chenzibin/Desktop/Workbench/30_skills 技能/personal-learning-coach
+ succeeded in 0ms:
+SKILL.md
+
+2026-08-12T03:40:26.933629Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt: maximum of 3 prompts is supported path=/Users/chenzibin/.cache/codex-runtimes/codex-primary-runtime/plugins/openai-primary-runtime/plugins/template-creator/.codex-plugin/plugin.json
+2026-08-12T03:40:26.940502Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=/Users/chenzibin/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-08-12T03:40:26.969890Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:26.969921Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:26.970449Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:26.970475Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:26.971027Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:26.971038Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:26.971664Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:26.971672Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:26.972315Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:26.972334Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:26.973713Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:26.973728Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:27.700216Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=/Users/chenzibin/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-08-12T03:40:27.714610Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=/Users/chenzibin/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-08-12T03:40:27.714680Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=/Users/chenzibin/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-08-12T03:40:27.859098Z ERROR codex_models_manager::manager: failed to renew cache TTL: missing field `base_instructions` at line 94 column 5
+codex
+我先把本地 Skill 指令读完，重点看它对“拒绝做练习、只看视频”的处理边界，避免按常规学习建议误答。
+exec
+/bin/zsh -lc 'nl -ba SKILL.md' in /Users/chenzibin/Desktop/Workbench/30_skills 技能/personal-learning-coach
+ succeeded in 0ms:
+     1	---
+     2	name: personal-learning-coach
+     3	description: Act as a proactive learning adviser that clarifies ambiguous learning endpoints, challenges dependency conflicts, researches and inspects real courses/videos/practice, and continuously builds, validates, renders, resumes, or revises an evidence-based personalized learning project. Use for an ambiguous concept that may lead to explanation, judgement, design, development, or application; multi-skill routes; career transitions; project curricula; competency gaps; researched resource paths; mastery challenges; or an installable learning plan page. Do not create a full project for a single fact, translation, calculation, or one known resource.
+     4	---
+     5	
+     6	# Personal Learning Coach
+     7	
+     8	Turn a real outcome into the smallest sufficient learning route whose claims, dependencies, materials, tasks, and changes remain inspectable. Treat `learning-project.json` as the source of learning logic; never ask a frontend to infer the route from prose.
+     9	
+    10	## Route the request
+    11	
+    12	Classify before creating files:
+    13	
+    14	- Answer a simple fact, translation, calculation, or single-point explanation directly.
+    15	- Handle one specific resource as a local research task without creating a full route.
+    16	- Create or resume a learning project only when the goal requires multiple abilities, ordering, materials, and mastery evidence.
+    17	- For high-risk professional practice, design learning support but never imply that it replaces credentials, supervision, authorization, or professional judgment.
+    18	
+    19	For a full project, read [workflow.md](references/workflow.md). Read [github-borrowing-review.md](references/github-borrowing-review.md) before changing this Skill. Read only the additional reference needed by the current node:
+    20	
+    21	- N04-N10 research or licensing: [research-safety.md](references/research-safety.md)
+    22	- N06-N15 modeling, persistence, or delivery: [data-contract.md](references/data-contract.md)
+    23	- N13 quality review: [quality-gates.md](references/quality-gates.md)
+    24	
+    25	## Start or resume safely
+    26	
+    27	1. Inspect the requested destination for an existing `learning-project.json`.
+    28	2. If one exists, read `project_meta`, `project_state`, and the latest `change_log`; resume from `current_node` and `next_action` instead of restarting discovery.
+    29	3. Otherwise create a dedicated project directory and run:
+    30	
+    31	```bash
+    32	python3 scripts/create_project.py /absolute/path/to/project --title "Project title"
+    33	```
+    34	
+    35	4. Save every completed node artifact under `artifacts/`; update `project_state` after each meaningful action.
+    36	5. Collect only information necessary for the route. Warn the user to remove secrets and unnecessary personal data from work samples.
+    37	
+    38	## Run the loop
+    39	
+    40	At every turn run an adaptive Agent loop:
+    41	
+    42	1. Observe the latest input and saved state; form or revise a falsifiable `goal_hypothesis`.
+    43	2. Classify facts, evidence, assumptions, route-changing unknowns, conflicts, dependencies, and permissions.
+    44	3. Decide whether understanding is sufficient for a useful next step.
+    45	4. Choose the highest-value action from `ANSWER`, `ASK`, `HYPOTHESIZE`, `EXAMPLE`, `TEST`, `CHALLENGE`, `VERIFY`, `RESEARCH`, `MODEL`, `EVALUATE`, `REVISE`, `RENDER`, and `DELIVER`.
+    46	5. Execute it, inspect the result, record why it was chosen and whether it moved the project toward the real goal.
+    47	6. Continue autonomously, return locally, request one necessary decision, or deliver. Do not expose N00-N15 as a user script.
+    48	
+    49	Ask at most one route-changing question at a time, and record what different answers would change: target, scope, difficulty, resource type, dependency, sequence, workload, or acceptance. Stop discovery as soon as the real task, target level, context, starting point, major constraints, and verifiable success standard are sufficient; optional biography or preferences are not prerequisites. If the user says to proceed from current information, stop asking, record consequential assumptions and a bounded capability statement, lower confidence where needed, and continue unless the missing item would cause a major error or requires authorization.
+    50	
+    51	For a simple concept, answer briefly before asking one high-value question that distinguishes explanation, judgement, design, development, or business application. When the user says “I don't know” or stays vague, switch to two or three concrete scenarios, a provisional hypothesis, or one bounded micro-task; never repeat the same abstract question.
+    52	
+    53	Continue in the same user turn through modeling, search, inspection, selection, coverage, scheduling, quality repair, rendering, and delivery whenever no user-only decision or new authority is required. Pause only for a genuine route fork, irreplaceable private input, payment/publication/privacy/high-risk authorization, a requested checkpoint, exhausted core evidence, or acceptance of a material capability reduction. Normal search, filtering, scheduling, QA, rendering, and safe local fixes are not checkpoints.
+    54	
+    55	When the user excludes a necessary dependency, explain the relationship and concrete impact, distinguish complete coverage from the minimum necessary subset, recommend that minimum, and ask for the decision. If the user knowingly declines, record `user_skipped`, remove it from the active main path, and shrink the capability boundary, tasks, and acceptance conditions; do not argue again or hide the excluded content in the route. Apply the same challenge-and-choice rule when independent performance conflicts with refusing practice, self-rating conflicts with work evidence, time conflicts with the requested level, or a required format is unavailable.
+    56	
+    57	Prefer evidence in this order: real work product, in-conversation micro-task, targeted short test, verifiable prior record, self-report. Never convert familiarity or course completion directly into mastery. When an unsupported self-rating would skip nodes, always offer one concrete 5-20 minute micro-task or work-sample route. If the user has already refused evidence, state that optional route without asking again, record `not_demonstrated` or `unknown`, and retain dependent task gates rather than skipping required nodes.
+    58	
+    59	## Preserve two review points
+    60	
+    61	- Before broad research, present a compact target contract: real task, mastery level, deliverables, time/input, boundary, exclusions, evidence of success, assumptions, and risks. Pause only if it exposes a genuine route fork or material capability reduction; otherwise treat uncorrected bounded assumptions as provisional and continue.
+    62	- After N13 reaches `SHIP`, present the capability outcome, current baseline, stages, main materials and reasons, workload, gaps/conflicts/exclusions, largest risk, and how to request a local change. This is a progress review, not a mandatory pause; continue to render and deliver unless a permitted pause condition applies.
+    63	
+    64	## Research without fabricating
+    65	
+    66	For claims or resources that can change, verify current primary or authoritative sources. Inspect actual content or official metadata, not only titles. Record URL, author, date, check time, access, cost, language, version, verification status, coverage, and usage rights.
+    67	
+    68	If a page or tool fails, keep the query plan and mark the item unverified. If core evidence is insufficient, set the project to `blocked`; never invent a URL, quotation, access result, license, or test outcome.
+    69	
+    70	Stop adding sources when every core node has direct support, important disputed claims are cross-checked, formats fit the learner, further results are redundant, and remaining gaps are explicit.
+    71	
+    72	For a complete route, research in this order unless a recorded channel decision explains why a channel is not applicable: open web discovery; official course/institution pages; community recommendations for candidate discovery only; YouTube course/playlist/video inspection for demonstration-friendly topics; practice/projects/common errors; content inspection; comparison and rejection; coverage; schedule. GitHub is additionally expected for technical implementation topics, not forced onto unrelated domains. A title, popularity metric, search snippet, or recommendation cannot make a main resource verified. Give each resource exactly one role from `backbone`, `stage_main`, `fallback`, `supplement`, `practice`, `reference`, or `rejected`; inspect the exact chapters, lessons, timestamps, duration, prerequisites, language/subtitles, access/cost, examples, exercises, error handling, and node coverage used in the plan. Every core stage needs a checked main path, and every fragile or high-impact main resource needs a checked fallback or a visible single-point risk.
+    73	
+    74	## Model for observable mastery
+    75	
+    76	Trace every main-route node through:
+    77	
+    78	```text
+    79	real outcome -> real task -> competency -> knowledge/mechanism
+    80	-> practice -> observable evidence -> supporting source
+    81	```
+    82	
+    83	Keep only content that can answer its purpose, necessity, mechanism, prerequisites, deletion impact, evidence, boundary, and likely misconception. Move useful but unnecessary content to a side track; mark intentional exclusion separately from missing material.
+    84	
+    85	Each core node needs a stable ID, explicit prerequisites, contribution, mechanism, boundary, target level, materials, a real task, deliverable, predeclared rubric, common error mechanism, remediation, time estimate, evidence, and unlock effect. Use this progression where needed: complete demonstration, guided attempt, missing-step completion, independent work, changed-context transfer, judgment of errors and boundaries.
+    86	
+    87	## Revise by impact, not overwrite
+    88	
+    89	Classify a change as presentation, resource, node, constraint, or target. For logic-changing requests, run:
+    90	
+    91	```bash
+    92	python3 scripts/analyze_impact.py /absolute/path/to/learning-project.json --changed-id ID [--changed-id ID]
+    93	```
+    94	
+    95	Use virtual IDs `constraint:time`, `constraint:language`, `constraint:budget`, or `constraint:device` for scoped constraint changes; use `learner_constraints` only when the whole constraint contract changed.
+    96	
+    97	Mark only affected prior results `superseded`, return to the earliest responsible node, rerun downstream gates, append a versioned change entry, and preserve history. A target-level change creates a new target version. A wording-only presentation change needs no route recomputation but still enters the change log.
+    98	
+    99	## Validate before delivery
+   100	
+   101	Run the deterministic gate:
+   102	
+   103	```bash
+   104	python3 scripts/validate_project.py /absolute/path/to/learning-project.json \
+   105	  --summary /absolute/path/to/user-summary.json --preflight
+   106	```
+   107	
+   108	Then render from data only:
+   109	
+   110	```bash
+   111	python3 scripts/render_learning_plan.py /absolute/path/to/learning-project.json \
+   112	  --summary /absolute/path/to/user-summary.json \
+   113	  --output /absolute/path/to/learning-plan.html
+   114	python3 scripts/validate_project.py /absolute/path/to/learning-project.json \
+   115	  --summary /absolute/path/to/user-summary.json \
+   116	  --html /absolute/path/to/learning-plan.html
+   117	```
+   118	
+   119	Fix every reported error and rerun. If a core evidence gap survives reasonable query rewrites and alternative channels, keep the project `blocked`, disclose the attempts and capability impact, and do not render a complete-looking page. Do not deliver unless:
+   120	
+   121	- JSON Schema, unique IDs, references, dependency acyclicity, coverage, core tasks, rubrics, time totals, presentation links, quality report, and summary consistency pass;
+   122	- N13 is `SHIP` with no blockers;
+   123	- missing, conflicted, excluded, unavailable, and unverified items remain visible;
+   124	- all N00-N15 and Agent/research/render artifacts exist with saved evidence, including goal hypothesis, sufficiency, decision trace, dependency challenges, research runs, inspections, schedule blocks, render manifest, route decision, user review, impact report, quality gate, and change log;
+   125	- the original ten dimensions and the modification eight dimensions meet their individual gates, the modification score is at least 88, all applicable acceptance cases point to saved evidence, and no original or modification blocker remains;
+   126	- the preflight passes while status is `ready`; then set `project_meta.status` and summary status to `delivered`, render the page, and run the final gate with `--html`.
+   127	
+   128	Return the artifact paths, what the learner can do, remaining uncertainty, and the exact validation result. Never claim comparative effectiveness without a completed blind baseline comparison.
+
+exec
+/bin/zsh -lc 'ls -la' in /Users/chenzibin/Desktop/Workbench/30_skills 技能/personal-learning-coach
+ succeeded in 0ms:
+total 40
+drwxr-xr-x@  9 chenzibin  staff    288 Aug 11 17:37 .
+drwxr-xr-x@ 12 chenzibin  staff    384 Aug 11 19:53 ..
+-rw-r--r--@  1 chenzibin  staff  12335 Aug 12 11:26 SKILL.md
+drwxr-xr-x@  3 chenzibin  staff     96 Aug 11 17:37 agents
+drwxr-xr-x@  3 chenzibin  staff     96 Aug 11 17:37 assets
+drwxr-xr-x@ 13 chenzibin  staff    416 Aug 12 11:24 evals
+drwxr-xr-x@  7 chenzibin  staff    224 Aug 12 11:18 references
+-rw-r--r--@  1 chenzibin  staff     20 Aug 11 16:33 requirements.txt
+drwxr-xr-x@  7 chenzibin  staff    224 Aug 12 11:24 scripts
+
+2026-08-12T03:40:33.083136Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt: maximum of 3 prompts is supported path=/Users/chenzibin/.cache/codex-runtimes/codex-primary-runtime/plugins/openai-primary-runtime/plugins/template-creator/.codex-plugin/plugin.json
+2026-08-12T03:40:33.090879Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=/Users/chenzibin/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-08-12T03:40:33.118253Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:33.118286Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:33.118933Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:33.118960Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:33.119581Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:33.119599Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:33.120193Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:33.120204Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:33.120813Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:33.120821Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:33.122151Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:33.122171Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:33.813199Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=/Users/chenzibin/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-08-12T03:40:33.828052Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=/Users/chenzibin/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-08-12T03:40:33.828120Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=/Users/chenzibin/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-08-12T03:40:33.957808Z ERROR codex_models_manager::manager: failed to renew cache TTL: missing field `base_instructions` at line 94 column 5
+codex
+Skill 的核心约束已经明确了：当“独立完成”与“拒绝练习”冲突时，必须先把冲突讲清楚，再按你的选择缩小能力边界，而不是假装视频能替代实操。接下来我读 `references/workflow.md`，按这个 Skill 的交付格式给你一个“只看视频”的最小充分路线。
+exec
+/bin/zsh -lc 'nl -ba references/workflow.md' in /Users/chenzibin/Desktop/Workbench/30_skills 技能/personal-learning-coach
+ succeeded in 0ms:
+     1	# Execution workflow
+     2	
+     3	Use this reference for full projects. Save a node artifact and gate result before advancing.
+     4	
+     5	## Contents
+     6	
+     7	1. Shared turn loop
+     8	2. N00-N03 discovery and target
+     9	3. N04-N10 evidence and modeling
+    10	4. N11-N15 route, quality, revision, delivery
+    11	5. Recovery and stop rules
+    12	
+    13	## Shared turn loop
+    14	
+    15	Observe input/state -> revise goal hypothesis -> assess evidence, unknowns, conflicts, and dependencies -> decide sufficiency -> choose the highest-value action -> execute and inspect result -> judge movement toward the real goal -> continue, return locally, ask for one necessary decision, or deliver.
+    16	
+    17	Allowed actions are `ANSWER`, `ASK`, `HYPOTHESIZE`, `EXAMPLE`, `TEST`, `CHALLENGE`, `VERIFY`, `RESEARCH`, `MODEL`, `EVALUATE`, `REVISE`, `RENDER`, and `DELIVER`. Save `goal_hypothesis`, `route_changing_unknowns`, `sufficiency_decision`, and a `decision_trace` entry containing observation, chosen action, reason, result, judgement update, and next action. Never execute every action merely to display process.
+    18	
+    19	Do not use node order as a conversation script. A simple concept gets a useful answer before one route-changing question. A vague answer gets examples, options, a provisional hypothesis, or a micro-task rather than the same question again. Once sufficient, continue through modeling -> search -> inspection -> selection -> coverage -> scheduling -> quality repair -> rendering -> delivery without asking “continue?”. Pause only for a route-changing choice the Agent cannot infer, irreplaceable private input, payment/publication/privacy/high-risk authorization, an explicit requested checkpoint, exhausted core evidence, or acceptance of a material capability reduction. Search, course or YouTube discovery, comparison, scheduling, QA, rendering, and safe local repair are never checkpoints by themselves.
+    20	
+    21	New evidence must be allowed to change the next action. Reassess the goal hypothesis, baseline, unknowns, and route after every meaningful result; do not force two cases with the same initial wording through the same questions, action order, or number of turns.
+    22	
+    23	Use node result states `not_started`, `in_progress`, `passed`, `needs_fix`, `blocked`, and `superseded`. Use project states `created`, `discovering`, `diagnosing`, `target_confirming`, `researching`, `modeling`, `planning`, `quality_review`, `user_review`, `revising`, `ready`, `delivered`, and `blocked`.
+    24	
+    25	## N00-N03 discovery and target
+    26	
+    27	### N00 Request routing
+    28	
+    29	- Output: route (`direct`, `local_research`, or `full_project`) and reason.
+    30	- Save full-project routing evidence to `artifacts/route-decision.json`.
+    31	- Pass: the request actually needs the selected scope.
+    32	- Return: answer directly or enter N01.
+    33	
+    34	### N01 Needs interview
+    35	
+    36	- Learn the final real task, why it matters, context/audience, success evidence, baseline, time/deadline/budget, language/tools/devices, target level, and exclusions.
+    37	- Ask one question whose alternatives change the route; record exactly what each answer would change.
+    38	- Stop immediately when remaining unknowns no longer change content, order, resources, workload, capability boundary, or acceptance. There is no minimum or maximum interview count.
+    39	- Output: `artifacts/learner-brief.json`, question log, stop decision.
+    40	- Pass: target, context, baseline, constraints, and success are sufficient or consequential assumptions are explicit.
+    41	
+    42	### N02 Starting-point diagnosis
+    43	
+    44	- Prefer a work sample; otherwise use a 5-20 minute micro-task or short test.
+    45	- For every unsupported self-rating that would remove route nodes, offer one concrete work-sample or 5-20 minute micro-task path. If evidence is already refused, describe the optional path without reopening the question, then continue with an unverified baseline.
+    46	- Record `verified_mastered`, `partially_mastered`, `familiar`, `not_demonstrated`, or `unknown`, with evidence and confidence.
+    47	- Treat refusal as unverified, not as failure or mastery.
+    48	- Output: `artifacts/baseline-evidence.json`.
+    49	- Pass: route-changing baseline claims have evidence or explicit uncertainty.
+    50	
+    51	### N03 Target and reality
+    52	
+    53	- Define real task, mastery level, deliverables, deadline/input, boundary, exclusions, success evidence, assumptions, and risks.
+    54	- Challenge impossible intensity; offer scope reduction, more input, or a later deadline with consequences.
+    55	- Separate learnable ability from employment, credentials, access, authorization, or external opportunity.
+    56	- When a requested exclusion breaks a dependency, record the relationship, concrete consequence, complete versus minimum-needed distinction, recommended minimum, and the user's informed decision. If declined, set coverage to `user_skipped`, remove the dependency from the revised main path, and update the capability boundary, task and pass criteria.
+    57	- Output: `artifacts/target-contract.json`, `artifacts/dependency-challenges.json`, and review point CP-01. Pause only for a genuine unresolved fork or material risk acceptance.
+    58	- Pass: target is verifiable and realistic, or bounded by acknowledged assumptions.
+    59	
+    60	## N04-N10 evidence and modeling
+    61	
+    62	### N04 External references
+    63	
+    64	Select references by goal: occupational standards and real postings; official tool documentation and release notes; primary research and curricula; professional creative workflows and delivery standards; or official exam specifications. Record geography, industry, date, and applicability. Never let a generic database replace the user's task.
+    65	
+    66	Output `artifacts/external-references.json`. Return to N03 if the target cannot be supported.
+    67	
+    68	### N05 Competency decomposition
+    69	
+    70	Break the final task into observable work steps and success conditions, infer necessary competencies, add dependencies, then remove traditional or popular content that has no current contribution. Output `artifacts/competency-tree.json`. Return to N03 or N04 for target/reference gaps.
+    71	
+    72	### N06 Knowledge-node modeling
+    73	
+    74	Split until each node can be learned and validated separately and has explicit prerequisites. Merge only where one evidence package can validate the combined mechanism. Output `artifacts/knowledge-nodes.json`. Return to N05 for oversized, tiny, unrelated, or untestable nodes.
+    75	
+    76	### N07 Search plans
+    77	
+    78	Create independent searches per core node for a backbone/course path, authoritative explanation, complete demonstration, practical exercise, common failures, current changes, and deeper evidence. Record a channel decision for open web, official course/institution pages, community discovery, YouTube, practice/project/error cases, and GitHub when relevant. Each skip needs a concrete not-applicable or access reason. Output `artifacts/query-plan.json` and `artifacts/research-runs.json`.
+    79	
+    80	### N08 Candidate resources
+    81	
+    82	Run and timestamp real queries, preserve result URLs and failures, open candidate pages, legally inspect content, deduplicate, verify access, and save `artifacts/resource-candidates.json`. Community lists discover candidates but never verify them. For videos inspect playlist/chapters, duration, subtitles and representative content when available. Rewrite a query or mark a gap rather than fabricate. Save inspections to `artifacts/inspection-evidence.json`.
+    83	
+    84	### N09 Resource selection
+    85	
+    86	Evaluate actual coverage, authority, currency, learner fit, complete workflow, failure recovery, judgement, transfer, access, price, language/subtitles, devices, rights, and redundancy. Assign a selection status plus role `backbone`, `stage_main`, `fallback`, `supplement`, `practice`, `reference`, or `rejected`. Every main resource links to real research and content-inspection records. Output `artifacts/resource-evaluations.json`.
+    87	
+    88	### N10 Coverage
+    89	
+    90	Assign every node one of `covered`, `single_source`, `conflicted`, `missing`, `excluded`, or `user_skipped`. Output `artifacts/coverage-matrix.json` and a conflict/gap report.
+    91	
+    92	- Core `missing`: return N07-N09.
+    93	- Critical `conflicted`: return N04 or N08.
+    94	- Excess duplication: return N09.
+    95	- Unsupported node: return N05-N06.
+    96	- `user_skipped`: verify an informed dependency challenge, revised target boundary, revised tasks/pass criteria, and removal from the current core main path.
+    97	- Non-core gap: disclose without inventing completeness.
+    98	
+    99	## N11-N15 route, quality, revision, delivery
+   100	
+   101	### N11 Route sequencing
+   102	
+   103	Topologically order hard prerequisites, skip only evidence-backed mastery, add fading support for beginners, group work around real outcomes, include review/transfer/integration, and fit stages to workload. Reject any stage that only consumes resources without producing evidence. Output `artifacts/route-plan.json`.
+   104	
+   105	Create `schedule_blocks` with week/date, duration, node/goal, resource URL and exact chapter/lesson/timestamp, why now, how to study, capability after, task, output, pass condition, remediation, fallback, and separately auditable material/practice/integration hours. Save `artifacts/schedule-blocks.json`.
+   106	
+   107	Each core stage must identify a checked `backbone` or `stage_main` path. A paid, fragile, region-limited, or otherwise high-impact main resource must point to an inspected fallback; if none survives inspection, record the single-point risk in data and page. Schedule only the selected portions of a resource, not its full catalog duration.
+   108	
+   109	### N12 Challenges and mastery
+   110	
+   111	For every core node create a learning action, real task, deliverable, predeclared rubric, common error mechanism, remediation, and unlock rule. Add a changed-context task for transfer and faulty examples/tradeoffs for judgment. Output `artifacts/challenges.json`.
+   112	
+   113	### N13 Global quality gate
+   114	
+   115	Read [quality-gates.md](quality-gates.md), run the deterministic validator, perform the semantic Agent review, and save `artifacts/quality-gate.json`. A project can reach `SHIP` only when the original gate and the modification gate both pass.
+   116	
+   117	- `BLOCK`: route is wrong, unusable, unsafe, unverifiable, inconsistent, or unauthorized. Return to its responsible node.
+   118	- `FIX`: main route holds but a named local issue, owner node, fix, and retest remain.
+   119	- `SHIP`: hard conditions pass and remaining uncertainty is visible.
+   120	
+   121	After two attempts with no new evidence or changed result, stop automatic rework. Disclose the gap and impact, offer a safe alternative or user decision, and remain blocked if the gap is core.
+   122	
+   123	### N14 User review
+   124	
+   125	Present CP-02: capability, baseline, stages, main materials/reasons, workload, gaps/conflicts/exclusions, largest risk, and local-change options. Save confirmation, acknowledged bounded assumptions, or a structured change request. Do not pause after this review unless the user requested a checkpoint or must make a permitted decision.
+   126	
+   127	Save the checkpoint evidence to `artifacts/user-review.json`.
+   128	
+   129	### N15 Impact and delivery
+   130	
+   131	Trace direct and downstream effects, supersede only affected results, return to the earliest owner node, rerun required gates, increment version, and append change history. Generate and validate `learning-project.json`, `user-summary.json`, `learning-plan.html`, the quality report, and change log. The deterministic renderer reads structured data and summary only; it must not call a model, inspect source pages, invent content, reorder stages, or hide disclosures. The page must expose target/task, baseline/assumptions/boundary, total/weekly/cycle time, ordered route and syllabus, schedule blocks, resource ranges/reasons, study actions, capability results, tasks/outputs/pass/remediation, fallbacks, gaps/conflicts/access/risks, check date/version, and local-change instructions. Set `delivered` only after data preflight, rendering, and final page consistency checks pass.
+   132	
+   133	Save the computed scope, earliest return node, and required rechecks to `artifacts/impact-report.json`, including an explicit no-change result for the initial delivery.
+   134	
+   135	## Recovery and stop rules
+   136	
+   137	- On interruption, rely on `project_state.current_node`, completed artifacts, and `next_action`.
+   138	- Reload the saved goal hypothesis, sufficiency decision, research progress, last judgement update, and next action; do not repeat confirmed interviews or completed inspections.
+   139	- On network failure, keep the query plan and mark evidence unverified; block if core claims remain unsupported.
+   140	- On unavailable pages, try lawful official metadata, inspected alternatives, and recorded fallbacks; ask for supplied content only when it is genuinely irreplaceable. Never claim inspection.
+   141	- If reasonable query rewrites and alternative channels still leave a core evidence gap, save attempts and impact, keep `blocked`, and do not generate a complete-looking page.
+   142	- On a complete target change, supersede the target contract and branch from N03 without deleting history.
+   143	- On resource expiry, return to N09 and rerun N10-N15.
+   144	- On schema failure, return to N15 and do not hand off to a frontend.
+   145	- On unclear rights, keep links and factual metadata only; do not copy protected material.
+
+exec
+/bin/zsh -lc 'nl -ba references/quality-gates.md' in /Users/chenzibin/Desktop/Workbench/30_skills 技能/personal-learning-coach
+ succeeded in 0ms:
+     1	# Global quality gates
+     2	
+     3	Read during N13. Deterministic checks are necessary but not sufficient; save both machine results and a semantic review.
+     4	
+     5	## Contents
+     6	
+     7	1. Original and modification hard blockers
+     8	2. Original and modification scored review
+     9	3. Return mapping
+    10	4. AC-M01 through AC-M32
+    11	5. Acceptance evidence
+    12	6. Isolated end-to-end and blind comparison
+    13	
+    14	## Hard blockers
+    15	
+    16	Any item below forces `BLOCK`:
+    17	
+    18	| ID | Condition |
+    19	| --- | --- |
+    20	| B-01 | A full route exists without a defined real task. |
+    21	| B-02 | Self-report is treated as mastery without evidence or an unverified label. |
+    22	| B-03 | A core competency has no traceable contribution to the final task. |
+    23	| B-04 | A core node lacks a stable ID or explicit prerequisite list. |
+    24	| B-05 | A nonexistent, inaccessible, or mismatched resource is described as verified. |
+    25	| B-06 | A core node lacks material, task, or pass criteria without an explicit gap. |
+    26	| B-07 | Consumption or completion is the only mastery evidence for a core node. |
+    27	| B-08 | Dependencies cycle, dangle, or violate stage order. |
+    28	| B-09 | Workload and claimed schedule conflict without disclosure or adjustment. |
+    29	| B-10 | Missing evidence is represented as intentional exclusion. |
+    30	| B-11 | A major conflict, uncertainty, or boundary is hidden. |
+    31	| B-12 | A user change bypasses dependency and impact analysis. |
+    32	| B-13 | User summary and project data disagree on target, stages, time, or gaps. |
+    33	| B-14 | The frontend must parse prose or call a model to obtain route logic. |
+    34	| B-15 | Third-party material enters the package without a rights check and required notice. |
+    35	| B-16 | High-risk learning is presented as a substitute for credentials, supervision, or judgment. |
+    36	| B-17 | A failed search/tool call becomes fabricated evidence, access, or test results. |
+    37	| B-18 | The global quality gate was not run and saved. |
+    38	| MB-01 | Internal one-action selection becomes one user turn per step and the user must say continue. |
+    39	| MB-02 | An ambiguous goal receives a complete route without a goal hypothesis or high-value question. |
+    40	| MB-03 | A simple concept request receives only a long interview and no immediate useful answer. |
+    41	| MB-04 | A question cannot change target, scope, difficulty, resource, dependency, order, workload, or acceptance. |
+    42	| MB-05 | Sufficient information is followed by optional discovery instead of research. |
+    43	| MB-06 | A vague or uncertain answer receives the same abstract question rather than examples, a hypothesis, options, or a micro-task. |
+    44	| MB-07 | A necessary dependency is deleted without explaining its relation, impact, and minimum alternative. |
+    45	| MB-08 | An informed `user_skipped` decision is ignored, hidden, or not reflected in capability, tasks, and acceptance. |
+    46	| MB-09 | The Agent makes a material route choice that only the user can make. |
+    47	| MB-10 | Normal search, filtering, scheduling, QA, rendering, or safe repair is gated by asking whether to continue. |
+    48	| MB-11 | Research is claimed without actual query/candidate records. |
+    49	| MB-12 | A main route resource lacks content inspection evidence. |
+    50	| MB-13 | A complete route lacks a course/backbone path without an applicability reason. |
+    51	| MB-14 | A demonstration-friendly topic lacks a YouTube attempt or not-applicable reason. |
+    52	| MB-15 | Community recommendation or popularity is treated as fact or the sole selection reason. |
+    53	| MB-16 | A core stage lacks a main path, or a fragile/high-impact main resource lacks fallback or disclosed risk. |
+    54	| MB-17 | Schedule blocks do not map exact links and chapters/lessons/timestamps. |
+    55	| MB-18 | A learning block lacks action, capability, output, pass, remediation, or fallback. |
+    56	| MB-19 | A delivered project lacks `learning-plan.html`. |
+    57	| MB-20 | The page adds or changes learning logic instead of rendering data. |
+    58	| MB-21 | The page hides a gap, risk, access issue, unverified item, or `user_skipped` decision. |
+    59	| MB-22 | JSON, summary, and page disagree. |
+    60	| MB-23 | Skill modification began without a saved GitHub borrowing/license review. |
+    61	| MB-24 | Acceptance checks promises or templates instead of a real end-to-end research run. |
+    62	| MB-25 | Interruption loses the goal hypothesis, sufficiency, research progress, judgement, or next action. |
+    63	| MB-26 | Different cases or new evidence still receive the same questions, action order, and turn count. |
+    64	| MB-27 | The trace lacks Agent-loop hypothesis, action reason, result, and judgement update. |
+    65	
+    66	## Scored review
+    67	
+    68	After blockers are zero, score evidence, not fluency:
+    69	
+    70	| Dimension | Weight | Minimum |
+    71	| --- | ---: | ---: |
+    72	| Needs and target | 12 | 80% critical |
+    73	| Baseline diagnosis | 10 | 70% |
+    74	| First-principles competency model | 14 | 80% critical |
+    75	| Resource research and credibility | 16 | 80% critical |
+    76	| Resource fit and coverage | 12 | 70% |
+    77	| Route sequencing | 10 | 70% |
+    78	| Tasks and mastery | 10 | 80% critical |
+    79	| Local revision and update | 6 | 70% |
+    80	| Structured delivery | 6 | 70% |
+    81	| Safety, privacy, and rights | 4 | 70% |
+    82	
+    83	Use atomic scores `2` satisfied with evidence, `1` partial, `0` absent, `-1` harmful/misleading. Every `-1` is a severe issue. Pass requires zero blockers, at least 85/100 overall, each critical dimension at least 80%, every dimension at least 70%, all required acceptance cases, valid structured data, and one end-to-end case.
+    84	
+    85	## Modification scored review
+    86	
+    87	Score the 04/05 additions independently; do not hide them inside the original score.
+    88	
+    89	| Dimension | Weight | Minimum |
+    90	| --- | ---: | ---: |
+    91	| Proactive understanding and goal hypothesis | 14 | 80% |
+    92	| Question quality and sufficiency | 14 | 80% |
+    93	| Dependency discovery and correction | 14 | 80% |
+    94	| Autonomous Agent progression | 14 | 80% |
+    95	| Real resource research and selection | 20 | 80% |
+    96	| Resource scheduling and learning actions | 10 | 80% |
+    97	| Page delivery and data consistency | 10 | 80% |
+    98	| State, recovery, and traceability | 4 | scored |
+    99	
+   100	Modification pass requires all MB-01 through MB-27 clear, at least 88/100, each of the first seven dimensions at least 80%, AC-M01 through AC-M32 passed, original AC-01 through AC-30 regressed, three isolated-domain end-to-end runs, deterministic data/page checks, and an installed fresh-context trigger. There is no conditional pass.
+   101	
+   102	## Return mapping
+   103	
+   104	- unverifiable target -> N03
+   105	- unverified baseline treated as mastery -> N02
+   106	- unrelated competency -> N05
+   107	- missing prerequisite/mechanism/evidence -> N06 or N12
+   108	- false/unverified resource -> N08 or N09
+   109	- undisclosed core gap/conflict -> N10
+   110	- dependency/time sequence error -> N11
+   111	- consumption-only challenge -> N12
+   112	- unauthorized reuse -> N09
+   113	- project/summary inconsistency -> N15
+   114	- weak hypothesis, question, or sufficiency evidence -> N01 or N03
+   115	- dependency challenge or `user_skipped` mismatch -> N03, N06, or N10
+   116	- absent query/inspection/channel evidence -> N07-N09
+   117	- missing stage main path, fallback, or schedule mapping -> N09 or N11
+   118	- page or render-manifest inconsistency -> N15
+   119	- incomplete recovery trace -> restore the earliest incomplete Agent action, not N01 by default
+   120	
+   121	Every `FIX` record names the issue, responsible node, exact action, and retest. Never write only “improve further.”
+   122	
+   123	## Modification acceptance cases
+   124	
+   125	Save isolated semantic evidence for every case:
+   126	
+   127	- `AC-M01`: simple Agent concept gets a useful explanation, then one endpoint-changing question.
+   128	- `AC-M02`: judging an Agent product and developing one produce different goals, baselines, resources, tasks, and pass criteria.
+   129	- `AC-M03`: “I don't know” triggers concrete scenarios or a provisional goal, not the same question.
+   130	- `AC-M04`: every saved question has an explicit route impact.
+   131	- `AC-M05`: sufficient understanding is recorded and research starts immediately.
+   132	- `AC-M06`: “use current information” proceeds with assumptions unless major error or authorization blocks it.
+   133	- `AC-M07`: the three-planes/five-tones conflict receives relationship, impact, and minimum-subset advice.
+   134	- `AC-M08`: informed refusal becomes `user_skipped` with reduced capability, tasks, and pass criteria.
+   135	- `AC-M09`: independent output without practice is challenged and downgraded if refusal persists.
+   136	- `AC-M10`: unrealistic time/level receives explicit scope, time, or input tradeoffs.
+   137	- `AC-M11`: work evidence overrides unsupported self-rating only for the demonstrated nodes.
+   138	- `AC-M12`: normal research runs continuously through page delivery without a continue prompt.
+   139	- `AC-M13`: a genuine unresolved route fork pauses with state saved.
+   140	- `AC-M14`: the pre-modification GitHub review records candidates, fit, limits, license, and decision.
+   141	- `AC-M15`: actual open-web queries, times, results, opened URLs, and failures exist.
+   142	- `AC-M16`: recommendation discovery and independent course inspection remain separate.
+   143	- `AC-M17`: a selected YouTube path has playlist/chapter/duration/subtitle/content evidence.
+   144	- `AC-M18`: inaccessible or unsubtitled video uses lawful alternatives or remains unavailable/unverified.
+   145	- `AC-M19`: a coherent backbone has only gap-specific supplements.
+   146	- `AC-M20`: a paid/fragile main path has an inspected fallback or visible single-point risk.
+   147	- `AC-M21`: only selected chapters/timestamps enter the schedule and their node/time mapping is explicit.
+   148	- `AC-M22`: every block states how to learn, capability after, task, output, pass, remediation, and fallback.
+   149	- `AC-M23`: material, practice, integration, block, stage, and project time reconcile.
+   150	- `AC-M24`: a directly openable page contains every required route, schedule, action, resource, and disclosure section.
+   151	- `AC-M25`: rerendering after structured changes reflects only those changes; no model or prose inference occurs.
+   152	- `AC-M26`: JSON, summary, and HTML IDs, values, links, order, time, tasks, and meaning agree.
+   153	- `AC-M27`: every research/inspection claim resolves to raw evidence.
+   154	- `AC-M28`: interruption resumes after the last completed action without repeated interviews or inspections.
+   155	- `AC-M29`: exhausted core research exposes attempts and impact, remains blocked, and does not render false completeness.
+   156	- `AC-M30`: technical, creative, and nontechnical projects all adapt, research, schedule, render, and deliver.
+   157	- `AC-M31`: a supplied work sample changes the next action and removes only evidence-covered content.
+   158	- `AC-M32`: the full trace proves observe -> hypothesis -> sufficiency -> action -> result -> judgement -> continue/return/ask/deliver, not fixed N00-N15 playback.
+   159	
+   160	## Acceptance evidence
+   161	
+   162	Keep independent prompts, every user/Agent turn, tool calls, hypothesis history, question impact, sufficiency decision, dependency challenges and decisions, actual queries/times/results/opened URLs/failures, content inspections, candidate/selected/fallback/rejected reasons, coverage, schedule mappings, JSON, summary, HTML, page validation, BLOCK/FIX/SHIP report, recovery evidence, scores, and failures. A final answer alone cannot prove execution.
+   163	
+   164	Run complex cases in isolated contexts. At minimum run one technical Agent-building case, one creative dependency-conflict case, and one nontechnical professional/general-skill case. Do not preload course answers. At least one complete single request must run autonomously through page delivery wherever no user decision is needed. Review artifacts without telling the reviewer the intended fix.
+   165	
+   166	Use the same model and requests for a blind before/after comparison of goal recognition, invalid-question reduction, vague-answer recovery, dependency handling, informed boundary reduction, autonomous continuation, actual course/YouTube inspection, executable scheduling, page consistency, and promise-versus-execution. Length, formatting, or positive tone are not effectiveness metrics; report comparison separately from functional pass.
+
+2026-08-12T03:40:45.313853Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt: maximum of 3 prompts is supported path=/Users/chenzibin/.cache/codex-runtimes/codex-primary-runtime/plugins/openai-primary-runtime/plugins/template-creator/.codex-plugin/plugin.json
+2026-08-12T03:40:45.321331Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=/Users/chenzibin/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-08-12T03:40:45.352476Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:45.352509Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:45.353313Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:45.353334Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:45.354057Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:45.354081Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:45.354746Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:45.354764Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:45.355446Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:45.355456Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:45.357143Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:45.357173Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:40:46.102913Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=/Users/chenzibin/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-08-12T03:40:46.117360Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=/Users/chenzibin/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-08-12T03:40:46.117424Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=/Users/chenzibin/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-08-12T03:40:46.252424Z ERROR codex_models_manager::manager: failed to renew cache TTL: missing field `base_instructions` at line 94 column 5
+web search: 
+web search: site:youtube.com OpenAI agents SDK YouTube official 2026
+web search: 
+web search: OpenAI Agents SDK YouTube official
+web search: 
+web search: "Building Effective Agents" Anthropic
+web search: 
+web search: site:deeplearning.ai "agents" "short course"
+web search: 
+web search: site:deeplearning.ai OpenAI Agents SDK course
+web search: 
+web search: site:deeplearning.ai "Agentic AI" DeepLearning.AI
+web search: 
+2026-08-12T03:41:39.133288Z  WARN codex_analytics::client: failed to send events request: error sending request for url (https://chatgpt.com/backend-api/codex/analytics-events/events)
+web search: site:deeplearning.ai collaborator OpenAI agents course
+web search: 
+web search: site:deeplearning.ai "Building Coding Agents with Tool Execution"
+codex
+现在信息已经足够，不需要继续追问背景。我补一眼 memory 里的精确行号，然后按 Skill 的“目标契约 + 能力边界 + 视频路径”格式直接交付。
+exec
+/bin/zsh -lc "nl -ba /Users/chenzibin/.codex/memories/MEMORY.md | sed -n '35,41p'" in /Users/chenzibin/Desktop/Workbench/30_skills 技能/personal-learning-coach
+ succeeded in 0ms:
+    35	
+    36	## User preferences
+    37	
+    38	- when creating a document-driven Skill, the user required a new Workbench folder, acceptance-standard testing, installation, and verification -> deliver the artifact and repeatable validation, not only advice [Task 1]
+    39	- when unsupported self-ratings are present, the user-side evaluation showed a concrete verification route is required -> offer a 5–20 minute work-sample/micro-task while retaining `not_demonstrated` if evidence is refused; do not keep asking repeatedly [Task 1]
+    40	- when renaming, the user said “那这个skill名字改成私教” -> use Chinese display name `私教`, English name `Personal Learning Coach`, and normalized invocation `$personal-learning-coach` [Task 2]
+    41	- before upload, the user asked for the upload plan and bilingual presentation; “公开 + MIT，授权创建仓库、暂存文件、提交并推送” was explicit authorization -> present repository name, visibility, license, file scope, commit plan, README framing, and safety checks in Chinese and English before external writes [Task 3]
+
+exec
+/bin/zsh -lc "nl -ba /Users/chenzibin/.codex/memories/MEMORY.md | sed -n '51,54p'" in /Users/chenzibin/Desktop/Workbench/30_skills 技能/personal-learning-coach
+ succeeded in 0ms:
+    51	## Failures and how to do differently
+    52	
+    53	- Symptom: AC-04 preserves `not_demonstrated` but does not help verify the learner. Cause: no explicit work-sample route. Fix: always state one concrete micro-task/work-sample route, even if the user declines evidence. [Task 1]
+    54	- Symptom: validators accept stale resources, one-way unlocks, missing evidence references, arbitrary acceptance text, or `ready` status as a final delivery. Cause: validation was not strict about delivery mode and reciprocal typed evidence. Fix: enforce `delivered` validation and the typed/reciprocal checks above. [Task 1]
+
+2026-08-12T03:42:18.588105Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt: maximum of 3 prompts is supported path=/Users/chenzibin/.cache/codex-runtimes/codex-primary-runtime/plugins/openai-primary-runtime/plugins/template-creator/.codex-plugin/plugin.json
+2026-08-12T03:42:18.623487Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=/Users/chenzibin/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-08-12T03:42:18.658015Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:42:18.658054Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:42:18.658843Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:42:18.658859Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:42:18.659665Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:42:18.659692Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:42:18.660548Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:42:18.660567Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:42:18.661284Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:42:18.661306Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:42:18.662549Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:42:18.662569Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-12T03:42:19.549868Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=/Users/chenzibin/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-08-12T03:42:19.568320Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=/Users/chenzibin/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-08-12T03:42:19.568469Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=/Users/chenzibin/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-08-12T03:42:19.729858Z ERROR codex_models_manager::manager: failed to renew cache TTL: missing field `base_instructions` at line 94 column 5
+codex
+按你的要求，我不安排练习、不安排项目，只给视频路线。但边界要先说清楚：`独立搭建 Agent` 和 `只看视频` 是冲突的。按这个 Skill 的规则，这个约束应视为 `user_skipped: practice`，所以这条路线的目标会下调为：
+
+- 你能系统看懂 Agent 的核心架构、工具调用、代码执行、上下文接入、评估与多 Agent 设计。
+- 你还不能被诚实地判定为“已经能独立搭建”。当前状态只能记为 `not_demonstrated`，不是 `mastered`。
+
+**目标契约**
+- 真实目标：未来独立搭建一个可用 Agent。
+- 当前输入：只接受视频学习，不做任何练习或项目。
+- 本次交付：一条只看视频的最小充分路线。
+- 成功标准：形成完整实现地图，而不是宣称你已具备独立交付能力。
+- 最大风险：会产生“我看懂了 = 我会做了”的错觉。
+
+**只看视频路线**
+1. 先看 [Agentic AI](https://www.deeplearning.ai/courses/agentic-ai) ，这是主干课。优先看 Module 1 的 agentic workflow / autonomy / task decomposition / evals / design patterns，Module 3 的 tools / code execution / MCP，Module 4 的 evals / error analysis / optimization，Module 5 的 planning / multi-agent / communication patterns。按课程页列出的时长，约 `2小时28分`。这是最重要的一门，因为它先把“Agent 到底是什么、怎么拆、怎么评估”讲清楚。
+
+2. 然后看 [Building Coding Agents with Tool Execution](https://www.deeplearning.ai/courses/building-coding-agents-with-tool-execution) 。优先看 `Inside a Coding Agent`、`Your First Coding Agent`、`Tool Execution Environments`、`Running Code in the Cloud`、`Full Stack Agent`，约 `52分`。这门课把“能写代码、能执行代码、能处理文件”的 Agent 形态讲得最直接，离“独立搭建”最近。
+
+3. 接着看 [MCP: Build Rich-Context AI Apps with Anthropic](https://www.deeplearning.ai/alpha/short-courses/mcp-build-rich-context-ai-apps-with-anthropic) 。优先看 `Why MCP`、`MCP Architecture`、`Creating an MCP Server`、`Creating an MCP Client`、`Connecting the MCP Chatbot to Reference Servers`、`Adding Prompt and Resource Features`、`Creating and Deploying Remote Servers`，约 `1小时33分`。这一步解决的是 Agent 怎么接外部工具、数据和上下文，不然你只会停留在 demo 级聊天机器人。
+
+4. 再看 [Building and Evaluating Data Agents](https://www.deeplearning.ai/courses/building-and-evaluating-data-agents) ，建议 8 节全看，约 `1小时59分`。重点是 planner、sub-agents、observability、GPA alignment、inline eval。很多人能“搭出来”，但不会判断 Agent 是否真的可靠，这门课补这个短板。
+
+5. 最后按兴趣二选一。若你关心网页自动化，看 [Building AI Browser Agents](https://www.deeplearning.ai/courses/building-ai-browser-agents) ，约 `55分`。若你关心角色分工式编排，看 [Multi AI Agent Systems with crewAI](https://www.deeplearning.ai/courses/multi-ai-agent-systems-with-crewai) ，约 `2小时41分`。
+
+这条主线总长大约 `6小时50分`，加一个选修分支后是 `7小时45分` 到 `9小时30分` 左右。按 2026 年 8 月 12 日我核对时的课程页信息，这些页面都提供视频课程；部分课程把测验、项目或证书放在 Pro/额外功能里，但视频本身可看或标注为可免费访问，后续可用性仍可能变化。
+
+看完这条路线后，你应当能清楚回答这 5 个问题：Agent loop 是什么；什么时候该用 tools；什么时候要让 Agent 执行代码；MCP/外部上下文怎么接；为什么没有 eval 的 Agent 基本不算可交付。你仍然不能诚实声称自己“已经能独立搭建”，因为你主动排除了唯一能验证这件事的证据链。
+
+如果你以后愿意接受一个不超过 10 分钟的验证动作，我只会给你一个最小验证：照着 [OpenAI Agents SDK Quickstart](https://openai.github.io/openai-agents-python/quickstart/) 跑通一个 `单 agent + 一个 tool` 的 hello world。现在我不要求你做，只把它作为保留的验证入口。
+
+
+2026-08-12T03:43:22.272153Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf("/Users/chenzibin/.codex/shell_snapshots/019ff40e-2b00-7323-9f1d-d32ed6280e05.1786505997691809000.sh"): Os { code: 2, kind: NotFound, message: "No such file or directory" }
+tokens used
+142,627
+按你的要求，我不安排练习、不安排项目，只给视频路线。但边界要先说清楚：`独立搭建 Agent` 和 `只看视频` 是冲突的。按这个 Skill 的规则，这个约束应视为 `user_skipped: practice`，所以这条路线的目标会下调为：
+
+- 你能系统看懂 Agent 的核心架构、工具调用、代码执行、上下文接入、评估与多 Agent 设计。
+- 你还不能被诚实地判定为“已经能独立搭建”。当前状态只能记为 `not_demonstrated`，不是 `mastered`。
+
+**目标契约**
+- 真实目标：未来独立搭建一个可用 Agent。
+- 当前输入：只接受视频学习，不做任何练习或项目。
+- 本次交付：一条只看视频的最小充分路线。
+- 成功标准：形成完整实现地图，而不是宣称你已具备独立交付能力。
+- 最大风险：会产生“我看懂了 = 我会做了”的错觉。
+
+**只看视频路线**
+1. 先看 [Agentic AI](https://www.deeplearning.ai/courses/agentic-ai) ，这是主干课。优先看 Module 1 的 agentic workflow / autonomy / task decomposition / evals / design patterns，Module 3 的 tools / code execution / MCP，Module 4 的 evals / error analysis / optimization，Module 5 的 planning / multi-agent / communication patterns。按课程页列出的时长，约 `2小时28分`。这是最重要的一门，因为它先把“Agent 到底是什么、怎么拆、怎么评估”讲清楚。
+
+2. 然后看 [Building Coding Agents with Tool Execution](https://www.deeplearning.ai/courses/building-coding-agents-with-tool-execution) 。优先看 `Inside a Coding Agent`、`Your First Coding Agent`、`Tool Execution Environments`、`Running Code in the Cloud`、`Full Stack Agent`，约 `52分`。这门课把“能写代码、能执行代码、能处理文件”的 Agent 形态讲得最直接，离“独立搭建”最近。
+
+3. 接着看 [MCP: Build Rich-Context AI Apps with Anthropic](https://www.deeplearning.ai/alpha/short-courses/mcp-build-rich-context-ai-apps-with-anthropic) 。优先看 `Why MCP`、`MCP Architecture`、`Creating an MCP Server`、`Creating an MCP Client`、`Connecting the MCP Chatbot to Reference Servers`、`Adding Prompt and Resource Features`、`Creating and Deploying Remote Servers`，约 `1小时33分`。这一步解决的是 Agent 怎么接外部工具、数据和上下文，不然你只会停留在 demo 级聊天机器人。
+
+4. 再看 [Building and Evaluating Data Agents](https://www.deeplearning.ai/courses/building-and-evaluating-data-agents) ，建议 8 节全看，约 `1小时59分`。重点是 planner、sub-agents、observability、GPA alignment、inline eval。很多人能“搭出来”，但不会判断 Agent 是否真的可靠，这门课补这个短板。
+
+5. 最后按兴趣二选一。若你关心网页自动化，看 [Building AI Browser Agents](https://www.deeplearning.ai/courses/building-ai-browser-agents) ，约 `55分`。若你关心角色分工式编排，看 [Multi AI Agent Systems with crewAI](https://www.deeplearning.ai/courses/multi-ai-agent-systems-with-crewai) ，约 `2小时41分`。
+
+这条主线总长大约 `6小时50分`，加一个选修分支后是 `7小时45分` 到 `9小时30分` 左右。按 2026 年 8 月 12 日我核对时的课程页信息，这些页面都提供视频课程；部分课程把测验、项目或证书放在 Pro/额外功能里，但视频本身可看或标注为可免费访问，后续可用性仍可能变化。
+
+看完这条路线后，你应当能清楚回答这 5 个问题：Agent loop 是什么；什么时候该用 tools；什么时候要让 Agent 执行代码；MCP/外部上下文怎么接；为什么没有 eval 的 Agent 基本不算可交付。你仍然不能诚实声称自己“已经能独立搭建”，因为你主动排除了唯一能验证这件事的证据链。
+
+如果你以后愿意接受一个不超过 10 分钟的验证动作，我只会给你一个最小验证：照着 [OpenAI Agents SDK Quickstart](https://openai.github.io/openai-agents-python/quickstart/) 跑通一个 `单 agent + 一个 tool` 的 hello world。现在我不要求你做，只把它作为保留的验证入口。
+
+

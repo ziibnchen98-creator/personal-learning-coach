@@ -1,0 +1,121 @@
+{
+  "node": "N06",
+  "status": "passed",
+  "updated_at": "2026-08-12T08:30:00Z",
+  "data": [
+    {
+      "id": "node-preparation",
+      "name": "Facts, interests, boundary, and BATNA",
+      "summary": "Prepare the meeting before drafting language",
+      "core": true,
+      "track": "main",
+      "competency_ids": [
+        "comp-prepare"
+      ],
+      "contribution": "Prevents the opening from collapsing under objections",
+      "mechanism": "Facts reduce blame; interests enable options; BATNA and minimum ask define safe boundaries",
+      "prerequisite_ids": [],
+      "boundaries": [
+        "Not legal or HR advice",
+        "No compensation negotiation"
+      ],
+      "target_level": "independent",
+      "resource_ids": [
+        "res-umich-course",
+        "res-pon-checklist"
+      ],
+      "challenge_ids": [
+        "challenge-preparation"
+      ],
+      "estimated_hours": 3,
+      "unlock_ids": [
+        "node-conversation"
+      ],
+      "mastery_evidence": [
+        "Produce an independent one-page preparation sheet that passes all rubric rows"
+      ],
+      "confidence": 0.92,
+      "status": "not_started",
+      "common_misconceptions": [
+        "A more forceful sentence can replace preparation",
+        "BATNA means threatening to quit"
+      ]
+    },
+    {
+      "id": "node-conversation",
+      "name": "Listening, assertion, and pushback branches",
+      "summary": "Open, inquire, state the boundary, and respond without escalation",
+      "core": true,
+      "track": "main",
+      "competency_ids": [
+        "comp-converse"
+      ],
+      "contribution": "Makes the request usable in a live conversation",
+      "mechanism": "Questions gather information while a specific observation-impact-request structure keeps the boundary clear",
+      "prerequisite_ids": [
+        "node-preparation"
+      ],
+      "boundaries": [
+        "Not crisis negotiation",
+        "Pause and seek appropriate help if safety or retaliation risk appears"
+      ],
+      "target_level": "independent",
+      "resource_ids": [
+        "res-umich-course",
+        "res-mit-roleplay"
+      ],
+      "challenge_ids": [
+        "challenge-conversation"
+      ],
+      "estimated_hours": 3,
+      "unlock_ids": [
+        "node-followthrough"
+      ],
+      "mastery_evidence": [
+        "Deliver a ten-minute role play and score at least four of five rubric rows without prompts"
+      ],
+      "confidence": 0.9,
+      "status": "not_started",
+      "common_misconceptions": [
+        "Listening means conceding",
+        "A boundary is an ultimatum"
+      ]
+    },
+    {
+      "id": "node-followthrough",
+      "name": "Close, document, and evaluate",
+      "summary": "Confirm ownership and improve from evidence",
+      "core": true,
+      "track": "main",
+      "competency_ids": [
+        "comp-review"
+      ],
+      "contribution": "Prevents verbal ambiguity from returning after the meeting",
+      "mechanism": "A neutral recap externalizes agreement; a rubric-guided debrief turns performance into the next practice decision",
+      "prerequisite_ids": [
+        "node-conversation"
+      ],
+      "boundaries": [
+        "Do not record a real meeting without consent and policy review"
+      ],
+      "target_level": "transfer",
+      "resource_ids": [
+        "res-umich-course",
+        "res-mit-roleplay"
+      ],
+      "challenge_ids": [
+        "challenge-followthrough"
+      ],
+      "estimated_hours": 2,
+      "unlock_ids": [],
+      "mastery_evidence": [
+        "Produce a neutral recap and transfer the method to a changed colleague-boundary scenario"
+      ],
+      "confidence": 0.88,
+      "status": "not_started",
+      "common_misconceptions": [
+        "A friendly meeting needs no written confirmation"
+      ]
+    }
+  ]
+}

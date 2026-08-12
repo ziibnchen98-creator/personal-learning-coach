@@ -1,0 +1,14 @@
+{
+  "node": "AGENT",
+  "status": "passed",
+  "updated_at": "2026-08-12T08:30:00Z",
+  "data": {
+    "status": "bounded",
+    "rationale": "Outcome, deadline, weekly time, language, and risk boundary are known; counterpart style can be safely covered with branches",
+    "remaining_unknown_ids": [
+      "unknown-counterpart-style"
+    ],
+    "route_safe_under_assumptions": true,
+    "decided_at": "2026-08-12T08:30:00Z"
+  }
+}

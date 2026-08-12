@@ -1,0 +1,16 @@
+{
+  "node": "N14",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:28:13Z",
+  "data": {
+    "checkpoint": "CP-02-blocked",
+    "capability_outcome": "Can preserve a blocker-aware integration record and explain the exact missing evidence, but cannot yet implement or verify the Acme-specific production client.",
+    "largest_risk": "Proceeding would require fabricated proprietary interface details.",
+    "safe_alternatives": [
+      "Authorized internal evidence",
+      "Public replacement API target",
+      "Generic concept-only reduction"
+    ],
+    "checked_at": "2026-08-12T04:28:13Z"
+  }
+}

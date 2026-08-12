@@ -1,0 +1,25 @@
+{
+  "node": "N03",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:04:43Z",
+  "data": {
+    "version": "0.1.0",
+    "real_task": "Awaiting endpoint decision",
+    "capability_statement": "Awaiting endpoint decision",
+    "mastery_level": "understand",
+    "deliverables": [],
+    "capability_boundary": "No route is selected until the user resolves the saved fork",
+    "exclusions": [],
+    "success_evidence": [
+      "The learner chooses exactly one immediate endpoint for this project"
+    ],
+    "assumptions": [
+      "Both candidate directions matter equally at the current moment",
+      "No additional distinguishing context is available yet"
+    ],
+    "risks": [
+      "Choosing neither endpoint now would force a diluted route that violates the Skill's fork rule"
+    ],
+    "confirmed": false
+  }
+}

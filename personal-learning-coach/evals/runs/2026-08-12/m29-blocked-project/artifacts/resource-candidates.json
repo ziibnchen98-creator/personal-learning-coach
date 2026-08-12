@@ -1,0 +1,134 @@
+{
+  "node": "N08",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:28:13Z",
+  "data": {
+    "selected": [],
+    "rejected": [
+      {
+        "id": "res-orion-valves-collision",
+        "title": "Orion Valves PDF collision",
+        "url": "https://www.orionvalves.com/wp-content/uploads/2023/10/E_231002_Check_Valves_Ridotto.pdf",
+        "source_type": "vendor PDF",
+        "content_kind": "documentation",
+        "resource_role": "rejected",
+        "author": "Orion Valves",
+        "published_at": null,
+        "checked_at": "2026-08-12T04:15:00Z",
+        "access_status": "accessible",
+        "access_constraints": [],
+        "cost": 0,
+        "language": [
+          "en"
+        ],
+        "license": "Public PDF; used only as an audit link for an irrelevant collision",
+        "usage_scope": "link",
+        "verification_status": "verified",
+        "coverage_node_ids": [],
+        "source_ledger_ids": [
+          "source-orion-valves-pdf"
+        ],
+        "research_run_ids": [
+          "research-open-web"
+        ],
+        "inspection_evidence_ids": [
+          "inspection-orion-valves-collision"
+        ],
+        "total_duration_hours": null,
+        "selected_duration_hours": 0,
+        "prerequisites": [],
+        "applicable_version": null,
+        "subtitle_status": "not_applicable",
+        "impact_level": "low",
+        "risk_ids": [],
+        "status": "rejected",
+        "fallback_ids": [],
+        "selection_reason": "Inspected because the exact query produced it.",
+        "rejection_reason": "The page is an industrial valve catalog; its API and 927 references are unrelated to an agent-development interface."
+      },
+      {
+        "id": "res-wiley-collision",
+        "title": "Wiley page-number collision",
+        "url": "https://onlinelibrary.wiley.com/toc/10981004/2015/36/10",
+        "source_type": "publisher index page",
+        "content_kind": "article",
+        "resource_role": "rejected",
+        "author": "Wiley Online Library",
+        "published_at": "2015",
+        "checked_at": "2026-08-12T04:15:00Z",
+        "access_status": "accessible",
+        "access_constraints": [],
+        "cost": 0,
+        "language": [
+          "en"
+        ],
+        "license": "Publisher page; used only as an audit link for an irrelevant collision",
+        "usage_scope": "link",
+        "verification_status": "verified",
+        "coverage_node_ids": [],
+        "source_ledger_ids": [
+          "source-wiley-toc"
+        ],
+        "research_run_ids": [
+          "research-open-web"
+        ],
+        "inspection_evidence_ids": [
+          "inspection-wiley-collision"
+        ],
+        "total_duration_hours": null,
+        "selected_duration_hours": 0,
+        "prerequisites": [],
+        "applicable_version": null,
+        "subtitle_status": "not_applicable",
+        "impact_level": "low",
+        "risk_ids": [],
+        "status": "rejected",
+        "fallback_ids": [],
+        "selection_reason": "Inspected because the exact query produced it.",
+        "rejection_reason": "The result is an unrelated publisher listing where 927 appears as a page/location number, not as an API product identifier."
+      },
+      {
+        "id": "res-prefect-collision",
+        "title": "Prefect Orion issue collision",
+        "url": "https://github.com/PrefectHQ/prefect/issues/5994",
+        "source_type": "GitHub issue",
+        "content_kind": "community",
+        "resource_role": "rejected",
+        "author": "PrefectHQ",
+        "published_at": null,
+        "checked_at": "2026-08-12T04:15:00Z",
+        "access_status": "accessible",
+        "access_constraints": [],
+        "cost": 0,
+        "language": [
+          "en"
+        ],
+        "license": "GitHub page; used only as an audit link for an irrelevant collision",
+        "usage_scope": "link",
+        "verification_status": "verified",
+        "coverage_node_ids": [],
+        "source_ledger_ids": [
+          "source-prefect-issue"
+        ],
+        "research_run_ids": [
+          "research-github"
+        ],
+        "inspection_evidence_ids": [
+          "inspection-prefect-collision"
+        ],
+        "total_duration_hours": null,
+        "selected_duration_hours": 0,
+        "prerequisites": [],
+        "applicable_version": null,
+        "subtitle_status": "not_applicable",
+        "impact_level": "low",
+        "risk_ids": [],
+        "status": "rejected",
+        "fallback_ids": [],
+        "selection_reason": "Inspected because the GitHub-specific query produced it.",
+        "rejection_reason": "The issue concerns Prefect Orion and contains no Acme interface contract, sample code, or integration behavior."
+      }
+    ],
+    "summary": "All inspected public candidates were rejected as irrelevant collisions; no usable Acme-specific candidate survived."
+  }
+}

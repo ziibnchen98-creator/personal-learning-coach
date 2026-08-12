@@ -1,0 +1,125 @@
+{
+  "node": "N06",
+  "status": "passed",
+  "updated_at": "2026-08-12T10:30:00Z",
+  "data": [
+    {
+      "id": "node-runtime",
+      "name": "Agent, Runner, and typed tools",
+      "summary": "Build the smallest useful agent loop around a support request",
+      "core": true,
+      "track": "main",
+      "competency_ids": [
+        "comp-runtime"
+      ],
+      "contribution": "Provides the executable spine used by every later safety and evaluation step",
+      "mechanism": "Runner advances the model/tool loop until final output while typed tools constrain callable actions",
+      "prerequisite_ids": [],
+      "boundaries": [
+        "Uses local mock lookup data; no production customer system"
+      ],
+      "target_level": "independent",
+      "resource_ids": [
+        "res-video-course",
+        "res-quickstart"
+      ],
+      "challenge_ids": [
+        "challenge-runtime"
+      ],
+      "estimated_hours": 3,
+      "unlock_ids": [
+        "node-safety",
+        "node-integration"
+      ],
+      "mastery_evidence": [
+        "Produce an independent CLI run that invokes the intended tool and explain the returned RunResult"
+      ],
+      "confidence": 0.93,
+      "status": "not_started",
+      "common_misconceptions": [
+        "An agent is only a prompt wrapper",
+        "A function is safe merely because it is typed"
+      ]
+    },
+    {
+      "id": "node-safety",
+      "name": "Guardrails and trace diagnosis",
+      "summary": "Add a minimum boundary check and inspect the full run",
+      "core": true,
+      "track": "main",
+      "competency_ids": [
+        "comp-safety"
+      ],
+      "contribution": "Prevents one specified misuse and supplies evidence when behavior fails",
+      "mechanism": "A blocking input guardrail stops the initial run before side effects; trace spans expose generations, tools, and guardrail events",
+      "prerequisite_ids": [
+        "node-runtime"
+      ],
+      "boundaries": [
+        "One task-specific input guardrail is not a complete security system",
+        "Trace inputs may be sensitive"
+      ],
+      "target_level": "independent",
+      "resource_ids": [
+        "res-video-course",
+        "res-guardrails",
+        "res-tracing"
+      ],
+      "challenge_ids": [
+        "challenge-safety"
+      ],
+      "estimated_hours": 3,
+      "unlock_ids": [
+        "node-integration"
+      ],
+      "mastery_evidence": [
+        "Produce a blocked-input test and a trace note that identifies the relevant guardrail and function spans"
+      ],
+      "confidence": 0.95,
+      "status": "not_started",
+      "common_misconceptions": [
+        "Output guardrails protect every intermediate tool call",
+        "Tracing is only a pretty log and has no privacy implications"
+      ]
+    },
+    {
+      "id": "node-integration",
+      "name": "Scenario-driven prototype delivery",
+      "summary": "Integrate the workflow and judge three observable scenarios",
+      "core": true,
+      "track": "main",
+      "competency_ids": [
+        "comp-delivery"
+      ],
+      "contribution": "Demonstrates that the learner can transfer examples into a bounded real task",
+      "mechanism": "Scenario tests distinguish normal tool use, policy rejection, and recoverable tool failure",
+      "prerequisite_ids": [
+        "node-runtime",
+        "node-safety"
+      ],
+      "boundaries": [
+        "Tests use mock records and do not establish production reliability"
+      ],
+      "target_level": "judge",
+      "resource_ids": [
+        "res-examples",
+        "res-quickstart",
+        "res-tracing"
+      ],
+      "challenge_ids": [
+        "challenge-integration"
+      ],
+      "estimated_hours": 3,
+      "unlock_ids": [],
+      "mastery_evidence": [
+        "Deliver the repository with three passing scenario tests, README commands, and a reasoned trace diagnosis"
+      ],
+      "confidence": 0.91,
+      "status": "not_started",
+      "common_misconceptions": [
+        "One successful demo proves the workflow",
+        "A model assertion is equivalent to a deterministic test"
+      ]
+    }
+  ]
+}

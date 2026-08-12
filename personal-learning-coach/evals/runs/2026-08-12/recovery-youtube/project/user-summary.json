@@ -1,0 +1,63 @@
+{
+  "project_id": "proj-commercial-short-video",
+  "project_version": "1.0.0",
+  "summary_version": "1.0.0",
+  "status": "researching",
+  "goal": "Independently build and verify a small support-triage agent with the OpenAI Agents SDK",
+  "real_task": "Implement a command-line support-triage agent that uses two typed tools, blocks an out-of-scope request, records a trace, and passes three scenario tests",
+  "assumptions": [
+    "The learner can provide a valid API key while running the prototype"
+  ],
+  "can_do": "Can design, implement, run, and diagnose a bounded single-agent Agents SDK workflow",
+  "capability_boundary": "Single-agent Python workflow with local mock tools; excludes production deployment, multi-agent handoffs, persistent databases, and security certification",
+  "total_hours": 9,
+  "weekly_hours": 4,
+  "estimated_weeks": 2.3,
+  "stages": [
+    {
+      "id": "stage-runtime",
+      "title": "Build the executable spine",
+      "hours": 3,
+      "capability_result": "Can run a typed-tool support agent and explain the loop"
+    },
+    {
+      "id": "stage-safety",
+      "title": "Bound and inspect behavior",
+      "hours": 3,
+      "capability_result": "Can block one out-of-scope request and diagnose a run from trace spans"
+    },
+    {
+      "id": "stage-integration",
+      "title": "Deliver and judge the prototype",
+      "hours": 3,
+      "capability_result": "Can deliver and independently test a bounded support-triage workflow"
+    }
+  ],
+  "schedule_block_ids": [
+    "block-runtime",
+    "block-safety",
+    "block-integration"
+  ],
+  "main_resource_ids": [
+    "res-examples",
+    "res-guardrails",
+    "res-quickstart",
+    "res-tracing",
+    "res-video-course"
+  ],
+  "gaps": [],
+  "conflicts": [],
+  "exclusions": [],
+  "user_skipped": [],
+  "access_issues": [
+    "res-academy-intro"
+  ],
+  "unverified_resources": [
+    "res-academy-intro"
+  ],
+  "risks": [
+    "risk-sensitive-traces",
+    "risk-version-drift"
+  ],
+  "change_request_instructions": "Name the changed endpoint, weekly time, deadline, tool access, or stable node/resource/block ID; rerun impact analysis before rerendering."
+}

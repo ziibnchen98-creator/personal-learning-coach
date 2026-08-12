@@ -1,0 +1,32 @@
+{
+  "node": "N09",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:28:13Z",
+  "data": {
+    "evaluations": [
+      {
+        "resource_id": "res-orion-valves-collision",
+        "status": "rejected",
+        "resource_role": "rejected",
+        "selection_reason": "Inspected because the exact query produced it.",
+        "rejection_reason": "The page is an industrial valve catalog; its API and 927 references are unrelated to an agent-development interface."
+      },
+      {
+        "resource_id": "res-wiley-collision",
+        "status": "rejected",
+        "resource_role": "rejected",
+        "selection_reason": "Inspected because the exact query produced it.",
+        "rejection_reason": "The result is an unrelated publisher listing where 927 appears as a page/location number, not as an API product identifier."
+      },
+      {
+        "resource_id": "res-prefect-collision",
+        "status": "rejected",
+        "resource_role": "rejected",
+        "selection_reason": "Inspected because the GitHub-specific query produced it.",
+        "rejection_reason": "The issue concerns Prefect Orion and contains no Acme interface contract, sample code, or integration behavior."
+      }
+    ],
+    "selected_main_path": [],
+    "decision": "No main path can be selected because no Acme-specific source survived inspection."
+  }
+}

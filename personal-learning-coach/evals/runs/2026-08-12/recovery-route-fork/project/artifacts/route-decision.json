@@ -1,0 +1,31 @@
+{
+  "node": "N00",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:04:43Z",
+  "data": {
+    "route": "full_project",
+    "reason": "Saved genuine endpoint fork",
+    "unknown": {
+      "id": "unknown-route-fork",
+      "question": "这次学习项目先优化哪个终点？",
+      "decision_impacts": [
+        "target",
+        "scope",
+        "resource",
+        "sequence",
+        "workload",
+        "acceptance"
+      ],
+      "status": "open",
+      "resolution": "",
+      "evidence_ids": [
+        "evidence-route-fork"
+      ],
+      "updated_at": "2026-08-12T04:04:43Z",
+      "options": [
+        "判断一个产品是不是 Agent",
+        "用 Python 开发 Agent"
+      ]
+    }
+  }
+}

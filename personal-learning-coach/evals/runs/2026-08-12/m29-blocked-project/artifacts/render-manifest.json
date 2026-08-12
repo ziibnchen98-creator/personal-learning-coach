@@ -1,0 +1,14 @@
+{
+  "node": "N15",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:28:13Z",
+  "data": {
+    "renderer_version": "1.0.0",
+    "source_project_id": "proj-acme-orion-927-agent-api-production-integration",
+    "source_project_version": "1.0.0",
+    "source_summary_version": "1.0.0",
+    "generated_at": "2026-08-12T04:28:13Z",
+    "html_filename": "learning-plan.html",
+    "status": "pending"
+  }
+}

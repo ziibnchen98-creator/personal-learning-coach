@@ -27,6 +27,8 @@ A useful learning path must answer five questions:
 
 Personal Learning Coach turns those questions into a persistent, testable `learning-project.json` instead of a one-off list of links.
 
+The current Skill runs as an adaptive outer Agent loop rather than a fixed questionnaire. It forms a falsifiable goal hypothesis, asks only route-changing questions, continues autonomously when the evidence is sufficient, records why each action was selected, and can resume from a persisted checkpoint after a genuine decision fork or interruption.
+
 ## Easy to understand
 
 Every core learning node explains:
@@ -90,6 +92,9 @@ Do not use it for a single fact, translation, calculation, one known resource, o
 - visible assumptions, gaps, conflicts, exclusions, and risks;
 - versioned change history and dependency impact analysis;
 - a schema-validated `learning-project.json` and user-facing summary.
+- a deterministic `learning-plan.html` rendered only from the validated project and summary.
+
+For complete projects, selected resources must resolve to saved research runs and substantive content inspections. Course, community, YouTube, open-web, practice, and GitHub channels are evaluated separately when applicable; failed searches and unavailable materials remain visible instead of being rewritten as successful research.
 
 ## Install
 
@@ -127,15 +132,17 @@ The Skill first decides whether a full learning project is warranted. For a full
 
 ## Validation status
 
-Verified on 2026-08-11:
+Verified on 2026-08-12 against the original and modification acceptance packs:
 
-- 34 / 34 deterministic regression tests passed;
-- AC-01 through AC-30 passed;
-- a real end-to-end learning-project fixture passed final delivery validation;
-- independent code review found no remaining Critical, Important, or Minor findings;
-- development and installed copies matched, and a fresh installed invocation passed.
+- 58 / 58 deterministic regression and negative tests passed;
+- AC-01 through AC-30 passed, and AC-M01 through AC-M32 passed;
+- all 27 modification hard blockers were absent;
+- technical, creative, and non-technical isolated end-to-end projects passed final delivery validation;
+- deterministic JSON, summary, HTML bytes, embedded manifest, research evidence, schedule, recovery, and impact-analysis gates passed;
+- development and installed copies matched, and a fresh installed invocation completed a real researched project through `learning-plan.html`;
+- a same-model blind comparison scored the previous response 31 / 50 and the modified response 48 / 50; the evaluator did not know which output came from which Skill version.
 
-These results establish functional and structural readiness. They do **not** claim proven improvement over a baseline model: no blinded baseline-versus-Skill comparison was completed.
+These results establish functional and structural readiness and show a positive result on the saved blind comparison. They do **not** claim that every learner will achieve mastery: actual mastery still requires the learner to complete the route's work and pass its observable evidence gates.
 
 Run the included suite:
 

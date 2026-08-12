@@ -1,0 +1,38 @@
+{
+  "node": "N03",
+  "status": "passed",
+  "updated_at": "2026-08-12T10:30:00Z",
+  "data": {
+    "version": "1.0.0",
+    "real_task": "Implement a command-line support-triage agent that uses two typed tools, blocks an out-of-scope request, records a trace, and passes three scenario tests",
+    "capability_statement": "Can design, implement, run, and diagnose a bounded single-agent Agents SDK workflow",
+    "mastery_level": "independent",
+    "deliverables": [
+      "triage_agent.py",
+      "three scenario tests",
+      "one saved trace-review note",
+      "README run instructions"
+    ],
+    "capability_boundary": "Single-agent Python workflow with local mock tools; excludes production deployment, multi-agent handoffs, persistent databases, and security certification",
+    "exclusions": [
+      "production hosting",
+      "multi-agent orchestration",
+      "persistent customer data",
+      "voice agents"
+    ],
+    "success_evidence": [
+      "The happy-path query invokes the intended lookup tool and returns a grounded response",
+      "An out-of-scope request triggers the guardrail instead of a normal answer",
+      "A tool-error scenario produces a bounded failure and can be diagnosed from the trace",
+      "A fresh reviewer can run all three tests from the README"
+    ],
+    "assumptions": [
+      "The learner can provide a valid API key while running the prototype"
+    ],
+    "risks": [
+      "SDK APIs can change after the checked date",
+      "Tracing can capture sensitive inputs if configured carelessly"
+    ],
+    "confirmed": true
+  }
+}

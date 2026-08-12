@@ -1,0 +1,56 @@
+{
+  "node": "N09",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:11:00Z",
+  "data": [
+    {
+      "id": "res-video-course",
+      "status": "selected",
+      "role": "backbone",
+      "reason": "The single chaptered sequence supplies a coherent spine from setup through tools, guardrails, context, tracing, and a project; official docs independently verify behavior",
+      "rejection_reason": null
+    },
+    {
+      "id": "res-quickstart",
+      "status": "selected",
+      "role": "stage_main",
+      "reason": "Authoritative sequence for installation, Agent, Runner, tools, multi-turn state, and trace viewing",
+      "rejection_reason": null
+    },
+    {
+      "id": "res-guardrails",
+      "status": "selected",
+      "role": "stage_main",
+      "reason": "Authoritative boundary semantics distinguish input, output, and tool guardrails and blocking versus parallel execution",
+      "rejection_reason": null
+    },
+    {
+      "id": "res-tracing",
+      "status": "selected",
+      "role": "stage_main",
+      "reason": "Authoritative explanation of trace/span hierarchy, default events, flush behavior, and sensitive-data controls",
+      "rejection_reason": null
+    },
+    {
+      "id": "res-examples",
+      "status": "selected",
+      "role": "practice",
+      "reason": "Provides inspectable patterns for tools, guardrails, deterministic workflows, lifecycle, and human-in-the-loop without prescribing the learner's final solution",
+      "rejection_reason": null
+    },
+    {
+      "id": "res-academy-intro",
+      "status": "unavailable",
+      "role": "rejected",
+      "reason": "Not selected because the check reached a sign-in gate; the public summary was useful only for discovery",
+      "rejection_reason": "The saved check could not inspect the full lesson because viewing required sign-in or community membership, so it cannot serve as a verified main-path resource"
+    },
+    {
+      "id": "res-community-deep-research",
+      "status": "rejected",
+      "role": "rejected",
+      "reason": "Used only to discover implementation concerns around tracing and workflow decomposition",
+      "rejection_reason": "Community experience is not authoritative enough to define SDK behavior or acceptance criteria"
+    }
+  ]
+}

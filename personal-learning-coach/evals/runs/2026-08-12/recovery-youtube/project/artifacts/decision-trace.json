@@ -1,0 +1,164 @@
+{
+  "node": "AGENT",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:11:00Z",
+  "data": [
+    {
+      "id": "decision-immediate-value",
+      "timestamp": "2026-08-12T09:00:00Z",
+      "observation": "The learner named a technology but not a use endpoint",
+      "goal_hypothesis_version": "1.0.0",
+      "evidence_ids": [
+        "evidence-conversation"
+      ],
+      "action": "HYPOTHESIZE",
+      "reason": "A concrete job is needed before a route can distinguish essentials from optional features",
+      "result": "Explained the SDK's Agent/Runner/tools/guardrails/tracing spine and proposed a build-first route",
+      "judgement_update": "A working artifact should anchor the route",
+      "next_action": "Ask one endpoint-changing question",
+      "trigger": "user_input"
+    },
+    {
+      "id": "decision-endpoint",
+      "timestamp": "2026-08-12T09:04:00Z",
+      "observation": "Several prototypes would require different tools and acceptance evidence",
+      "goal_hypothesis_version": "1.0.0",
+      "evidence_ids": [
+        "evidence-conversation"
+      ],
+      "action": "ASK",
+      "reason": "Endpoint choice changes the target, resources, task, and pass conditions",
+      "result": "Learner selected a support-triage CLI, four hours weekly, and API-only spending",
+      "judgement_update": "Single-agent CLI with synthetic records is the smallest useful boundary",
+      "next_action": "Challenge the request to skip guardrails",
+      "trigger": "user_input"
+    },
+    {
+      "id": "decision-dependency",
+      "timestamp": "2026-08-12T09:08:00Z",
+      "observation": "Learner requested speed and asked to omit guardrails",
+      "goal_hypothesis_version": "1.1.0",
+      "evidence_ids": [
+        "evidence-dependency-decision"
+      ],
+      "action": "CHALLENGE",
+      "reason": "The final task handles user requests and tool calls; deleting every boundary check would invalidate the claimed capability",
+      "result": "Explained the relation and offered full versus 45-minute minimum paths; learner accepted the minimum",
+      "judgement_update": "Retain one blocking input guardrail and one negative test; defer broader policy coverage",
+      "next_action": "Decide whether evidence is sufficient for research",
+      "trigger": "user_input"
+    },
+    {
+      "id": "decision-sufficiency",
+      "timestamp": "2026-08-12T09:10:00Z",
+      "observation": "Goal, baseline, time, tool boundary, budget, and outputs are now known",
+      "goal_hypothesis_version": "1.1.0",
+      "evidence_ids": [
+        "evidence-goal-confirmation",
+        "evidence-dependency-decision"
+      ],
+      "action": "VERIFY",
+      "reason": "Further questioning would not change the route before material inspection",
+      "result": "Marked the project sufficient with one explicit API-key assumption",
+      "judgement_update": "Continue autonomously through research, modeling, scheduling, rendering, and delivery",
+      "next_action": "Research all required channels",
+      "trigger": "new_evidence"
+    },
+    {
+      "id": "decision-research",
+      "timestamp": "2026-08-12T09:35:00Z",
+      "observation": "Official docs, an Academy path, community experiences, YouTube, examples, and GitHub were discoverable",
+      "goal_hypothesis_version": "1.1.0",
+      "evidence_ids": [
+        "evidence-research",
+        "evidence-content",
+        "evidence-license"
+      ],
+      "action": "RESEARCH",
+      "reason": "Selection requires real content inspection and independent verification, not titles or popularity",
+      "result": "Selected a chaptered course as the backbone, official pages as stage authorities, and official examples for practice; rejected community claims as normative evidence and disclosed the Academy sign-in gate",
+      "judgement_update": "A 9-hour route can cover the bounded prototype without multi-agent orchestration",
+      "next_action": "Map resources and practice to stages",
+      "trigger": "tool_result"
+    },
+    {
+      "id": "decision-model",
+      "timestamp": "2026-08-12T09:50:00Z",
+      "observation": "Inspected ranges map to runtime, safety, tracing, and integration evidence",
+      "goal_hypothesis_version": "1.1.0",
+      "evidence_ids": [
+        "evidence-content",
+        "evidence-schedule"
+      ],
+      "action": "MODEL",
+      "reason": "Dependencies require runtime before guardrails and both before integrated scenario judgment",
+      "result": "Built three stable-ID nodes and three 3-hour action blocks",
+      "judgement_update": "Each stage now ends in executable evidence instead of consumption",
+      "next_action": "Run quality gates and render",
+      "trigger": "new_evidence"
+    },
+    {
+      "id": "decision-render",
+      "timestamp": "2026-08-12T10:20:00Z",
+      "observation": "Structured data and summary passed preflight",
+      "goal_hypothesis_version": "1.1.0",
+      "evidence_ids": [
+        "evidence-validation",
+        "evidence-page"
+      ],
+      "action": "RENDER",
+      "reason": "A deterministic page is required for direct use and cross-artifact comparison",
+      "result": "Generated learning-plan.html from project JSON and user summary",
+      "judgement_update": "Page contents can be byte-compared against the renderer",
+      "next_action": "Run final validation and deliver",
+      "trigger": "tool_result"
+    },
+    {
+      "id": "decision-deliver",
+      "timestamp": "2026-08-12T10:30:00Z",
+      "observation": "Final schema, semantic, schedule, artifact, summary, and HTML checks passed",
+      "goal_hypothesis_version": "1.1.0",
+      "evidence_ids": [
+        "evidence-validation",
+        "evidence-page"
+      ],
+      "action": "DELIVER",
+      "reason": "No hard blocker remains and the result is directly usable",
+      "result": "Delivered JSON, summary, HTML, research trace, conversation, and run report",
+      "judgement_update": "The next learning action is the Week 1 runtime block",
+      "next_action": "Implement the two-tool CLI and save its first RunResult",
+      "trigger": "tool_result"
+    },
+    {
+      "id": "decision-interrupted-after-youtube",
+      "timestamp": "2026-08-12T04:10:00Z",
+      "observation": "YouTube chapters, duration, access, and representative content were inspected and saved",
+      "goal_hypothesis_version": "1.1.0",
+      "evidence_ids": [
+        "evidence-content"
+      ],
+      "action": "VERIFY",
+      "reason": "Persist the exact recovery boundary before candidate evaluation",
+      "result": "Research and inspection artifacts are complete; downstream evaluation is not yet resumed",
+      "judgement_update": "The target remains confirmed and must not be asked again",
+      "next_action": "Read the saved YouTube inspection, then evaluate candidate roles and rejection reasons without repeating target discovery",
+      "trigger": "tool_result"
+    },
+    {
+      "id": "decision-recovery-resource-evaluation",
+      "timestamp": "2026-08-12T04:11:00Z",
+      "observation": "The saved YouTube chapter inspection and official-page inspections were already available, so candidate evaluation could resume without reopening discovery",
+      "goal_hypothesis_version": "1.1.0",
+      "evidence_ids": [
+        "evidence-content",
+        "evidence-research"
+      ],
+      "action": "EVALUATE",
+      "reason": "Recovery should complete the saved N09 step by assigning candidate roles and explicit rejection reasons from already inspected evidence",
+      "result": "Confirmed the chaptered YouTube tutorial as backbone, kept official docs as stage-main or practice resources, preserved the community source as discovery-only, and recorded the Academy sign-in gate as the reason it cannot serve as a verified main-path resource",
+      "judgement_update": "Resource roles and rejection reasons are now recovered from saved evidence; target discovery remains closed",
+      "next_action": "Assign coverage states for each node and disclose any gaps or single-source risks without reopening target discovery",
+      "trigger": "new_evidence"
+    }
+  ]
+}

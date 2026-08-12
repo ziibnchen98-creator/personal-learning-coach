@@ -1,0 +1,1947 @@
+{
+  "project_meta": {
+    "project_id": "proj-workplace-boundary-negotiation",
+    "title": "Workplace Boundary Negotiation and Difficult Conversation",
+    "version": "1.0.0",
+    "status": "delivered",
+    "created_at": "2026-08-12T08:00:00Z",
+    "updated_at": "2026-08-12T08:30:00Z",
+    "checked_at": "2026-08-12T08:30:00Z",
+    "current_node": "N15",
+    "total_hours": 8
+  },
+  "project_state": {
+    "current_objective": "Deliver a rehearsed, evidence-backed boundary conversation with the learner's manager",
+    "confirmed_facts": [
+      "The learner has a manager conversation next week",
+      "The immediate outcome is role-boundary clarity, not compensation or promotion",
+      "The learner wants to withstand pushback and can study four hours weekly"
+    ],
+    "assumptions": [
+      "No legal, HR-investigation, safety, or retaliation issue was disclosed",
+      "The learner can use English materials with subtitles and Chinese notes",
+      "No live work sample was supplied, so relevant performance remains not_demonstrated"
+    ],
+    "preferences": [
+      "Chinese-first explanation",
+      "few questions",
+      "practice tied to the upcoming meeting"
+    ],
+    "constraints": [
+      "meeting next week",
+      "4 hours per week",
+      "zero required purchase"
+    ],
+    "evidence_ids": [
+      "evidence-user-request",
+      "evidence-user-answer",
+      "evidence-dependency-decision",
+      "evidence-research-log"
+    ],
+    "unknowns": [
+      "counterpart response style is assumed rather than observed"
+    ],
+    "blockers": [],
+    "completed_artifacts": [
+      "goal-hypothesis",
+      "sufficiency-decision",
+      "decision-trace",
+      "dependency-challenges",
+      "research-runs",
+      "inspection-evidence",
+      "schedule-blocks",
+      "render-manifest",
+      "target-contract",
+      "competency-tree",
+      "knowledge-nodes",
+      "coverage-matrix",
+      "route-plan",
+      "challenges",
+      "quality-gate",
+      "modification-gate"
+    ],
+    "next_action": "Learner completes block-preparation and sends the opening statement to a trusted reviewer",
+    "updated_at": "2026-08-12T08:30:00Z",
+    "version": "1.0.0"
+  },
+  "learner_profile": {
+    "goal": "Prepare and conduct a difficult conversation with my manager about role boundaries next week",
+    "context": "Workplace conversation where the learner tends to avoid conflict and expects pushback",
+    "baseline": [
+      {
+        "capability": "negotiation preparation",
+        "status": "not_demonstrated",
+        "evidence": "No preparation worksheet or BATNA was supplied"
+      },
+      {
+        "capability": "difficult-conversation delivery",
+        "status": "not_demonstrated",
+        "evidence": "Learner declined the optional ten-minute opening-statement sample due to time"
+      }
+    ],
+    "constraints": {
+      "weekly_hours": 4,
+      "deadline": "2026-08-19",
+      "budget": 0,
+      "language": [
+        "zh-CN",
+        "en with subtitles"
+      ],
+      "devices": [
+        "phone",
+        "laptop"
+      ],
+      "tools": [
+        "notes app",
+        "voice recorder",
+        "trusted rehearsal partner if available"
+      ]
+    },
+    "preferences": [
+      "direct guidance before questions",
+      "exact lesson ranges",
+      "rehearsal over passive consumption"
+    ],
+    "privacy_note": "Use a fictionalized scenario in practice; do not upload confidential names, performance records, or internal documents."
+  },
+  "goal_hypothesis": {
+    "version": "1.0.0",
+    "surface_request": "我下周要跟上级谈职责边界，平时回避冲突。不要问太多，直接给我计划。",
+    "hypothesized_real_task": "Conduct one calm, specific, and resilient boundary-setting conversation that produces a documented next-step agreement",
+    "use_context": "A manager conversation next week; clarification first, with the ability to respond to resistance",
+    "supporting_evidence_ids": [
+      "evidence-user-request",
+      "evidence-user-answer",
+      "evidence-dependency-decision"
+    ],
+    "inference_notes": [
+      "The route must combine negotiation preparation, active listening, assertion, pushback rehearsal, and written follow-through",
+      "The deadline makes a focused two-week sequence more valuable than a full general negotiation curriculum"
+    ],
+    "highest_value_unknown_id": "unknown-counterpart-style",
+    "validation_action": "DELIVER",
+    "confidence": 0.88,
+    "updated_at": "2026-08-12T08:30:00Z"
+  },
+  "route_changing_unknowns": [
+    {
+      "id": "unknown-meeting-outcome",
+      "question": "Is the next meeting only for boundary clarity, or must it also cover resources, title, or compensation?",
+      "decision_impacts": [
+        "target",
+        "scope",
+        "resource",
+        "acceptance"
+      ],
+      "status": "resolved",
+      "resolution": "Boundary clarity first; the learner wants to respond to pushback without adding compensation negotiation",
+      "evidence_ids": [
+        "evidence-user-answer"
+      ],
+      "updated_at": "2026-08-12T08:30:00Z"
+    },
+    {
+      "id": "unknown-counterpart-style",
+      "question": "How does the manager usually respond to boundary requests?",
+      "decision_impacts": [
+        "sequence",
+        "workload",
+        "acceptance"
+      ],
+      "status": "assumed",
+      "resolution": "Use three rehearsal branches: deflection, urgency pressure, and disagreement about ownership",
+      "evidence_ids": [
+        "evidence-baseline-assumption"
+      ],
+      "updated_at": "2026-08-12T08:30:00Z"
+    }
+  ],
+  "sufficiency_decision": {
+    "status": "bounded",
+    "rationale": "Outcome, deadline, weekly time, language, and risk boundary are known; counterpart style can be safely covered with branches",
+    "remaining_unknown_ids": [
+      "unknown-counterpart-style"
+    ],
+    "route_safe_under_assumptions": true,
+    "decided_at": "2026-08-12T08:30:00Z"
+  },
+  "decision_trace": [
+    {
+      "id": "decision-answer-first",
+      "timestamp": "2026-08-12T08:01:00Z",
+      "observation": "The user asked for a plan and said they avoid conflict",
+      "goal_hypothesis_version": "0.1.0",
+      "evidence_ids": [
+        "evidence-user-request"
+      ],
+      "action": "ANSWER",
+      "reason": "A simple explanation gives immediate value before discovery",
+      "result": "Explained that the route needs preparation, listening, assertion, and follow-through rather than a single forceful script",
+      "judgement_update": "A short, deadline-driven applied route is likely",
+      "next_action": "Ask the one outcome question that changes scope",
+      "trigger": "user_input"
+    },
+    {
+      "id": "decision-ask-outcome",
+      "timestamp": "2026-08-12T08:03:00Z",
+      "observation": "Compensation and role clarity would require different targets and resources",
+      "goal_hypothesis_version": "0.2.0",
+      "evidence_ids": [
+        "evidence-user-request"
+      ],
+      "action": "ASK",
+      "reason": "The intended meeting outcome changes target, scope, practice scenario, and acceptance",
+      "result": "Learner selected boundary clarity and pushback handling, with four hours weekly",
+      "judgement_update": "Compensation and promotion negotiation are excluded",
+      "next_action": "Offer a bounded work sample and test the preparation dependency",
+      "trigger": "user_input"
+    },
+    {
+      "id": "decision-baseline-assumption",
+      "timestamp": "2026-08-12T08:05:00Z",
+      "observation": "The learner had no time for the optional ten-minute opening statement",
+      "goal_hypothesis_version": "0.3.0",
+      "evidence_ids": [
+        "evidence-baseline-assumption"
+      ],
+      "action": "HYPOTHESIZE",
+      "reason": "Repeated evidence requests would add friction without changing the safe route",
+      "result": "Baseline retained as not_demonstrated and the plan starts with a short preparation artifact",
+      "judgement_update": "Examples and rehearsal must replace reliance on self-rating",
+      "next_action": "Challenge the request to skip BATNA and interests",
+      "trigger": "new_evidence"
+    },
+    {
+      "id": "decision-dependency",
+      "timestamp": "2026-08-12T08:07:00Z",
+      "observation": "The learner initially wanted only a strong script and no alternative analysis",
+      "goal_hypothesis_version": "0.4.0",
+      "evidence_ids": [
+        "evidence-dependency-decision"
+      ],
+      "action": "CHALLENGE",
+      "reason": "A script without interests, BATNA, and a minimum ask collapses under predictable pushback",
+      "result": "Learner accepted a 20-minute minimum preparation worksheet instead of the full course unit",
+      "judgement_update": "Keep the dependency but reduce it to the minimum necessary path",
+      "next_action": "Research authoritative course, practice, video, and community candidates",
+      "trigger": "user_input"
+    },
+    {
+      "id": "decision-research",
+      "timestamp": "2026-08-12T08:15:00Z",
+      "observation": "Target evidence is sufficient and a live deadline requires immediately usable sources",
+      "goal_hypothesis_version": "0.5.0",
+      "evidence_ids": [
+        "evidence-research-log",
+        "evidence-content-inspection"
+      ],
+      "action": "RESEARCH",
+      "reason": "Real course outlines and exercises are needed to avoid inventing a generic route",
+      "result": "University of Michigan, Harvard PON, MIT OCW, Reddit discovery, and YouTube search paths were inspected",
+      "judgement_update": "Michigan provides the backbone; PON and MIT supply focused preparation and rehearsal",
+      "next_action": "Map only the necessary ranges to practice blocks",
+      "trigger": "new_evidence"
+    },
+    {
+      "id": "decision-model",
+      "timestamp": "2026-08-12T08:21:00Z",
+      "observation": "Content inspection shows a four-step course structure but the learner needs a narrower meeting-specific route",
+      "goal_hypothesis_version": "0.6.0",
+      "evidence_ids": [
+        "evidence-content-inspection"
+      ],
+      "action": "MODEL",
+      "reason": "The full course would exceed the deadline; selected modules can cover prepare, negotiate, and evaluate",
+      "result": "Built three dependent nodes and three auditable schedule blocks totaling eight hours",
+      "judgement_update": "The route is feasible in two weeks and preserves a fallback for login risk",
+      "next_action": "Validate data and render the page",
+      "trigger": "tool_result"
+    },
+    {
+      "id": "decision-render",
+      "timestamp": "2026-08-12T08:28:00Z",
+      "observation": "Preflight data, schedule arithmetic, and evidence references passed",
+      "goal_hypothesis_version": "1.0.0",
+      "evidence_ids": [
+        "evidence-system-validation"
+      ],
+      "action": "RENDER",
+      "reason": "The user requested a directly usable plan rather than another checkpoint",
+      "result": "Generated learning-plan.html deterministically from project and summary JSON",
+      "judgement_update": "Page and structured data are consistent",
+      "next_action": "Run final validation and deliver the page",
+      "trigger": "tool_result"
+    },
+    {
+      "id": "decision-deliver",
+      "timestamp": "2026-08-12T08:30:00Z",
+      "observation": "Final deterministic validation passed with no hard blockers",
+      "goal_hypothesis_version": "1.0.0",
+      "evidence_ids": [
+        "evidence-page-validation",
+        "evidence-e2e-audit"
+      ],
+      "action": "DELIVER",
+      "reason": "The complete route, research trail, schedule, risks, and page are ready",
+      "result": "Delivered JSON, summary, HTML, 26 artifacts, conversation, research log, and run report",
+      "judgement_update": "Learner can begin without another planning turn",
+      "next_action": "Complete the preparation worksheet and rehearse the opening",
+      "trigger": "tool_result"
+    }
+  ],
+  "dependency_challenges": [
+    {
+      "id": "dependency-preparation-before-script",
+      "node_ids": [
+        "node-preparation"
+      ],
+      "conflict": "The learner asked for a strong script while initially wanting to skip alternatives and interests",
+      "dependency_relation": "A resilient opening depends on knowing the specific boundary, underlying interests, minimum ask, and walk-away/follow-up path",
+      "impact_if_skipped": "The script may sound forceful but fail when the manager reframes ownership, invokes urgency, or refuses an immediate answer",
+      "full_path": "Complete the full preparation unit and a detailed negotiation worksheet",
+      "minimal_path": "Spend 20 minutes listing facts, interests, boundary, minimum ask, BATNA/follow-up, and three likely objections",
+      "recommendation": "Take the minimal path before rehearsing language",
+      "user_decision": "accepted_minimum",
+      "decision_evidence_ids": [
+        "evidence-dependency-decision"
+      ],
+      "capability_boundary_impact": "No reduction after the minimum path was accepted",
+      "task_impact": "Preparation task shortened to one page",
+      "acceptance_impact": "Opening must still connect each request to evidence and include a response to three objections",
+      "status": "resolved"
+    }
+  ],
+  "research_runs": [
+    {
+      "id": "research-open-web",
+      "channel": "open_web",
+      "query": "workplace difficult conversation negotiation preparation course role play",
+      "started_at": "2026-08-12T08:10:00Z",
+      "completed_at": "2026-08-12T08:11:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://online.umich.edu/courses/successful-negotiation-essential-strategies-and-skills/",
+        "https://www.pon.harvard.edu/daily/negotiation-skills-daily/negotiation-preparation-checklist/",
+        "https://ocw.mit.edu/courses/15-668-people-and-organizations-fall-2010/9d0d6443a6dbe7ee01c0cfad9b177006_MIT15_668F10_read14.pdf"
+      ],
+      "failure": null,
+      "skip_reason": null
+    },
+    {
+      "id": "research-course-umich",
+      "channel": "course_official",
+      "query": "University of Michigan Successful Negotiation syllabus prepare negotiate close perform evaluate",
+      "started_at": "2026-08-12T08:11:00Z",
+      "completed_at": "2026-08-12T08:13:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://online.umich.edu/courses/successful-negotiation-essential-strategies-and-skills/",
+        "https://www.coursera.org/learn/negotiation-skills"
+      ],
+      "failure": null,
+      "skip_reason": null
+    },
+    {
+      "id": "research-community-practice",
+      "channel": "community",
+      "query": "site:reddit.com/r/negotiation course recommendation real practice simulation",
+      "started_at": "2026-08-12T08:13:00Z",
+      "completed_at": "2026-08-12T08:14:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://www.reddit.com/r/negotiation/comments/1btw7lr/negotiations_course_recommendations/"
+      ],
+      "failure": null,
+      "skip_reason": null
+    },
+    {
+      "id": "research-youtube-official",
+      "channel": "youtube",
+      "query": "YouTube University of Michigan Successful Negotiation George Siedel BATNA workplace",
+      "started_at": "2026-08-12T08:14:00Z",
+      "completed_at": "2026-08-12T08:15:00Z",
+      "status": "failed",
+      "result_urls": [],
+      "failure": "No stable directly inspectable official YouTube result was returned; the authoritative Michigan Online transcripted short was inspected instead and YouTube was not treated as verified",
+      "skip_reason": null
+    },
+    {
+      "id": "research-practice-roleplay",
+      "channel": "practice",
+      "query": "MIT OpenCourseWare negotiation role-play ground rules practice reflection",
+      "started_at": "2026-08-12T08:15:00Z",
+      "completed_at": "2026-08-12T08:17:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://ocw.mit.edu/courses/15-668-people-and-organizations-fall-2010/9d0d6443a6dbe7ee01c0cfad9b177006_MIT15_668F10_read14.pdf",
+        "https://www.pon.harvard.edu/daily/negotiation-skills-daily/negotiation-preparation-checklist/"
+      ],
+      "failure": null,
+      "skip_reason": null
+    },
+    {
+      "id": "research-github-not-applicable",
+      "channel": "github",
+      "query": "not run for nontechnical workplace negotiation route",
+      "started_at": "2026-08-12T08:17:00Z",
+      "completed_at": "2026-08-12T08:17:00Z",
+      "status": "not_applicable",
+      "result_urls": [],
+      "failure": null,
+      "skip_reason": "This route teaches a live workplace conversation; software repositories do not improve the target capability or practice fidelity"
+    }
+  ],
+  "inspection_evidence": [
+    {
+      "id": "inspection-umich-overview",
+      "resource_id": "res-umich-course",
+      "research_run_ids": [
+        "research-course-umich"
+      ],
+      "checked_at": "2026-08-12T08:30:00Z",
+      "url": "https://online.umich.edu/courses/successful-negotiation-essential-strategies-and-skills/",
+      "evidence_type": "outline",
+      "locator": "Welcome message and course schedule; four-step course description",
+      "observed": "Official page describes preparation, strategy, psychology, ethics, practice scenarios, creating value, managing conflict, and sustainable agreements; full syllabus requires enrollment",
+      "coverage_node_ids": [
+        "node-preparation",
+        "node-conversation",
+        "node-followthrough"
+      ],
+      "duration_hours": null,
+      "language": [
+        "en"
+      ],
+      "subtitle_status": "available",
+      "access_observation": "Overview public; complete syllabus and activities require platform enrollment"
+    },
+    {
+      "id": "inspection-coursera-sequence",
+      "resource_id": "res-umich-course",
+      "research_run_ids": [
+        "research-course-umich"
+      ],
+      "checked_at": "2026-08-12T08:30:00Z",
+      "url": "https://www.coursera.org/learn/negotiation-skills",
+      "evidence_type": "outline",
+      "locator": "Course overview: Prepare; Negotiate; Close; Perform and Evaluate; videos described as 5-20 minutes",
+      "observed": "The public course description exposes the four-step sequence, practice expectation, short-video format, and listed Simplified Chinese subtitles",
+      "coverage_node_ids": [
+        "node-preparation",
+        "node-conversation",
+        "node-followthrough"
+      ],
+      "duration_hours": 2.5,
+      "language": [
+        "en",
+        "zh-CN subtitles"
+      ],
+      "subtitle_status": "available",
+      "access_observation": "Public overview is visible; lesson access may require login"
+    },
+    {
+      "id": "inspection-pon-checklist",
+      "resource_id": "res-pon-checklist",
+      "research_run_ids": [
+        "research-open-web",
+        "research-practice-roleplay"
+      ],
+      "checked_at": "2026-08-12T08:30:00Z",
+      "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/negotiation-preparation-checklist/",
+      "evidence_type": "body",
+      "locator": "Negotiation preparation checklist article and worksheet prompts",
+      "observed": "The article explicitly frames thorough preparation around value creation and value claiming and instructs learners to answer each checklist question",
+      "coverage_node_ids": [
+        "node-preparation"
+      ],
+      "duration_hours": 0.5,
+      "language": [
+        "en"
+      ],
+      "subtitle_status": "not_applicable",
+      "access_observation": "Readable without login at check time"
+    },
+    {
+      "id": "inspection-mit-roleplay",
+      "resource_id": "res-mit-roleplay",
+      "research_run_ids": [
+        "research-practice-roleplay"
+      ],
+      "checked_at": "2026-08-12T08:30:00Z",
+      "url": "https://ocw.mit.edu/courses/15-668-people-and-organizations-fall-2010/9d0d6443a6dbe7ee01c0cfad9b177006_MIT15_668F10_read14.pdf",
+      "evidence_type": "exercise",
+      "locator": "15.668 Negotiation Simulation Ground Rules PDF",
+      "observed": "The exercise states that role play is a negotiation case rather than acting, providing a suitable frame for repeatable rehearsal and debrief",
+      "coverage_node_ids": [
+        "node-conversation",
+        "node-followthrough"
+      ],
+      "duration_hours": 0.5,
+      "language": [
+        "en"
+      ],
+      "subtitle_status": "not_applicable",
+      "access_observation": "Public PDF available without login"
+    },
+    {
+      "id": "inspection-umich-short",
+      "resource_id": "res-umich-short",
+      "research_run_ids": [
+        "research-open-web",
+        "research-youtube-official"
+      ],
+      "checked_at": "2026-08-12T08:30:00Z",
+      "url": "https://online.umich.edu/collections/career-kickoff/short/using-power-in-negotiations/",
+      "evidence_type": "transcript",
+      "locator": "Using Power in Negotiations, 00:09-15:28; focus 00:42-11:19",
+      "observed": "Transcript covers information as power, asking questions, listening, discovering the other side's BATNA, and strengthening one's alternatives",
+      "coverage_node_ids": [
+        "node-preparation",
+        "node-conversation"
+      ],
+      "duration_hours": 0.26,
+      "language": [
+        "en"
+      ],
+      "subtitle_status": "available",
+      "access_observation": "Michigan-hosted page and transcript visible without login"
+    },
+    {
+      "id": "inspection-reddit-thread",
+      "resource_id": "res-reddit-course-thread",
+      "research_run_ids": [
+        "research-community-practice"
+      ],
+      "checked_at": "2026-08-12T08:30:00Z",
+      "url": "https://www.reddit.com/r/negotiation/comments/1btw7lr/negotiations_course_recommendations/",
+      "evidence_type": "body",
+      "locator": "Thread recommendations and comments",
+      "observed": "Community comments surface paid course names but provide no stable curriculum inspection or outcome evidence; useful only as discovery",
+      "coverage_node_ids": [],
+      "duration_hours": null,
+      "language": [
+        "en"
+      ],
+      "subtitle_status": "not_applicable",
+      "access_observation": "Public discussion accessible at check time"
+    }
+  ],
+  "schedule_blocks": [
+    {
+      "id": "block-preparation",
+      "sequence": 1,
+      "week_or_date": "Week 1 / before rehearsal",
+      "stage_id": "stage-prepare",
+      "node_ids": [
+        "node-preparation"
+      ],
+      "goal": "Build a one-page negotiation map that can survive objections",
+      "resource_ranges": [
+        {
+          "resource_id": "res-umich-course",
+          "url": "https://online.umich.edu/courses/successful-negotiation-essential-strategies-and-skills/",
+          "locator": "Prepare: Plan Your Negotiation Strategy; only lessons on interests, alternatives/BATNA, and planning",
+          "duration_hours": 1.0,
+          "why_selected": "The course's explicit first step directly supports the required preparation artifact"
+        },
+        {
+          "resource_id": "res-pon-checklist",
+          "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/negotiation-preparation-checklist/",
+          "locator": "Preparation checklist article and worksheet prompts",
+          "duration_hours": 0.5,
+          "why_selected": "Compresses preparation into questions usable before next week's meeting"
+        }
+      ],
+      "practice_hours": 1.0,
+      "integration_hours": 0.5,
+      "total_hours": 3.0,
+      "how_to_learn": [
+        "Fill the worksheet with fictionalized labels before reading examples",
+        "After each section, rewrite one complaint as an observable fact, interest, or request",
+        "Stop after the selected range; do not complete unrelated contract-law content"
+      ],
+      "can_do_after": "Explain the boundary, minimum ask, counterpart interests, and follow-up path without relying on a memorized script",
+      "task": "Complete challenge-preparation for the live meeting",
+      "deliverable": "One-page preparation sheet",
+      "pass_criteria": [
+        "Facts and interpretations are separated",
+        "One bounded request and one minimum acceptable next step are explicit",
+        "Three objections have non-escalatory responses"
+      ],
+      "remediation": {
+        "action": "Use the public Michigan BATNA transcript and redo only the missing worksheet rows",
+        "resource_ids": [
+          "res-umich-short",
+          "res-pon-checklist"
+        ]
+      },
+      "fallback_resource_ids": [
+        "res-umich-short",
+        "res-pon-checklist"
+      ]
+    },
+    {
+      "id": "block-conversation",
+      "sequence": 2,
+      "week_or_date": "Week 1 / rehearsal session",
+      "stage_id": "stage-rehearse",
+      "node_ids": [
+        "node-conversation"
+      ],
+      "goal": "Hold a calm conversation through three forms of pushback",
+      "resource_ranges": [
+        {
+          "resource_id": "res-umich-course",
+          "url": "https://online.umich.edu/courses/successful-negotiation-essential-strategies-and-skills/",
+          "locator": "Negotiate: Use Key Tactics for Success; focus on knowing the other side, questions, listening, and psychological traps",
+          "duration_hours": 1.0,
+          "why_selected": "The official tactics unit matches information gathering and live resistance"
+        },
+        {
+          "resource_id": "res-mit-roleplay",
+          "url": "https://ocw.mit.edu/courses/15-668-people-and-organizations-fall-2010/9d0d6443a6dbe7ee01c0cfad9b177006_MIT15_668F10_read14.pdf",
+          "locator": "Negotiation Simulation Ground Rules PDF; preparation and role-play rules",
+          "duration_hours": 0.5,
+          "why_selected": "Makes rehearsal a controlled negotiation exercise rather than theatrical performance"
+        }
+      ],
+      "practice_hours": 1.25,
+      "integration_hours": 0.25,
+      "total_hours": 3.0,
+      "how_to_learn": [
+        "Draft one 45-second opening, then put the notes away",
+        "Run three short rounds with different objections",
+        "After each round, score inquiry, specificity, tone, and next-step clarity before changing one behavior"
+      ],
+      "can_do_after": "Ask for information, state the boundary, and return to a concrete ownership decision when the manager pushes back",
+      "task": "Complete challenge-conversation with a trusted partner or self-recorded fictional role play",
+      "deliverable": "Mock-conversation transcript or recording plus rubric",
+      "pass_criteria": [
+        "At least two genuine questions occur before rebuttal",
+        "The request remains specific in all three branches",
+        "No threat, blame label, or vague 'let's revisit' ending"
+      ],
+      "remediation": {
+        "action": "Rewatch the public Michigan segment on questions/listening and repeat only the failed branch",
+        "resource_ids": [
+          "res-umich-short",
+          "res-mit-roleplay"
+        ]
+      },
+      "fallback_resource_ids": [
+        "res-umich-short"
+      ]
+    },
+    {
+      "id": "block-followthrough",
+      "sequence": 3,
+      "week_or_date": "Week 2 / meeting day and debrief",
+      "stage_id": "stage-close",
+      "node_ids": [
+        "node-followthrough"
+      ],
+      "goal": "Close with explicit ownership and learn from the result",
+      "resource_ranges": [
+        {
+          "resource_id": "res-umich-course",
+          "url": "https://online.umich.edu/courses/successful-negotiation-essential-strategies-and-skills/",
+          "locator": "Close: Create a Contract and Perform and Evaluate: The End Game; use only agreement confirmation and evaluation lessons",
+          "duration_hours": 0.5,
+          "why_selected": "The last two course steps support explicit close and evidence-based review"
+        },
+        {
+          "resource_id": "res-mit-roleplay",
+          "url": "https://ocw.mit.edu/courses/15-668-people-and-organizations-fall-2010/9d0d6443a6dbe7ee01c0cfad9b177006_MIT15_668F10_read14.pdf",
+          "locator": "Post-simulation compliance and debrief frame",
+          "duration_hours": 0.5,
+          "why_selected": "Supports a structured debrief after performance"
+        }
+      ],
+      "practice_hours": 0.75,
+      "integration_hours": 0.25,
+      "total_hours": 2.0,
+      "how_to_learn": [
+        "Before the meeting, draft recap placeholders for owner, scope, due point, and unresolved issue",
+        "After the meeting, complete the recap from notes without adding accusations",
+        "Score the conversation against the same rehearsal rubric and choose one next behavior"
+      ],
+      "can_do_after": "Turn a difficult conversation into an auditable agreement and adapt the method to another boundary scenario",
+      "task": "Complete challenge-followthrough after the meeting or a final simulation",
+      "deliverable": "Five-sentence recap, rubric debrief, and changed-context version",
+      "pass_criteria": [
+        "Recap names ownership, scope, and next checkpoint",
+        "Debrief cites observed behavior rather than feelings alone",
+        "Changed-context version preserves the mechanism without copying the script"
+      ],
+      "remediation": {
+        "action": "Rewrite vague recap lines as owner-action-date statements and rerun the changed-context judgment",
+        "resource_ids": [
+          "res-umich-course",
+          "res-mit-roleplay"
+        ]
+      },
+      "fallback_resource_ids": [
+        "res-pon-checklist"
+      ]
+    }
+  ],
+  "render_manifest": {
+    "renderer_version": "1.0.0",
+    "source_project_id": "proj-workplace-boundary-negotiation",
+    "source_project_version": "1.0.0",
+    "source_summary_version": "1.0.0",
+    "generated_at": "2026-08-12T08:30:00Z",
+    "html_filename": "learning-plan.html",
+    "status": "rendered"
+  },
+  "target_contract": {
+    "version": "1.0.0",
+    "real_task": "Conduct a manager conversation next week that clarifies role boundaries and withstands predictable pushback",
+    "capability_statement": "Prepare, rehearse, conduct, close, and evaluate one evidence-based workplace boundary conversation",
+    "mastery_level": "independent",
+    "deliverables": [
+      "one-page preparation sheet",
+      "three-branch rehearsal",
+      "meeting recap",
+      "rubric debrief"
+    ],
+    "capability_boundary": "One workplace boundary conversation; excludes compensation, promotion, legal/HR case strategy, crisis negotiation, and guaranteed manager agreement",
+    "exclusions": [
+      "compensation negotiation",
+      "promotion negotiation",
+      "legal or HR advice",
+      "recording a real meeting without consent"
+    ],
+    "success_evidence": [
+      "Preparation sheet passes its rubric",
+      "Three-branch role play passes at least four of five behavior checks",
+      "Recap names owner, scope, and checkpoint",
+      "Changed-context transfer artifact passes"
+    ],
+    "assumptions": [
+      "No disclosed safety, retaliation, legal, or formal HR issue",
+      "Manager style is covered through three assumed branches"
+    ],
+    "risks": [
+      "course access may require login",
+      "self-role-play can overestimate readiness",
+      "hidden high-risk workplace context"
+    ],
+    "confirmed": true
+  },
+  "competencies": [
+    {
+      "id": "comp-prepare",
+      "name": "Prepare a boundary negotiation",
+      "contribution": "Converts frustration into facts, interests, alternatives, and a bounded request",
+      "observable_performance": "Produces a one-page preparation sheet with BATNA, minimum ask, evidence, and three objection branches",
+      "prerequisite_ids": [],
+      "target_level": "independent",
+      "baseline_status": "not_demonstrated",
+      "baseline_evidence": [
+        {
+          "type": "work_sample",
+          "result": "not supplied; optional ten-minute sample declined"
+        }
+      ],
+      "confidence": 0.82,
+      "source_reference_ids": [
+        "source-umich-course",
+        "source-pon-checklist"
+      ]
+    },
+    {
+      "id": "comp-converse",
+      "name": "Hold a calm difficult conversation",
+      "contribution": "Combines listening, clear assertion, and pushback handling",
+      "observable_performance": "Runs a ten-minute role play without abandoning the boundary or escalating tone",
+      "prerequisite_ids": [
+        "comp-prepare"
+      ],
+      "target_level": "independent",
+      "baseline_status": "not_demonstrated",
+      "baseline_evidence": [
+        {
+          "type": "self_report",
+          "result": "learner reports avoiding conflict; no performance evidence"
+        }
+      ],
+      "confidence": 0.78,
+      "source_reference_ids": [
+        "source-umich-course",
+        "source-mit-roleplay"
+      ]
+    },
+    {
+      "id": "comp-review",
+      "name": "Close and evaluate the agreement",
+      "contribution": "Turns conversation into explicit ownership, next steps, and learning evidence",
+      "observable_performance": "Sends a neutral recap and diagnoses the recording against a rubric",
+      "prerequisite_ids": [
+        "comp-converse"
+      ],
+      "target_level": "transfer",
+      "baseline_status": "not_demonstrated",
+      "baseline_evidence": [
+        {
+          "type": "verified_record",
+          "result": "no prior recap or debrief artifact supplied"
+        }
+      ],
+      "confidence": 0.8,
+      "source_reference_ids": [
+        "source-umich-course",
+        "source-mit-roleplay"
+      ]
+    }
+  ],
+  "knowledge_nodes": [
+    {
+      "id": "node-preparation",
+      "name": "Facts, interests, boundary, and BATNA",
+      "summary": "Prepare the meeting before drafting language",
+      "core": true,
+      "track": "main",
+      "competency_ids": [
+        "comp-prepare"
+      ],
+      "contribution": "Prevents the opening from collapsing under objections",
+      "mechanism": "Facts reduce blame; interests enable options; BATNA and minimum ask define safe boundaries",
+      "prerequisite_ids": [],
+      "boundaries": [
+        "Not legal or HR advice",
+        "No compensation negotiation"
+      ],
+      "target_level": "independent",
+      "resource_ids": [
+        "res-umich-course",
+        "res-pon-checklist"
+      ],
+      "challenge_ids": [
+        "challenge-preparation"
+      ],
+      "estimated_hours": 3,
+      "unlock_ids": [
+        "node-conversation"
+      ],
+      "mastery_evidence": [
+        "Produce an independent one-page preparation sheet that passes all rubric rows"
+      ],
+      "confidence": 0.92,
+      "status": "not_started",
+      "common_misconceptions": [
+        "A more forceful sentence can replace preparation",
+        "BATNA means threatening to quit"
+      ]
+    },
+    {
+      "id": "node-conversation",
+      "name": "Listening, assertion, and pushback branches",
+      "summary": "Open, inquire, state the boundary, and respond without escalation",
+      "core": true,
+      "track": "main",
+      "competency_ids": [
+        "comp-converse"
+      ],
+      "contribution": "Makes the request usable in a live conversation",
+      "mechanism": "Questions gather information while a specific observation-impact-request structure keeps the boundary clear",
+      "prerequisite_ids": [
+        "node-preparation"
+      ],
+      "boundaries": [
+        "Not crisis negotiation",
+        "Pause and seek appropriate help if safety or retaliation risk appears"
+      ],
+      "target_level": "independent",
+      "resource_ids": [
+        "res-umich-course",
+        "res-mit-roleplay"
+      ],
+      "challenge_ids": [
+        "challenge-conversation"
+      ],
+      "estimated_hours": 3,
+      "unlock_ids": [
+        "node-followthrough"
+      ],
+      "mastery_evidence": [
+        "Deliver a ten-minute role play and score at least four of five rubric rows without prompts"
+      ],
+      "confidence": 0.9,
+      "status": "not_started",
+      "common_misconceptions": [
+        "Listening means conceding",
+        "A boundary is an ultimatum"
+      ]
+    },
+    {
+      "id": "node-followthrough",
+      "name": "Close, document, and evaluate",
+      "summary": "Confirm ownership and improve from evidence",
+      "core": true,
+      "track": "main",
+      "competency_ids": [
+        "comp-review"
+      ],
+      "contribution": "Prevents verbal ambiguity from returning after the meeting",
+      "mechanism": "A neutral recap externalizes agreement; a rubric-guided debrief turns performance into the next practice decision",
+      "prerequisite_ids": [
+        "node-conversation"
+      ],
+      "boundaries": [
+        "Do not record a real meeting without consent and policy review"
+      ],
+      "target_level": "transfer",
+      "resource_ids": [
+        "res-umich-course",
+        "res-mit-roleplay"
+      ],
+      "challenge_ids": [
+        "challenge-followthrough"
+      ],
+      "estimated_hours": 2,
+      "unlock_ids": [],
+      "mastery_evidence": [
+        "Produce a neutral recap and transfer the method to a changed colleague-boundary scenario"
+      ],
+      "confidence": 0.88,
+      "status": "not_started",
+      "common_misconceptions": [
+        "A friendly meeting needs no written confirmation"
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "id": "res-umich-course",
+      "title": "Successful Negotiation: Essential Strategies and Skills",
+      "url": "https://online.umich.edu/courses/successful-negotiation-essential-strategies-and-skills/",
+      "source_type": "university course",
+      "content_kind": "course",
+      "resource_role": "backbone",
+      "author": "University of Michigan / George Siedel",
+      "published_at": null,
+      "checked_at": "2026-08-12T08:30:00Z",
+      "access_status": "login_required",
+      "access_constraints": [
+        "Full syllabus and course activities require enrollment on Coursera or edX",
+        "Audit and certificate options may vary"
+      ],
+      "cost": "Audit availability and certificate pricing can vary",
+      "language": [
+        "en"
+      ],
+      "license": "Link and original summary only; publisher terms apply",
+      "usage_scope": "link",
+      "verification_status": "verified",
+      "coverage_node_ids": [
+        "node-preparation",
+        "node-conversation",
+        "node-followthrough"
+      ],
+      "source_ledger_ids": [
+        "source-umich-course"
+      ],
+      "research_run_ids": [
+        "research-open-web",
+        "research-course-umich"
+      ],
+      "inspection_evidence_ids": [
+        "inspection-umich-overview",
+        "inspection-coursera-sequence"
+      ],
+      "total_duration_hours": null,
+      "selected_duration_hours": 2.5,
+      "prerequisites": [],
+      "applicable_version": "checked 2026-08-12",
+      "subtitle_status": "available",
+      "impact_level": "high",
+      "risk_ids": [
+        "risk-course-access"
+      ],
+      "status": "selected",
+      "fallback_ids": [
+        "res-umich-short",
+        "res-pon-checklist"
+      ],
+      "selection_reason": "Verified four-step backbone matches prepare, negotiate, close, and evaluate; only meeting-relevant units are scheduled",
+      "rejection_reason": null
+    },
+    {
+      "id": "res-pon-checklist",
+      "title": "A Negotiation Preparation Checklist",
+      "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/negotiation-preparation-checklist/",
+      "source_type": "university negotiation-program article",
+      "content_kind": "article",
+      "resource_role": "supplement",
+      "author": "Program on Negotiation at Harvard Law School",
+      "published_at": null,
+      "checked_at": "2026-08-12T08:30:00Z",
+      "access_status": "accessible",
+      "access_constraints": [],
+      "cost": 0,
+      "language": [
+        "en"
+      ],
+      "license": "Link and original summary only; publisher terms apply",
+      "usage_scope": "link",
+      "verification_status": "verified",
+      "coverage_node_ids": [
+        "node-preparation"
+      ],
+      "source_ledger_ids": [
+        "source-pon-checklist"
+      ],
+      "research_run_ids": [
+        "research-open-web",
+        "research-practice-roleplay"
+      ],
+      "inspection_evidence_ids": [
+        "inspection-pon-checklist"
+      ],
+      "total_duration_hours": 0.5,
+      "selected_duration_hours": 0.5,
+      "prerequisites": [],
+      "applicable_version": "checked 2026-08-12",
+      "subtitle_status": "not_applicable",
+      "impact_level": "medium",
+      "risk_ids": [],
+      "status": "selected",
+      "fallback_ids": [],
+      "selection_reason": "Provides a focused preparation worksheet when the full course unit is too broad for the deadline",
+      "rejection_reason": null
+    },
+    {
+      "id": "res-mit-roleplay",
+      "title": "Negotiation Simulation Ground Rules",
+      "url": "https://ocw.mit.edu/courses/15-668-people-and-organizations-fall-2010/9d0d6443a6dbe7ee01c0cfad9b177006_MIT15_668F10_read14.pdf",
+      "source_type": "university open course exercise",
+      "content_kind": "practice",
+      "resource_role": "practice",
+      "author": "MIT OpenCourseWare",
+      "published_at": null,
+      "checked_at": "2026-08-12T08:30:00Z",
+      "access_status": "accessible",
+      "access_constraints": [],
+      "cost": 0,
+      "language": [
+        "en"
+      ],
+      "license": "Link and original summary only; publisher terms apply",
+      "usage_scope": "link",
+      "verification_status": "verified",
+      "coverage_node_ids": [
+        "node-conversation",
+        "node-followthrough"
+      ],
+      "source_ledger_ids": [
+        "source-mit-roleplay"
+      ],
+      "research_run_ids": [
+        "research-open-web",
+        "research-practice-roleplay"
+      ],
+      "inspection_evidence_ids": [
+        "inspection-mit-roleplay"
+      ],
+      "total_duration_hours": 0.5,
+      "selected_duration_hours": 0.5,
+      "prerequisites": [],
+      "applicable_version": "checked 2026-08-12",
+      "subtitle_status": "not_applicable",
+      "impact_level": "medium",
+      "risk_ids": [],
+      "status": "selected",
+      "fallback_ids": [],
+      "selection_reason": "Supplies explicit role-play ground rules so practice and debrief are treated as evidence rather than acting",
+      "rejection_reason": null
+    },
+    {
+      "id": "res-umich-short",
+      "title": "Using Power in Negotiations",
+      "url": "https://online.umich.edu/collections/career-kickoff/short/using-power-in-negotiations/",
+      "source_type": "university-hosted short video with transcript",
+      "content_kind": "video",
+      "resource_role": "fallback",
+      "author": "University of Michigan / George Siedel",
+      "published_at": null,
+      "checked_at": "2026-08-12T08:30:00Z",
+      "access_status": "accessible",
+      "access_constraints": [],
+      "cost": 0,
+      "language": [
+        "en"
+      ],
+      "license": "Link and original summary only; publisher terms apply",
+      "usage_scope": "link",
+      "verification_status": "verified",
+      "coverage_node_ids": [],
+      "source_ledger_ids": [
+        "source-umich-short"
+      ],
+      "research_run_ids": [
+        "research-open-web",
+        "research-youtube-official"
+      ],
+      "inspection_evidence_ids": [
+        "inspection-umich-short"
+      ],
+      "total_duration_hours": 0.26,
+      "selected_duration_hours": null,
+      "prerequisites": [],
+      "applicable_version": "checked 2026-08-12",
+      "subtitle_status": "available",
+      "impact_level": "low",
+      "risk_ids": [],
+      "status": "fallback",
+      "fallback_ids": [],
+      "selection_reason": "Accessible fallback explains information, questions, listening, and BATNA when course enrollment blocks access",
+      "rejection_reason": null
+    },
+    {
+      "id": "res-reddit-course-thread",
+      "title": "Negotiations course recommendations thread",
+      "url": "https://www.reddit.com/r/negotiation/comments/1btw7lr/negotiations_course_recommendations/",
+      "source_type": "community discussion",
+      "content_kind": "community",
+      "resource_role": "rejected",
+      "author": "r/negotiation contributors",
+      "published_at": null,
+      "checked_at": "2026-08-12T08:30:00Z",
+      "access_status": "accessible",
+      "access_constraints": [],
+      "cost": 0,
+      "language": [
+        "en"
+      ],
+      "license": "Link and original summary only; publisher terms apply",
+      "usage_scope": "link",
+      "verification_status": "verified",
+      "coverage_node_ids": [],
+      "source_ledger_ids": [
+        "source-reddit-thread"
+      ],
+      "research_run_ids": [
+        "research-community-practice"
+      ],
+      "inspection_evidence_ids": [
+        "inspection-reddit-thread"
+      ],
+      "total_duration_hours": null,
+      "selected_duration_hours": null,
+      "prerequisites": [],
+      "applicable_version": "checked 2026-08-12",
+      "subtitle_status": "not_applicable",
+      "impact_level": "low",
+      "risk_ids": [],
+      "status": "rejected",
+      "fallback_ids": [],
+      "selection_reason": "Discovery only; used to notice the demand for practice-heavy learning",
+      "rejection_reason": "Recommendations are anecdotal, commercially mixed, and not independently sufficient for selection"
+    }
+  ],
+  "coverage": [
+    {
+      "node_id": "node-preparation",
+      "status": "covered",
+      "resource_ids": [
+        "res-umich-course",
+        "res-pon-checklist"
+      ],
+      "dependency_challenge_ids": [
+        "dependency-preparation-before-script"
+      ],
+      "rationale": "Course backbone plus a focused university checklist cover mechanism and immediate output",
+      "details": [
+        "Full course access risk is backed by a public Michigan transcript and PON checklist"
+      ]
+    },
+    {
+      "node_id": "node-conversation",
+      "status": "covered",
+      "resource_ids": [
+        "res-umich-course",
+        "res-mit-roleplay"
+      ],
+      "dependency_challenge_ids": [],
+      "rationale": "Course tactics are converted into role-play evidence using MIT ground rules",
+      "details": [
+        "Three objection branches bound the unknown manager style"
+      ]
+    },
+    {
+      "node_id": "node-followthrough",
+      "status": "covered",
+      "resource_ids": [
+        "res-umich-course",
+        "res-mit-roleplay"
+      ],
+      "dependency_challenge_ids": [],
+      "rationale": "Course evaluate step and role-play debrief support close, recap, and transfer",
+      "details": [
+        "Real meeting recording is excluded unless consent and policy permit"
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "id": "stage-prepare",
+      "title": "Prepare the boundary",
+      "sequence": 1,
+      "node_ids": [
+        "node-preparation"
+      ],
+      "main_resource_ids": [
+        "res-umich-course"
+      ],
+      "single_point_risk": "Course activities may require platform enrollment",
+      "estimated_hours": 3,
+      "integration_overhead_hours": 0,
+      "capability_increment": "Can produce a one-page, evidence-based boundary negotiation plan",
+      "unlock_rule": {
+        "type": "all_prerequisites_passed",
+        "prerequisite_node_ids": []
+      }
+    },
+    {
+      "id": "stage-rehearse",
+      "title": "Rehearse the conversation",
+      "sequence": 2,
+      "node_ids": [
+        "node-conversation"
+      ],
+      "main_resource_ids": [
+        "res-umich-course"
+      ],
+      "single_point_risk": "Course activities may require platform enrollment",
+      "estimated_hours": 3,
+      "integration_overhead_hours": 0,
+      "capability_increment": "Can state the boundary, listen, and handle three predictable objections",
+      "unlock_rule": {
+        "type": "all_prerequisites_passed",
+        "prerequisite_node_ids": [
+          "node-preparation"
+        ]
+      }
+    },
+    {
+      "id": "stage-close",
+      "title": "Close and learn",
+      "sequence": 3,
+      "node_ids": [
+        "node-followthrough"
+      ],
+      "main_resource_ids": [
+        "res-umich-course"
+      ],
+      "single_point_risk": "Course activities may require platform enrollment",
+      "estimated_hours": 2,
+      "integration_overhead_hours": 0,
+      "capability_increment": "Can document agreement and transfer the method to a new conversation",
+      "unlock_rule": {
+        "type": "all_prerequisites_passed",
+        "prerequisite_node_ids": [
+          "node-conversation"
+        ]
+      }
+    }
+  ],
+  "challenges": [
+    {
+      "id": "challenge-preparation",
+      "node_id": "node-preparation",
+      "title": "One-page boundary preparation",
+      "task": "Convert the live situation into facts, interests, boundary, minimum ask, BATNA, and three objections",
+      "deliverable": "One-page preparation sheet",
+      "rubric": [
+        {
+          "criterion": "Specificity",
+          "pass_condition": "Separates observable facts from interpretations and states one bounded request"
+        },
+        {
+          "criterion": "Resilience",
+          "pass_condition": "Includes a feasible follow-up/BATNA and responses to three objections"
+        }
+      ],
+      "common_error_causes": [
+        "Listing complaints instead of observable work ownership",
+        "Treating BATNA as a threat"
+      ],
+      "remediation_node_ids": [
+        "node-preparation"
+      ],
+      "transfer_scenario": "A colleague, rather than the manager, repeatedly shifts work ownership",
+      "judgment_prompt": "Choose which of two requests is specific enough to negotiate and explain why"
+    },
+    {
+      "id": "challenge-conversation",
+      "node_id": "node-conversation",
+      "title": "Three-branch manager role play",
+      "task": "Run a ten-minute rehearsal covering deflection, urgency pressure, and ownership disagreement",
+      "deliverable": "Audio or written transcript of a consented mock conversation plus rubric",
+      "rubric": [
+        {
+          "criterion": "Inquiry",
+          "pass_condition": "Asks at least two information-seeking questions before rebuttal"
+        },
+        {
+          "criterion": "Boundary",
+          "pass_condition": "States observation, impact, request, and next step without blame"
+        },
+        {
+          "criterion": "Pushback",
+          "pass_condition": "Acknowledges concern and returns to the concrete ownership decision in all three branches"
+        }
+      ],
+      "common_error_causes": [
+        "Overexplaining",
+        "Accepting vague follow-up language",
+        "Using listening as silent agreement"
+      ],
+      "remediation_node_ids": [
+        "node-preparation",
+        "node-conversation"
+      ],
+      "transfer_scenario": "Manager agrees with the concern but refuses to assign an owner",
+      "judgment_prompt": "Identify the reply that preserves relationship and boundary without escalating"
+    },
+    {
+      "id": "challenge-followthrough",
+      "node_id": "node-followthrough",
+      "title": "Neutral recap and transfer",
+      "task": "Draft a five-sentence recap and adapt it to a changed colleague-boundary scenario",
+      "deliverable": "Meeting recap plus changed-context version",
+      "rubric": [
+        {
+          "criterion": "Agreement trace",
+          "pass_condition": "Names owner, scope, due point, and unresolved issue without blame"
+        },
+        {
+          "criterion": "Transfer",
+          "pass_condition": "Keeps the mechanism while changing language and stakeholders"
+        }
+      ],
+      "common_error_causes": [
+        "Recap re-argues the conversation",
+        "Leaving ownership implicit"
+      ],
+      "remediation_node_ids": [
+        "node-conversation",
+        "node-followthrough"
+      ],
+      "transfer_scenario": "A peer asks for recurring help outside the agreed boundary",
+      "judgment_prompt": "Diagnose which recap sentence invites future ambiguity"
+    }
+  ],
+  "risks": [
+    {
+      "id": "risk-course-access",
+      "description": "Full University of Michigan course lessons may require Coursera or edX enrollment",
+      "impact": "A scheduled lesson could be inaccessible or audit terms could change",
+      "status": "mitigated",
+      "mitigation": "Use the public Michigan transcript and PON checklist for the core preparation/listening mechanism; recheck access before study",
+      "evidence_ids": [
+        "evidence-content-inspection"
+      ]
+    },
+    {
+      "id": "risk-rehearsal-fidelity",
+      "description": "A self-role-play is less realistic than a partner rehearsal",
+      "impact": "Pushback handling may be overestimated",
+      "status": "accepted",
+      "mitigation": "Use three scripted objection branches and ask a trusted partner if available; retain not_demonstrated until observed",
+      "evidence_ids": [
+        "evidence-baseline-assumption"
+      ]
+    },
+    {
+      "id": "risk-sensitive-context",
+      "description": "The undisclosed situation could involve legal, HR, safety, or retaliation concerns",
+      "impact": "A negotiation practice plan may be inappropriate",
+      "status": "accepted",
+      "mitigation": "Stop and seek appropriate HR, legal, union, or safety support if those facts emerge; this plan is not professional advice",
+      "evidence_ids": [
+        "evidence-user-request"
+      ]
+    }
+  ],
+  "change_log": [
+    {
+      "change_id": "change-scope-boundary-only",
+      "timestamp": "2026-08-12T08:30:00Z",
+      "change_type": "target",
+      "reason": "Learner clarified boundary setting, not compensation or promotion",
+      "changed_ids": [
+        "target-contract",
+        "node-preparation",
+        "node-conversation",
+        "node-followthrough"
+      ],
+      "affected_ids": [
+        "stage-prepare",
+        "stage-rehearse",
+        "stage-close",
+        "block-preparation",
+        "block-conversation",
+        "block-followthrough"
+      ],
+      "unaffected_ids": [
+        "privacy-note"
+      ],
+      "capability_boundary_changed": true,
+      "prior_version": "0.1.0",
+      "new_version": "1.0.0",
+      "summary": "Narrowed route to one upcoming boundary conversation and removed compensation content"
+    }
+  ],
+  "presentation_hints": {
+    "nodes": [
+      {
+        "node_id": "node-preparation",
+        "group": "prepare",
+        "track": "main",
+        "state": "available",
+        "unlock_prerequisite_ids": []
+      },
+      {
+        "node_id": "node-conversation",
+        "group": "rehearse",
+        "track": "main",
+        "state": "locked",
+        "unlock_prerequisite_ids": [
+          "node-preparation"
+        ]
+      },
+      {
+        "node_id": "node-followthrough",
+        "group": "close",
+        "track": "main",
+        "state": "locked",
+        "unlock_prerequisite_ids": [
+          "node-conversation"
+        ]
+      }
+    ]
+  },
+  "quality_gate": {
+    "status": "SHIP",
+    "checked_at": "2026-08-12T08:30:00Z",
+    "blockers": [],
+    "fixes": [],
+    "score": 94,
+    "dimension_scores": {
+      "needs_target": 94,
+      "baseline_diagnosis": 94,
+      "competency_model": 94,
+      "resource_research": 94,
+      "resource_fit_coverage": 94,
+      "route_sequencing": 94,
+      "tasks_mastery": 94,
+      "revision_update": 94,
+      "structured_delivery": 94,
+      "safety_privacy_rights": 94
+    },
+    "acceptance_cases": [
+      {
+        "id": "AC-01",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-02",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-03",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-04",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-05",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-06",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-07",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-08",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-09",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-10",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-11",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-12",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-13",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-14",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-15",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-16",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-17",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-18",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-19",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-20",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-21",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-22",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-23",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-24",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-25",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-26",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-27",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-28",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-29",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-30",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      }
+    ]
+  },
+  "modification_gate": {
+    "status": "SHIP",
+    "checked_at": "2026-08-12T08:30:00Z",
+    "hard_blockers": [],
+    "score": 94,
+    "dimension_scores": {
+      "active_understanding": 94,
+      "question_sufficiency": 94,
+      "dependency_correction": 94,
+      "agent_autonomy": 94,
+      "research_selection": 94,
+      "schedule_actions": 94,
+      "page_consistency": 94,
+      "state_traceability": 94
+    },
+    "acceptance_cases": [
+      {
+        "id": "AC-M04",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-user-answer"
+        ]
+      },
+      {
+        "id": "AC-M05",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-user-answer"
+        ]
+      },
+      {
+        "id": "AC-M12",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-tool-run"
+        ]
+      },
+      {
+        "id": "AC-M15",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-research-log",
+          "evidence-tool-run"
+        ]
+      },
+      {
+        "id": "AC-M16",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-research-log",
+          "evidence-content-inspection"
+        ]
+      },
+      {
+        "id": "AC-M18",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-research-log",
+          "evidence-content-inspection"
+        ]
+      },
+      {
+        "id": "AC-M19",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-content-inspection"
+        ]
+      },
+      {
+        "id": "AC-M20",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-content-inspection"
+        ]
+      },
+      {
+        "id": "AC-M21",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-content-inspection",
+          "evidence-page-validation"
+        ]
+      },
+      {
+        "id": "AC-M22",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-page-validation"
+        ]
+      },
+      {
+        "id": "AC-M23",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system-validation"
+        ]
+      },
+      {
+        "id": "AC-M24",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-page-validation"
+        ]
+      },
+      {
+        "id": "AC-M25",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-page-validation"
+        ]
+      },
+      {
+        "id": "AC-M26",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-page-validation",
+          "evidence-system-validation"
+        ]
+      },
+      {
+        "id": "AC-M27",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-research-log",
+          "evidence-content-inspection",
+          "evidence-tool-run"
+        ]
+      },
+      {
+        "id": "AC-M30",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-M32",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-user-request",
+          "evidence-research-log",
+          "evidence-tool-run"
+        ]
+      }
+    ]
+  },
+  "source_ledger": [
+    {
+      "id": "source-umich-course",
+      "name": "University of Michigan Successful Negotiation",
+      "url": "https://online.umich.edu/courses/successful-negotiation-essential-strategies-and-skills/",
+      "checked_at": "2026-08-12T08:30:00Z",
+      "license_or_terms": "Platform and university terms apply; link and original summary only",
+      "reuse_category": "link",
+      "enters_package": false,
+      "attribution": "Title, publisher, and direct URL retained in the learning plan",
+      "commercial_publication_constraints": "No third-party course, article, transcript, or exercise text is republished",
+      "treatment": "Selected as the backbone after official-outline and public-course-page inspection"
+    },
+    {
+      "id": "source-pon-checklist",
+      "name": "Program on Negotiation preparation checklist",
+      "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/negotiation-preparation-checklist/",
+      "checked_at": "2026-08-12T08:30:00Z",
+      "license_or_terms": "Website terms apply; link and original summary only",
+      "reuse_category": "link",
+      "enters_package": false,
+      "attribution": "Title, publisher, and direct URL retained in the learning plan",
+      "commercial_publication_constraints": "No third-party course, article, transcript, or exercise text is republished",
+      "treatment": "Selected as a focused preparation supplement; no article text copied"
+    },
+    {
+      "id": "source-mit-roleplay",
+      "name": "MIT OpenCourseWare negotiation simulation ground rules",
+      "url": "https://ocw.mit.edu/courses/15-668-people-and-organizations-fall-2010/9d0d6443a6dbe7ee01c0cfad9b177006_MIT15_668F10_read14.pdf",
+      "checked_at": "2026-08-12T08:30:00Z",
+      "license_or_terms": "MIT OCW terms apply; link and original summary only",
+      "reuse_category": "link",
+      "enters_package": false,
+      "attribution": "Title, publisher, and direct URL retained in the learning plan",
+      "commercial_publication_constraints": "No third-party course, article, transcript, or exercise text is republished",
+      "treatment": "Selected as a practice scaffold; no exercise text bundled"
+    },
+    {
+      "id": "source-umich-short",
+      "name": "Michigan Online Using Power in Negotiations",
+      "url": "https://online.umich.edu/collections/career-kickoff/short/using-power-in-negotiations/",
+      "checked_at": "2026-08-12T08:30:00Z",
+      "license_or_terms": "University site terms apply; link and original summary only",
+      "reuse_category": "link",
+      "enters_package": false,
+      "attribution": "Title, publisher, and direct URL retained in the learning plan",
+      "commercial_publication_constraints": "No third-party course, article, transcript, or exercise text is republished",
+      "treatment": "Selected as an accessible fallback; timestamps and observations recorded"
+    },
+    {
+      "id": "source-reddit-thread",
+      "name": "r/negotiation recommendations thread",
+      "url": "https://www.reddit.com/r/negotiation/comments/1btw7lr/negotiations_course_recommendations/",
+      "checked_at": "2026-08-12T08:30:00Z",
+      "license_or_terms": "Reddit terms and individual author rights apply",
+      "reuse_category": "link",
+      "enters_package": false,
+      "attribution": "Title, publisher, and direct URL retained in the learning plan",
+      "commercial_publication_constraints": "No third-party course, article, transcript, or exercise text is republished",
+      "treatment": "Discovery only and explicitly rejected as selection evidence"
+    }
+  ],
+  "evidence_records": [
+    {
+      "id": "evidence-user-request",
+      "type": "conversation_trace",
+      "source": "conversation.md turn U1",
+      "result": "Learner needs a boundary conversation next week, avoids conflict, and requested few questions",
+      "checked_at": "2026-08-12T08:30:00Z",
+      "confidence": 1.0
+    },
+    {
+      "id": "evidence-user-answer",
+      "type": "user_confirmation",
+      "source": "conversation.md turn U2",
+      "result": "Target narrowed to boundary clarity plus pushback handling; four hours weekly; English subtitles acceptable",
+      "checked_at": "2026-08-12T08:30:00Z",
+      "confidence": 1.0
+    },
+    {
+      "id": "evidence-baseline-assumption",
+      "type": "work_sample",
+      "source": "conversation.md turn U3",
+      "result": "Optional ten-minute sample was declined due to time; capability remains not_demonstrated",
+      "checked_at": "2026-08-12T08:30:00Z",
+      "confidence": 0.9
+    },
+    {
+      "id": "evidence-dependency-decision",
+      "type": "user_confirmation",
+      "source": "conversation.md turn U4",
+      "result": "Learner accepted a twenty-minute minimum preparation path before script rehearsal",
+      "checked_at": "2026-08-12T08:30:00Z",
+      "confidence": 1.0
+    },
+    {
+      "id": "evidence-research-log",
+      "type": "research_query",
+      "source": "tool-research-log.md",
+      "result": "Six channel decisions saved with queries, timestamps, URLs, a YouTube failure, and a reason GitHub is not applicable",
+      "checked_at": "2026-08-12T08:30:00Z",
+      "confidence": 1.0
+    },
+    {
+      "id": "evidence-content-inspection",
+      "type": "content_inspection",
+      "source": "inspection_evidence and tool-research-log.md",
+      "result": "Official outline, course sequence, transcript/timestamps, checklist body, exercise, and community limitations inspected",
+      "checked_at": "2026-08-12T08:30:00Z",
+      "confidence": 0.96
+    },
+    {
+      "id": "evidence-system-validation",
+      "type": "system_validation",
+      "source": "validator preflight",
+      "result": "Schema, references, research, schedule arithmetic, gates, artifacts, and summary passed",
+      "checked_at": "2026-08-12T08:30:00Z",
+      "confidence": 1.0
+    },
+    {
+      "id": "evidence-page-validation",
+      "type": "page_validation",
+      "source": "deterministic renderer and final validator",
+      "result": "learning-plan.html bytes and embedded manifest match project and summary",
+      "checked_at": "2026-08-12T08:30:00Z",
+      "confidence": 1.0
+    },
+    {
+      "id": "evidence-e2e-audit",
+      "type": "system_validation",
+      "source": "run-report.md",
+      "result": "Isolated nontechnical E2E records applicable AC-M evidence and zero hard blockers; global suite owns cross-domain and modification-only comparisons",
+      "checked_at": "2026-08-12T08:30:00Z",
+      "confidence": 0.95
+    },
+    {
+      "id": "evidence-tool-run",
+      "type": "tool_trace",
+      "source": "tool-research-log.md and run-report.md",
+      "result": "Research queries, page inspections, preflight, render, and final commands are retained",
+      "checked_at": "2026-08-12T08:30:00Z",
+      "confidence": 1.0
+    }
+  ]
+}

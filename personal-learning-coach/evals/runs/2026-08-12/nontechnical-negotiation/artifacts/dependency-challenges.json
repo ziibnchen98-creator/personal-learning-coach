@@ -1,0 +1,27 @@
+{
+  "node": "AGENT",
+  "status": "passed",
+  "updated_at": "2026-08-12T08:30:00Z",
+  "data": [
+    {
+      "id": "dependency-preparation-before-script",
+      "node_ids": [
+        "node-preparation"
+      ],
+      "conflict": "The learner asked for a strong script while initially wanting to skip alternatives and interests",
+      "dependency_relation": "A resilient opening depends on knowing the specific boundary, underlying interests, minimum ask, and walk-away/follow-up path",
+      "impact_if_skipped": "The script may sound forceful but fail when the manager reframes ownership, invokes urgency, or refuses an immediate answer",
+      "full_path": "Complete the full preparation unit and a detailed negotiation worksheet",
+      "minimal_path": "Spend 20 minutes listing facts, interests, boundary, minimum ask, BATNA/follow-up, and three likely objections",
+      "recommendation": "Take the minimal path before rehearsing language",
+      "user_decision": "accepted_minimum",
+      "decision_evidence_ids": [
+        "evidence-dependency-decision"
+      ],
+      "capability_boundary_impact": "No reduction after the minimum path was accepted",
+      "task_impact": "Preparation task shortened to one page",
+      "acceptance_impact": "Opening must still connect each request to evidence and include a response to three objections",
+      "status": "resolved"
+    }
+  ]
+}

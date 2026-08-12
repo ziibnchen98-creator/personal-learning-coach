@@ -1,0 +1,11 @@
+{
+  "node": "N10",
+  "status": "passed",
+  "updated_at": "2026-08-12T05:00:00Z",
+  "data": {
+    "summary": "All nodes have exactly one explicit coverage state.",
+    "evidence_ids": [
+      "evidence-system"
+    ]
+  }
+}

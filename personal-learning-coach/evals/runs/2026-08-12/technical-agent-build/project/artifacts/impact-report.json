@@ -1,0 +1,18 @@
+{
+  "node": "N15",
+  "status": "passed",
+  "updated_at": "2026-08-12T10:30:00Z",
+  "data": {
+    "change": "Guardrail scope reduced from full policy matrix to minimum required boundary",
+    "affected_ids": [
+      "node-safety",
+      "block-safety",
+      "challenge-safety"
+    ],
+    "unaffected_ids": [
+      "node-runtime",
+      "node-integration"
+    ],
+    "capability_boundary_changed": false
+  }
+}

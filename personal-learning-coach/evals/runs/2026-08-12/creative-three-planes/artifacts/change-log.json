@@ -1,0 +1,30 @@
+{
+  "node": "N15",
+  "status": "passed",
+  "updated_at": "2026-08-12T05:00:00Z",
+  "data": [
+    {
+      "change_id": "change-five-tone-boundary",
+      "timestamp": "2026-08-12T03:00:00Z",
+      "change_type": "target",
+      "reason": "User insisted on excluding the full five-tone method after dependency challenge.",
+      "changed_ids": [
+        "node-five-tones",
+        "dependency-five-tones"
+      ],
+      "affected_ids": [
+        "node-light-shadow-boundary",
+        "stage-test-orientation",
+        "block-binary-light-check"
+      ],
+      "unaffected_ids": [
+        "node-three-major-planes",
+        "stage-map-planes"
+      ],
+      "capability_boundary_changed": true,
+      "prior_version": "0.2.0",
+      "new_version": "1.0.0",
+      "summary": "Reduced target from finished tonal rendering to plane analysis plus binary light-family diagnostics."
+    }
+  ]
+}

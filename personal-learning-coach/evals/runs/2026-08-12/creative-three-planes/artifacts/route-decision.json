@@ -1,0 +1,11 @@
+{
+  "node": "N00",
+  "status": "passed",
+  "updated_at": "2026-08-12T05:00:00Z",
+  "data": {
+    "summary": "Bounded full route selected after explicit five-tone exclusion.",
+    "evidence_ids": [
+      "evidence-system"
+    ]
+  }
+}

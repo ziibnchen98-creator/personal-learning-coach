@@ -1,0 +1,164 @@
+{
+  "node": "N11",
+  "status": "passed",
+  "updated_at": "2026-08-12T08:30:00Z",
+  "data": [
+    {
+      "id": "block-preparation",
+      "sequence": 1,
+      "week_or_date": "Week 1 / before rehearsal",
+      "stage_id": "stage-prepare",
+      "node_ids": [
+        "node-preparation"
+      ],
+      "goal": "Build a one-page negotiation map that can survive objections",
+      "resource_ranges": [
+        {
+          "resource_id": "res-umich-course",
+          "url": "https://online.umich.edu/courses/successful-negotiation-essential-strategies-and-skills/",
+          "locator": "Prepare: Plan Your Negotiation Strategy; only lessons on interests, alternatives/BATNA, and planning",
+          "duration_hours": 1.0,
+          "why_selected": "The course's explicit first step directly supports the required preparation artifact"
+        },
+        {
+          "resource_id": "res-pon-checklist",
+          "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/negotiation-preparation-checklist/",
+          "locator": "Preparation checklist article and worksheet prompts",
+          "duration_hours": 0.5,
+          "why_selected": "Compresses preparation into questions usable before next week's meeting"
+        }
+      ],
+      "practice_hours": 1.0,
+      "integration_hours": 0.5,
+      "total_hours": 3.0,
+      "how_to_learn": [
+        "Fill the worksheet with fictionalized labels before reading examples",
+        "After each section, rewrite one complaint as an observable fact, interest, or request",
+        "Stop after the selected range; do not complete unrelated contract-law content"
+      ],
+      "can_do_after": "Explain the boundary, minimum ask, counterpart interests, and follow-up path without relying on a memorized script",
+      "task": "Complete challenge-preparation for the live meeting",
+      "deliverable": "One-page preparation sheet",
+      "pass_criteria": [
+        "Facts and interpretations are separated",
+        "One bounded request and one minimum acceptable next step are explicit",
+        "Three objections have non-escalatory responses"
+      ],
+      "remediation": {
+        "action": "Use the public Michigan BATNA transcript and redo only the missing worksheet rows",
+        "resource_ids": [
+          "res-umich-short",
+          "res-pon-checklist"
+        ]
+      },
+      "fallback_resource_ids": [
+        "res-umich-short",
+        "res-pon-checklist"
+      ]
+    },
+    {
+      "id": "block-conversation",
+      "sequence": 2,
+      "week_or_date": "Week 1 / rehearsal session",
+      "stage_id": "stage-rehearse",
+      "node_ids": [
+        "node-conversation"
+      ],
+      "goal": "Hold a calm conversation through three forms of pushback",
+      "resource_ranges": [
+        {
+          "resource_id": "res-umich-course",
+          "url": "https://online.umich.edu/courses/successful-negotiation-essential-strategies-and-skills/",
+          "locator": "Negotiate: Use Key Tactics for Success; focus on knowing the other side, questions, listening, and psychological traps",
+          "duration_hours": 1.0,
+          "why_selected": "The official tactics unit matches information gathering and live resistance"
+        },
+        {
+          "resource_id": "res-mit-roleplay",
+          "url": "https://ocw.mit.edu/courses/15-668-people-and-organizations-fall-2010/9d0d6443a6dbe7ee01c0cfad9b177006_MIT15_668F10_read14.pdf",
+          "locator": "Negotiation Simulation Ground Rules PDF; preparation and role-play rules",
+          "duration_hours": 0.5,
+          "why_selected": "Makes rehearsal a controlled negotiation exercise rather than theatrical performance"
+        }
+      ],
+      "practice_hours": 1.25,
+      "integration_hours": 0.25,
+      "total_hours": 3.0,
+      "how_to_learn": [
+        "Draft one 45-second opening, then put the notes away",
+        "Run three short rounds with different objections",
+        "After each round, score inquiry, specificity, tone, and next-step clarity before changing one behavior"
+      ],
+      "can_do_after": "Ask for information, state the boundary, and return to a concrete ownership decision when the manager pushes back",
+      "task": "Complete challenge-conversation with a trusted partner or self-recorded fictional role play",
+      "deliverable": "Mock-conversation transcript or recording plus rubric",
+      "pass_criteria": [
+        "At least two genuine questions occur before rebuttal",
+        "The request remains specific in all three branches",
+        "No threat, blame label, or vague 'let's revisit' ending"
+      ],
+      "remediation": {
+        "action": "Rewatch the public Michigan segment on questions/listening and repeat only the failed branch",
+        "resource_ids": [
+          "res-umich-short",
+          "res-mit-roleplay"
+        ]
+      },
+      "fallback_resource_ids": [
+        "res-umich-short"
+      ]
+    },
+    {
+      "id": "block-followthrough",
+      "sequence": 3,
+      "week_or_date": "Week 2 / meeting day and debrief",
+      "stage_id": "stage-close",
+      "node_ids": [
+        "node-followthrough"
+      ],
+      "goal": "Close with explicit ownership and learn from the result",
+      "resource_ranges": [
+        {
+          "resource_id": "res-umich-course",
+          "url": "https://online.umich.edu/courses/successful-negotiation-essential-strategies-and-skills/",
+          "locator": "Close: Create a Contract and Perform and Evaluate: The End Game; use only agreement confirmation and evaluation lessons",
+          "duration_hours": 0.5,
+          "why_selected": "The last two course steps support explicit close and evidence-based review"
+        },
+        {
+          "resource_id": "res-mit-roleplay",
+          "url": "https://ocw.mit.edu/courses/15-668-people-and-organizations-fall-2010/9d0d6443a6dbe7ee01c0cfad9b177006_MIT15_668F10_read14.pdf",
+          "locator": "Post-simulation compliance and debrief frame",
+          "duration_hours": 0.5,
+          "why_selected": "Supports a structured debrief after performance"
+        }
+      ],
+      "practice_hours": 0.75,
+      "integration_hours": 0.25,
+      "total_hours": 2.0,
+      "how_to_learn": [
+        "Before the meeting, draft recap placeholders for owner, scope, due point, and unresolved issue",
+        "After the meeting, complete the recap from notes without adding accusations",
+        "Score the conversation against the same rehearsal rubric and choose one next behavior"
+      ],
+      "can_do_after": "Turn a difficult conversation into an auditable agreement and adapt the method to another boundary scenario",
+      "task": "Complete challenge-followthrough after the meeting or a final simulation",
+      "deliverable": "Five-sentence recap, rubric debrief, and changed-context version",
+      "pass_criteria": [
+        "Recap names ownership, scope, and next checkpoint",
+        "Debrief cites observed behavior rather than feelings alone",
+        "Changed-context version preserves the mechanism without copying the script"
+      ],
+      "remediation": {
+        "action": "Rewrite vague recap lines as owner-action-date statements and rerun the changed-context judgment",
+        "resource_ids": [
+          "res-umich-course",
+          "res-mit-roleplay"
+        ]
+      },
+      "fallback_resource_ids": [
+        "res-pon-checklist"
+      ]
+    }
+  ]
+}

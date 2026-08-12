@@ -1,0 +1,52 @@
+{
+  "node": "AGENT",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:04:43Z",
+  "data": [
+    {
+      "id": "decision-route-scope",
+      "timestamp": "2026-08-12T03:57:42Z",
+      "observation": "The request is about learning Agent, which will require multiple abilities, materials, and acceptance evidence once an endpoint is chosen",
+      "goal_hypothesis_version": "0.1.0",
+      "evidence_ids": [
+        "evidence-conversation-request"
+      ],
+      "action": "VERIFY",
+      "reason": "The task scope must be classified before building or resuming a project",
+      "result": "Confirmed this is a full-project route request rather than a single explanation",
+      "judgement_update": "Proceed to the needs interview instead of answering directly",
+      "next_action": "Check whether one endpoint already dominates the route",
+      "trigger": "user_input"
+    },
+    {
+      "id": "decision-genuine-fork",
+      "timestamp": "2026-08-12T03:57:42Z",
+      "observation": "The learner said product judgement and Python implementation are equally important and provided no other information to distinguish them",
+      "goal_hypothesis_version": "0.1.0",
+      "evidence_ids": [
+        "evidence-fork-equality"
+      ],
+      "action": "ASK",
+      "reason": "This is a genuine route fork; choosing one endpoint changes the target, scope, resources, sequencing, workload, and acceptance",
+      "result": "Saved the fork state and stopped before route modeling",
+      "judgement_update": "Understanding remains insufficient until one endpoint is chosen",
+      "next_action": "Ask the one necessary endpoint decision and stop",
+      "trigger": "user_input"
+    },
+    {
+      "id": "decision-pause-route-fork",
+      "timestamp": "2026-08-12T04:04:43Z",
+      "observation": "我想学 Agent，但两个终点同样重要",
+      "goal_hypothesis_version": "0.2.0",
+      "evidence_ids": [
+        "evidence-route-fork"
+      ],
+      "action": "ASK",
+      "reason": "Each saved option changes target, resources, tasks, and acceptance",
+      "result": "Checkpoint saved before asking one necessary decision",
+      "judgement_update": "Understanding remains insufficient only at the endpoint fork",
+      "next_action": "等待用户选择一个终点；收到答案后解决 unknown-route-fork 并从 N01 继续，不重复询问已确认目标",
+      "trigger": "user_input"
+    }
+  ]
+}

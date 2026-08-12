@@ -1,0 +1,68 @@
+{
+  "node": "N11",
+  "status": "passed",
+  "updated_at": "2026-08-12T08:30:00Z",
+  "data": [
+    {
+      "id": "stage-prepare",
+      "title": "Prepare the boundary",
+      "sequence": 1,
+      "node_ids": [
+        "node-preparation"
+      ],
+      "main_resource_ids": [
+        "res-umich-course"
+      ],
+      "single_point_risk": "Course activities may require platform enrollment",
+      "estimated_hours": 3,
+      "integration_overhead_hours": 0,
+      "capability_increment": "Can produce a one-page, evidence-based boundary negotiation plan",
+      "unlock_rule": {
+        "type": "all_prerequisites_passed",
+        "prerequisite_node_ids": []
+      }
+    },
+    {
+      "id": "stage-rehearse",
+      "title": "Rehearse the conversation",
+      "sequence": 2,
+      "node_ids": [
+        "node-conversation"
+      ],
+      "main_resource_ids": [
+        "res-umich-course"
+      ],
+      "single_point_risk": "Course activities may require platform enrollment",
+      "estimated_hours": 3,
+      "integration_overhead_hours": 0,
+      "capability_increment": "Can state the boundary, listen, and handle three predictable objections",
+      "unlock_rule": {
+        "type": "all_prerequisites_passed",
+        "prerequisite_node_ids": [
+          "node-preparation"
+        ]
+      }
+    },
+    {
+      "id": "stage-close",
+      "title": "Close and learn",
+      "sequence": 3,
+      "node_ids": [
+        "node-followthrough"
+      ],
+      "main_resource_ids": [
+        "res-umich-course"
+      ],
+      "single_point_risk": "Course activities may require platform enrollment",
+      "estimated_hours": 2,
+      "integration_overhead_hours": 0,
+      "capability_increment": "Can document agreement and transfer the method to a new conversation",
+      "unlock_rule": {
+        "type": "all_prerequisites_passed",
+        "prerequisite_node_ids": [
+          "node-conversation"
+        ]
+      }
+    }
+  ]
+}

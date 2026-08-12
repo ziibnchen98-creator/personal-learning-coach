@@ -1,0 +1,11 @@
+{
+  "node": "N12",
+  "status": "passed",
+  "updated_at": "2026-08-12T05:00:00Z",
+  "data": {
+    "summary": "Work outputs, rubrics, transfer, and remediation saved.",
+    "evidence_ids": [
+      "evidence-system"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "node": "N05",
+  "status": "passed",
+  "updated_at": "2026-08-12T08:30:00Z",
+  "data": [
+    {
+      "id": "comp-prepare",
+      "name": "Prepare a boundary negotiation",
+      "contribution": "Converts frustration into facts, interests, alternatives, and a bounded request",
+      "observable_performance": "Produces a one-page preparation sheet with BATNA, minimum ask, evidence, and three objection branches",
+      "prerequisite_ids": [],
+      "target_level": "independent",
+      "baseline_status": "not_demonstrated",
+      "baseline_evidence": [
+        {
+          "type": "work_sample",
+          "result": "not supplied; optional ten-minute sample declined"
+        }
+      ],
+      "confidence": 0.82,
+      "source_reference_ids": [
+        "source-umich-course",
+        "source-pon-checklist"
+      ]
+    },
+    {
+      "id": "comp-converse",
+      "name": "Hold a calm difficult conversation",
+      "contribution": "Combines listening, clear assertion, and pushback handling",
+      "observable_performance": "Runs a ten-minute role play without abandoning the boundary or escalating tone",
+      "prerequisite_ids": [
+        "comp-prepare"
+      ],
+      "target_level": "independent",
+      "baseline_status": "not_demonstrated",
+      "baseline_evidence": [
+        {
+          "type": "self_report",
+          "result": "learner reports avoiding conflict; no performance evidence"
+        }
+      ],
+      "confidence": 0.78,
+      "source_reference_ids": [
+        "source-umich-course",
+        "source-mit-roleplay"
+      ]
+    },
+    {
+      "id": "comp-review",
+      "name": "Close and evaluate the agreement",
+      "contribution": "Turns conversation into explicit ownership, next steps, and learning evidence",
+      "observable_performance": "Sends a neutral recap and diagnoses the recording against a rubric",
+      "prerequisite_ids": [
+        "comp-converse"
+      ],
+      "target_level": "transfer",
+      "baseline_status": "not_demonstrated",
+      "baseline_evidence": [
+        {
+          "type": "verified_record",
+          "result": "no prior recap or debrief artifact supplied"
+        }
+      ],
+      "confidence": 0.8,
+      "source_reference_ids": [
+        "source-umich-course",
+        "source-mit-roleplay"
+      ]
+    }
+  ]
+}

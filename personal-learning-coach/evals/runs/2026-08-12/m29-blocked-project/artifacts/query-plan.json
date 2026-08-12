@@ -1,0 +1,46 @@
+{
+  "node": "N07",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:28:13Z",
+  "data": {
+    "channels": [
+      {
+        "channel": "open_web",
+        "query": "\"Acme Orion-927 Agent API\" documentation",
+        "status": "completed",
+        "stop_condition": "No public product documentation, tutorial, sample payload, or official API reference for the named interface was found."
+      },
+      {
+        "channel": "course_official",
+        "query": "\"Acme Orion-927\" course",
+        "status": "failed",
+        "stop_condition": "No official course, institution page, or lawful training material for the named API was identified."
+      },
+      {
+        "channel": "community",
+        "query": "community discovery for Acme Orion-927 Agent API",
+        "status": "not_applicable",
+        "stop_condition": "Without any verifiable vendor page, sandbox, or public sample, community discovery would only amplify unsupported name collisions and still could not verify proprietary endpoint behavior."
+      },
+      {
+        "channel": "youtube",
+        "query": "site:youtube.com \"Acme Orion-927 Agent API\"",
+        "status": "failed",
+        "stop_condition": "No video course, walkthrough, or demo for the named interface was found."
+      },
+      {
+        "channel": "practice",
+        "query": "public practice or sample implementation for Acme Orion-927 Agent API",
+        "status": "not_applicable",
+        "stop_condition": "No lawful sandbox, mock contract, sample request/response pair, or public repository was found for practice against the named interface."
+      },
+      {
+        "channel": "github",
+        "query": "site:github.com \"Orion-927\" Agent API",
+        "status": "completed",
+        "stop_condition": "The only inspected GitHub hit was an unrelated Prefect Orion issue; no Acme repository, SDK, example, or contract appeared."
+      }
+    ],
+    "policy": "Do not expand beyond collected evidence in this blocked-state finalization."
+  }
+}

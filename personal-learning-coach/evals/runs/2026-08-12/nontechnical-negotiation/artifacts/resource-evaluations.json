@@ -1,0 +1,18 @@
+{
+  "node": "N09",
+  "status": "passed",
+  "updated_at": "2026-08-12T08:30:00Z",
+  "data": {
+    "selected": [
+      "res-umich-course",
+      "res-pon-checklist",
+      "res-mit-roleplay"
+    ],
+    "fallback": [
+      "res-umich-short"
+    ],
+    "rejected": [
+      "res-reddit-course-thread"
+    ]
+  }
+}

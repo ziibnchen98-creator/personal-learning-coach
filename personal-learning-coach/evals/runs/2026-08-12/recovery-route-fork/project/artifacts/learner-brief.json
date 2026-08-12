@@ -1,0 +1,35 @@
+{
+  "node": "N01",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:04:43Z",
+  "data": {
+    "goal": "我想学 Agent，但两个终点同样重要",
+    "context": "产品判断与 Python 开发的真实分叉",
+    "baseline": [
+      {
+        "capability": "judge whether a product is an Agent",
+        "status": "not_demonstrated",
+        "evidence": "No product classification sample or rubric-based judgement was supplied"
+      },
+      {
+        "capability": "develop a Python Agent",
+        "status": "not_demonstrated",
+        "evidence": "No Python agent code or implementation sample was supplied"
+      }
+    ],
+    "constraints": {
+      "weekly_hours": 1,
+      "deadline": null,
+      "budget": null,
+      "language": [
+        "zh-CN"
+      ],
+      "devices": [],
+      "tools": []
+    },
+    "preferences": [
+      "Both candidate directions matter equally until one is chosen"
+    ],
+    "privacy_note": "Remove secrets and unnecessary personal information from submitted evidence."
+  }
+}

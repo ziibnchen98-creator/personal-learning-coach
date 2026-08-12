@@ -1,0 +1,23 @@
+{
+  "node": "AGENT",
+  "status": "passed",
+  "updated_at": "2026-08-12T10:30:00Z",
+  "data": {
+    "version": "1.1.0",
+    "surface_request": "I know some Python and want to learn the OpenAI Agents SDK. Make me a route.",
+    "hypothesized_real_task": "Build a runnable support-triage CLI, not merely understand agent vocabulary",
+    "use_context": "Local prototype using synthetic support records",
+    "supporting_evidence_ids": [
+      "evidence-conversation",
+      "evidence-goal-confirmation"
+    ],
+    "inference_notes": [
+      "A concrete prototype makes tools, guardrails, tracing, and evaluation observable",
+      "The learner chose single-agent delivery over a broad survey"
+    ],
+    "highest_value_unknown_id": null,
+    "validation_action": "RESEARCH",
+    "confidence": 0.94,
+    "updated_at": "2026-08-12T10:30:00Z"
+  }
+}

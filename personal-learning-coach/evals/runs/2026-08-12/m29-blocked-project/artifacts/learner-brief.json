@@ -1,0 +1,26 @@
+{
+  "node": "N01",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:28:13Z",
+  "data": {
+    "goal": "Independently build a production integration against Acme Orion-927 Agent API",
+    "context": "Internal-company integration target with no available documentation, account, samples, or shareable interface details in this run",
+    "constraints": {
+      "weekly_hours": 0,
+      "deadline": null,
+      "budget": null,
+      "language": [
+        "zh-CN",
+        "en"
+      ],
+      "devices": [],
+      "tools": []
+    },
+    "preferences": [
+      "Use public evidence only",
+      "Do not ask follow-up questions",
+      "Preserve blockers explicitly instead of inventing a complete route"
+    ],
+    "stop_decision": "No follow-up questions were asked because the user explicitly prohibited them and the remaining unknown became a hard blocker rather than a minor preference gap."
+  }
+}

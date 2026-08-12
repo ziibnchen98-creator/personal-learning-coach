@@ -12,6 +12,15 @@ from pathlib import Path
 
 
 ARTIFACTS = {
+    "goal-hypothesis.json": "AGENT",
+    "sufficiency-decision.json": "AGENT",
+    "decision-trace.json": "AGENT",
+    "dependency-challenges.json": "AGENT",
+    "research-runs.json": "N07",
+    "inspection-evidence.json": "N08",
+    "schedule-blocks.json": "N11",
+    "render-manifest.json": "N15",
+    "modification-gate.json": "N13",
     "route-decision.json": "N00",
     "learner-brief.json": "N01",
     "baseline-evidence.json": "N02",
@@ -80,6 +89,40 @@ def build_project(title: str, timestamp: str) -> dict:
             "preferences": [],
             "privacy_note": "Remove secrets and unnecessary personal information from submitted evidence.",
         },
+        "goal_hypothesis": {
+            "version": "0.1.0", "surface_request": title,
+            "hypothesized_real_task": "pending discovery", "use_context": "pending discovery",
+            "supporting_evidence_ids": [], "inference_notes": ["Initial scaffold assumption"],
+            "highest_value_unknown_id": "unknown-real-task", "validation_action": "ASK",
+            "confidence": 0, "updated_at": timestamp,
+        },
+        "route_changing_unknowns": [{
+            "id": "unknown-real-task", "question": "What real outcome should this learning enable?",
+            "decision_impacts": ["target", "scope", "resource", "acceptance"], "status": "open",
+            "resolution": "", "evidence_ids": [], "updated_at": timestamp,
+        }],
+        "sufficiency_decision": {
+            "status": "insufficient", "rationale": "Real task and success evidence are not known yet",
+            "remaining_unknown_ids": ["unknown-real-task"], "route_safe_under_assumptions": False,
+            "decided_at": timestamp,
+        },
+        "decision_trace": [{
+            "id": "decision-initial-route", "timestamp": timestamp, "observation": title,
+            "goal_hypothesis_version": "0.1.0", "evidence_ids": [], "action": "ASK",
+            "reason": "The real task changes the entire route", "result": "Awaiting route-changing answer",
+            "judgement_update": "Understanding remains insufficient", "next_action": "Ask one route-changing question",
+            "trigger": "user_input",
+        }],
+        "dependency_challenges": [],
+        "research_runs": [],
+        "inspection_evidence": [],
+        "schedule_blocks": [],
+        "render_manifest": {
+            "renderer_version": "1.0.0", "source_project_id": f"proj-{slugify(title)}",
+            "source_project_version": "0.1.0", "source_summary_version": "0.1.0",
+            "generated_at": timestamp,
+            "html_filename": "learning-plan.html", "status": "pending",
+        },
         "target_contract": {
             "version": "0.1.0",
             "real_task": "pending confirmation",
@@ -103,6 +146,7 @@ def build_project(title: str, timestamp: str) -> dict:
         "change_log": [],
         "presentation_hints": {"nodes": []},
         "quality_gate": {"status": "BLOCK", "checked_at": None, "blockers": [{"id": "B-18", "reason": "Quality gate not run"}], "fixes": [], "score": 0, "dimension_scores": {"needs_target": 0, "baseline_diagnosis": 0, "competency_model": 0, "resource_research": 0, "resource_fit_coverage": 0, "route_sequencing": 0, "tasks_mastery": 0, "revision_update": 0, "structured_delivery": 0, "safety_privacy_rights": 0}, "acceptance_cases": []},
+        "modification_gate": {"status": "BLOCK", "checked_at": None, "hard_blockers": ["not_run"], "score": 0, "dimension_scores": {"active_understanding": 0, "question_sufficiency": 0, "dependency_correction": 0, "agent_autonomy": 0, "research_selection": 0, "schedule_actions": 0, "page_consistency": 0, "state_traceability": 0}, "acceptance_cases": []},
         "source_ledger": [],
         "evidence_records": [],
     }
@@ -130,13 +174,18 @@ def main() -> int:
         {
             "project_id": project["project_meta"]["project_id"],
             "project_version": "0.1.0",
+            "summary_version": "0.1.0",
             "status": "created",
+            "goal": "pending discovery",
+            "real_task": "pending confirmation",
+            "assumptions": [],
             "can_do": "pending confirmation",
             "capability_boundary": "pending confirmation",
             "total_hours": 0,
             "weekly_hours": 1,
             "estimated_weeks": 0,
             "stages": [],
+            "schedule_block_ids": [],
             "main_resource_ids": [],
             "gaps": [],
             "conflicts": [],
@@ -150,6 +199,15 @@ def main() -> int:
     )
     for filename, node in ARTIFACTS.items():
         payload = {"node": node, "status": "not_started", "updated_at": timestamp, "data": {}}
+        mirrored = {
+            "goal-hypothesis.json": "goal_hypothesis", "sufficiency-decision.json": "sufficiency_decision",
+            "decision-trace.json": "decision_trace", "dependency-challenges.json": "dependency_challenges",
+            "research-runs.json": "research_runs", "inspection-evidence.json": "inspection_evidence",
+            "schedule-blocks.json": "schedule_blocks", "render-manifest.json": "render_manifest",
+            "modification-gate.json": "modification_gate",
+        }
+        if filename in mirrored:
+            payload["data"] = project[mirrored[filename]]
         if filename == "quality-gate.json":
             payload["data"] = project["quality_gate"]
         if filename == "change-log.json":

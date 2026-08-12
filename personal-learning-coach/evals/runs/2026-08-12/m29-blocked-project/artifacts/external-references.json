@@ -1,0 +1,47 @@
+{
+  "node": "N04",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:28:13Z",
+  "data": {
+    "applicability": "Only public evidence collected in this session was allowed.",
+    "references_used": [
+      {
+        "id": "source-orion-valves-pdf",
+        "name": "Orion Valves check-valve catalog collision",
+        "url": "https://www.orionvalves.com/wp-content/uploads/2023/10/E_231002_Check_Valves_Ridotto.pdf",
+        "checked_at": "2026-08-12T04:15:00Z",
+        "license_or_terms": "Publicly accessible vendor PDF; used as link-only evidence of name collision",
+        "reuse_category": "link",
+        "enters_package": false,
+        "attribution": "URL retained for audit only",
+        "commercial_publication_constraints": "Do not redistribute the PDF in this project",
+        "treatment": "Record as an irrelevant collision, not as learning content"
+      },
+      {
+        "id": "source-wiley-toc",
+        "name": "Wiley TOC collision with page 927",
+        "url": "https://onlinelibrary.wiley.com/toc/10981004/2015/36/10",
+        "checked_at": "2026-08-12T04:15:00Z",
+        "license_or_terms": "Publisher page; used as link-only evidence of unrelated search collision",
+        "reuse_category": "link",
+        "enters_package": false,
+        "attribution": "URL retained for audit only",
+        "commercial_publication_constraints": "Do not copy article contents",
+        "treatment": "Record as an irrelevant collision, not as learning content"
+      },
+      {
+        "id": "source-prefect-issue",
+        "name": "PrefectHQ issue collision with Orion and 927",
+        "url": "https://github.com/PrefectHQ/prefect/issues/5994",
+        "checked_at": "2026-08-12T04:15:00Z",
+        "license_or_terms": "GitHub-hosted discussion page; used as link-only evidence of unrelated collision",
+        "reuse_category": "link",
+        "enters_package": false,
+        "attribution": "Repository URL retained for audit only",
+        "commercial_publication_constraints": "Do not treat issue text as Acme documentation",
+        "treatment": "Record as an irrelevant collision, not as learning content"
+      }
+    ],
+    "key_judgement": "No collected public reference applies to the actual Acme-specific interface contract."
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "node": "N07",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:28:13Z",
+  "data": [
+    {
+      "id": "research-open-web",
+      "channel": "open_web",
+      "query": "\"Acme Orion-927 Agent API\" documentation",
+      "started_at": "2026-08-12T04:15:00Z",
+      "completed_at": "2026-08-12T04:15:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://www.orionvalves.com/wp-content/uploads/2023/10/E_231002_Check_Valves_Ridotto.pdf",
+        "https://onlinelibrary.wiley.com/toc/10981004/2015/36/10"
+      ],
+      "failure": "No public product documentation, tutorial, sample payload, or official API reference for the named interface was found.",
+      "skip_reason": null
+    },
+    {
+      "id": "research-course-official",
+      "channel": "course_official",
+      "query": "\"Acme Orion-927\" course",
+      "started_at": "2026-08-12T04:15:00Z",
+      "completed_at": "2026-08-12T04:15:00Z",
+      "status": "failed",
+      "result_urls": [],
+      "failure": "No official course, institution page, or lawful training material for the named API was identified.",
+      "skip_reason": null
+    },
+    {
+      "id": "research-community",
+      "channel": "community",
+      "query": "community discovery for Acme Orion-927 Agent API",
+      "started_at": "2026-08-12T04:15:00Z",
+      "completed_at": "2026-08-12T04:15:00Z",
+      "status": "not_applicable",
+      "result_urls": [],
+      "failure": null,
+      "skip_reason": "Without any verifiable vendor page, sandbox, or public sample, community discovery would only amplify unsupported name collisions and still could not verify proprietary endpoint behavior."
+    },
+    {
+      "id": "research-youtube",
+      "channel": "youtube",
+      "query": "site:youtube.com \"Acme Orion-927 Agent API\"",
+      "started_at": "2026-08-12T04:15:00Z",
+      "completed_at": "2026-08-12T04:15:00Z",
+      "status": "failed",
+      "result_urls": [],
+      "failure": "No video course, walkthrough, or demo for the named interface was found.",
+      "skip_reason": null
+    },
+    {
+      "id": "research-practice",
+      "channel": "practice",
+      "query": "public practice or sample implementation for Acme Orion-927 Agent API",
+      "started_at": "2026-08-12T04:15:00Z",
+      "completed_at": "2026-08-12T04:15:00Z",
+      "status": "not_applicable",
+      "result_urls": [],
+      "failure": null,
+      "skip_reason": "No lawful sandbox, mock contract, sample request/response pair, or public repository was found for practice against the named interface."
+    },
+    {
+      "id": "research-github",
+      "channel": "github",
+      "query": "site:github.com \"Orion-927\" Agent API",
+      "started_at": "2026-08-12T04:15:00Z",
+      "completed_at": "2026-08-12T04:15:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://github.com/PrefectHQ/prefect/issues/5994"
+      ],
+      "failure": "The only inspected GitHub hit was an unrelated Prefect Orion issue; no Acme repository, SDK, example, or contract appeared.",
+      "skip_reason": null
+    }
+  ]
+}

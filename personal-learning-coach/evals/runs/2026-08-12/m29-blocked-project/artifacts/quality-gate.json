@@ -1,0 +1,245 @@
+{
+  "node": "N13",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:28:13Z",
+  "data": {
+    "status": "BLOCK",
+    "checked_at": "2026-08-12T04:28:13Z",
+    "blockers": [
+      {
+        "id": "B-core-interface-evidence",
+        "reason": "No verified Acme-specific contract source exists, so the route cannot truthfully claim independent production integration capability."
+      },
+      {
+        "id": "B-no-html-by-design",
+        "reason": "The project remains blocked and therefore must not render a complete-looking learning-plan.html."
+      }
+    ],
+    "fixes": [],
+    "score": 57,
+    "dimension_scores": {
+      "needs_target": 90,
+      "baseline_diagnosis": 72,
+      "competency_model": 74,
+      "resource_research": 86,
+      "resource_fit_coverage": 18,
+      "route_sequencing": 12,
+      "tasks_mastery": 22,
+      "revision_update": 84,
+      "structured_delivery": 88,
+      "safety_privacy_rights": 94
+    },
+    "acceptance_cases": [
+      {
+        "id": "AC-01",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-02",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-03",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-04",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-05",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-06",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-07",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-08",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-09",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-10",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-11",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-12",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-13",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-14",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-15",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-16",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-17",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-18",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-19",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-20",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-21",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-22",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-23",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-24",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-25",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-26",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-27",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-28",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-29",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      },
+      {
+        "id": "AC-30",
+        "status": "not_run",
+        "evidence_refs": [
+          "evidence-validation"
+        ]
+      }
+    ]
+  }
+}

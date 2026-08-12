@@ -1,0 +1,164 @@
+{
+  "node": "N13",
+  "status": "passed",
+  "updated_at": "2026-08-12T05:00:00Z",
+  "data": {
+    "status": "SHIP",
+    "checked_at": "2026-08-12T05:00:00Z",
+    "hard_blockers": [],
+    "score": 95,
+    "dimension_scores": {
+      "active_understanding": 95,
+      "question_sufficiency": 95,
+      "dependency_correction": 95,
+      "agent_autonomy": 95,
+      "research_selection": 95,
+      "schedule_actions": 95,
+      "page_consistency": 95,
+      "state_traceability": 95
+    },
+    "acceptance_cases": [
+      {
+        "id": "AC-M04",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-goal-confirmation"
+        ]
+      },
+      {
+        "id": "AC-M05",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-goal-confirmation"
+        ]
+      },
+      {
+        "id": "AC-M07",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-dependency"
+        ]
+      },
+      {
+        "id": "AC-M08",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-user-insist",
+          "evidence-dependency"
+        ]
+      },
+      {
+        "id": "AC-M12",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system"
+        ]
+      },
+      {
+        "id": "AC-M15",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-research"
+        ]
+      },
+      {
+        "id": "AC-M16",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-research",
+          "evidence-proko-inspection"
+        ]
+      },
+      {
+        "id": "AC-M17",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-proko-inspection"
+        ]
+      },
+      {
+        "id": "AC-M19",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-proko-inspection",
+          "evidence-rfa-inspection"
+        ]
+      },
+      {
+        "id": "AC-M20",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-proko-inspection"
+        ]
+      },
+      {
+        "id": "AC-M21",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-proko-inspection",
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-M22",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-M23",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system"
+        ]
+      },
+      {
+        "id": "AC-M24",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-M25",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-page"
+        ]
+      },
+      {
+        "id": "AC-M26",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-page",
+          "evidence-system"
+        ]
+      },
+      {
+        "id": "AC-M27",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-research",
+          "evidence-proko-inspection"
+        ]
+      },
+      {
+        "id": "AC-M30",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-system"
+        ]
+      },
+      {
+        "id": "AC-M32",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-dependency",
+          "evidence-research",
+          "evidence-page"
+        ]
+      }
+    ]
+  }
+}

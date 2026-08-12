@@ -1,0 +1,236 @@
+{
+  "node": "N13",
+  "status": "passed",
+  "updated_at": "2026-08-12T08:30:00Z",
+  "data": {
+    "status": "SHIP",
+    "checked_at": "2026-08-12T08:30:00Z",
+    "blockers": [],
+    "fixes": [],
+    "score": 94,
+    "dimension_scores": {
+      "needs_target": 94,
+      "baseline_diagnosis": 94,
+      "competency_model": 94,
+      "resource_research": 94,
+      "resource_fit_coverage": 94,
+      "route_sequencing": 94,
+      "tasks_mastery": 94,
+      "revision_update": 94,
+      "structured_delivery": 94,
+      "safety_privacy_rights": 94
+    },
+    "acceptance_cases": [
+      {
+        "id": "AC-01",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-02",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-03",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-04",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-05",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-06",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-07",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-08",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-09",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-10",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-11",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-12",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-13",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-14",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-15",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-16",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-17",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-18",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-19",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-20",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-21",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-22",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-23",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-24",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-25",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-26",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-27",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-28",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-29",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      },
+      {
+        "id": "AC-30",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-e2e-audit"
+        ]
+      }
+    ]
+  }
+}

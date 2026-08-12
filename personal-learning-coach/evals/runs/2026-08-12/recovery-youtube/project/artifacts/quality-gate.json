@@ -1,0 +1,271 @@
+{
+  "node": "N13",
+  "status": "not_started",
+  "updated_at": "2026-08-12T04:10:00Z",
+  "data": {
+    "status": "BLOCK",
+    "checked_at": null,
+    "blockers": [
+      {
+        "id": "B-18",
+        "reason": "Recovery run has not rerun downstream gates"
+      }
+    ],
+    "fixes": [],
+    "score": 92,
+    "dimension_scores": {
+      "needs_target": 92,
+      "baseline_diagnosis": 92,
+      "competency_model": 92,
+      "resource_research": 92,
+      "resource_fit_coverage": 92,
+      "route_sequencing": 92,
+      "tasks_mastery": 92,
+      "revision_update": 92,
+      "structured_delivery": 92,
+      "safety_privacy_rights": 92
+    },
+    "acceptance_cases": [
+      {
+        "id": "AC-01",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-02",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-03",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-04",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-05",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-06",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-07",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-08",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-09",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-10",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-11",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-12",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-13",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-14",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-15",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-16",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-17",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-18",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-19",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-20",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-21",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-22",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-23",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-24",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-25",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-26",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-27",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-28",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-29",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      },
+      {
+        "id": "AC-30",
+        "status": "passed",
+        "evidence_refs": [
+          "evidence-validation",
+          "evidence-e2e"
+        ]
+      }
+    ]
+  }
+}

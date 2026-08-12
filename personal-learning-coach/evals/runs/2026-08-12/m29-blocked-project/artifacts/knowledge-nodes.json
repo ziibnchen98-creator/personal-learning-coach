@@ -1,0 +1,77 @@
+{
+  "node": "N06",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:28:13Z",
+  "data": [
+    {
+      "id": "node-interface-contract",
+      "name": "Authorized interface contract and environment evidence",
+      "summary": "Obtain the minimum verifiable Acme-specific contract needed before writing any production integration code.",
+      "core": true,
+      "track": "main",
+      "competency_ids": [
+        "comp-interface-evidence"
+      ],
+      "contribution": "Without this node, every later coding step would be speculative.",
+      "mechanism": "A production integration requires the exact auth method, endpoint list, request/response schema, environment rules, quotas, and representative error cases.",
+      "prerequisite_ids": [],
+      "boundaries": [
+        "No internal or guessed details may be fabricated from generic public Agent API tutorials.",
+        "A public collision or generic course cannot substitute for Acme-specific contract evidence."
+      ],
+      "target_level": "independent",
+      "resource_ids": [],
+      "challenge_ids": [
+        "challenge-interface-contract"
+      ],
+      "estimated_hours": 0.5,
+      "unlock_ids": [
+        "node-production-integration"
+      ],
+      "mastery_evidence": [
+        "Produce a redacted dossier naming auth, base URL or gateway, operations, schemas, environment constraints, error model, and one lawful sample exchange."
+      ],
+      "confidence": 0.94,
+      "status": "blocked",
+      "common_misconceptions": [
+        "A generic Agent API tutorial is enough to infer a private interface contract.",
+        "A product name collision proves the target system exists publicly."
+      ]
+    },
+    {
+      "id": "node-production-integration",
+      "name": "Acme Orion-927 production integration build and verification",
+      "summary": "Implement the real authenticated client only after the interface contract is known.",
+      "core": true,
+      "track": "main",
+      "competency_ids": [
+        "comp-production-integration"
+      ],
+      "contribution": "This is the user-facing endpoint: independently build and verify the production integration.",
+      "mechanism": "The client must serialize valid requests, authenticate correctly, handle known error paths, and prove behavior in the intended environment.",
+      "prerequisite_ids": [
+        "node-interface-contract"
+      ],
+      "boundaries": [
+        "This node excludes all guessed endpoints, guessed auth, and guessed payloads.",
+        "No production claim is valid without a real environment, account, or sanctioned mock contract."
+      ],
+      "target_level": "independent",
+      "resource_ids": [],
+      "challenge_ids": [
+        "challenge-production-integration"
+      ],
+      "estimated_hours": 0.5,
+      "unlock_ids": [],
+      "mastery_evidence": [
+        "Build a working client against the actual Acme surface and pass one normal run plus one known error-path check."
+      ],
+      "confidence": 0.2,
+      "status": "blocked",
+      "common_misconceptions": [
+        "If generic API integration concepts are known, the private production client can be implemented safely without contract evidence.",
+        "One guessed request that happens to return 200 in a test shell would prove production readiness."
+      ]
+    }
+  ]
+}

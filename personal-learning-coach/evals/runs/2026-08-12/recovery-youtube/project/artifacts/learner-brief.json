@@ -1,0 +1,42 @@
+{
+  "node": "N01",
+  "status": "passed",
+  "updated_at": "2026-08-12T10:30:00Z",
+  "data": {
+    "goal": "Independently build and verify a small support-triage agent with the OpenAI Agents SDK",
+    "context": "A local Python CLI that classifies a support request, calls a mock lookup tool, and returns a bounded answer",
+    "baseline": [
+      {
+        "status": "partially_mastered",
+        "evidence": "Learner reports basic Python functions; no async or SDK work sample was supplied"
+      },
+      {
+        "status": "not_demonstrated",
+        "evidence": "No agent, guardrail, or trace implementation was supplied"
+      }
+    ],
+    "constraints": {
+      "weekly_hours": 4,
+      "deadline": "2026-09-02",
+      "budget": "OpenAI API usage only",
+      "language": [
+        "zh-CN",
+        "en"
+      ],
+      "devices": [
+        "laptop"
+      ],
+      "tools": [
+        "Python 3.10+",
+        "terminal",
+        "code editor"
+      ]
+    },
+    "preferences": [
+      "build-first",
+      "official documentation for authoritative behavior",
+      "chapter-level video support"
+    ],
+    "privacy_note": "Use synthetic ticket records only; never save API keys or real customer text in project artifacts or traces."
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "node": "N04",
+  "status": "passed",
+  "updated_at": "2026-08-12T08:30:00Z",
+  "data": [
+    {
+      "id": "source-umich-course",
+      "name": "University of Michigan Successful Negotiation",
+      "url": "https://online.umich.edu/courses/successful-negotiation-essential-strategies-and-skills/",
+      "checked_at": "2026-08-12T08:30:00Z",
+      "license_or_terms": "Platform and university terms apply; link and original summary only",
+      "reuse_category": "link",
+      "enters_package": false,
+      "attribution": "Title, publisher, and direct URL retained in the learning plan",
+      "commercial_publication_constraints": "No third-party course, article, transcript, or exercise text is republished",
+      "treatment": "Selected as the backbone after official-outline and public-course-page inspection"
+    },
+    {
+      "id": "source-pon-checklist",
+      "name": "Program on Negotiation preparation checklist",
+      "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/negotiation-preparation-checklist/",
+      "checked_at": "2026-08-12T08:30:00Z",
+      "license_or_terms": "Website terms apply; link and original summary only",
+      "reuse_category": "link",
+      "enters_package": false,
+      "attribution": "Title, publisher, and direct URL retained in the learning plan",
+      "commercial_publication_constraints": "No third-party course, article, transcript, or exercise text is republished",
+      "treatment": "Selected as a focused preparation supplement; no article text copied"
+    },
+    {
+      "id": "source-mit-roleplay",
+      "name": "MIT OpenCourseWare negotiation simulation ground rules",
+      "url": "https://ocw.mit.edu/courses/15-668-people-and-organizations-fall-2010/9d0d6443a6dbe7ee01c0cfad9b177006_MIT15_668F10_read14.pdf",
+      "checked_at": "2026-08-12T08:30:00Z",
+      "license_or_terms": "MIT OCW terms apply; link and original summary only",
+      "reuse_category": "link",
+      "enters_package": false,
+      "attribution": "Title, publisher, and direct URL retained in the learning plan",
+      "commercial_publication_constraints": "No third-party course, article, transcript, or exercise text is republished",
+      "treatment": "Selected as a practice scaffold; no exercise text bundled"
+    },
+    {
+      "id": "source-umich-short",
+      "name": "Michigan Online Using Power in Negotiations",
+      "url": "https://online.umich.edu/collections/career-kickoff/short/using-power-in-negotiations/",
+      "checked_at": "2026-08-12T08:30:00Z",
+      "license_or_terms": "University site terms apply; link and original summary only",
+      "reuse_category": "link",
+      "enters_package": false,
+      "attribution": "Title, publisher, and direct URL retained in the learning plan",
+      "commercial_publication_constraints": "No third-party course, article, transcript, or exercise text is republished",
+      "treatment": "Selected as an accessible fallback; timestamps and observations recorded"
+    },
+    {
+      "id": "source-reddit-thread",
+      "name": "r/negotiation recommendations thread",
+      "url": "https://www.reddit.com/r/negotiation/comments/1btw7lr/negotiations_course_recommendations/",
+      "checked_at": "2026-08-12T08:30:00Z",
+      "license_or_terms": "Reddit terms and individual author rights apply",
+      "reuse_category": "link",
+      "enters_package": false,
+      "attribution": "Title, publisher, and direct URL retained in the learning plan",
+      "commercial_publication_constraints": "No third-party course, article, transcript, or exercise text is republished",
+      "treatment": "Discovery only and explicitly rejected as selection evidence"
+    }
+  ]
+}

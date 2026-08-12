@@ -1,0 +1,11 @@
+{
+  "node": "N01",
+  "status": "passed",
+  "updated_at": "2026-08-12T05:00:00Z",
+  "data": {
+    "summary": "Goal, context, constraints, preferences, and privacy note are saved.",
+    "evidence_ids": [
+      "evidence-system"
+    ]
+  }
+}

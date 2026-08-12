@@ -1,0 +1,40 @@
+{
+  "node": "N03",
+  "status": "passed",
+  "updated_at": "2026-08-12T08:30:00Z",
+  "data": {
+    "version": "1.0.0",
+    "real_task": "Conduct a manager conversation next week that clarifies role boundaries and withstands predictable pushback",
+    "capability_statement": "Prepare, rehearse, conduct, close, and evaluate one evidence-based workplace boundary conversation",
+    "mastery_level": "independent",
+    "deliverables": [
+      "one-page preparation sheet",
+      "three-branch rehearsal",
+      "meeting recap",
+      "rubric debrief"
+    ],
+    "capability_boundary": "One workplace boundary conversation; excludes compensation, promotion, legal/HR case strategy, crisis negotiation, and guaranteed manager agreement",
+    "exclusions": [
+      "compensation negotiation",
+      "promotion negotiation",
+      "legal or HR advice",
+      "recording a real meeting without consent"
+    ],
+    "success_evidence": [
+      "Preparation sheet passes its rubric",
+      "Three-branch role play passes at least four of five behavior checks",
+      "Recap names owner, scope, and checkpoint",
+      "Changed-context transfer artifact passes"
+    ],
+    "assumptions": [
+      "No disclosed safety, retaliation, legal, or formal HR issue",
+      "Manager style is covered through three assumed branches"
+    ],
+    "risks": [
+      "course access may require login",
+      "self-role-play can overestimate readiness",
+      "hidden high-risk workplace context"
+    ],
+    "confirmed": true
+  }
+}

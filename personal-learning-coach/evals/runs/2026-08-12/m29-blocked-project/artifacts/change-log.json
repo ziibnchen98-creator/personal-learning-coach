@@ -1,0 +1,29 @@
+{
+  "node": "N15",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:28:13Z",
+  "data": [
+    {
+      "change_id": "change-initial-blocked-state",
+      "timestamp": "2026-08-12T04:28:13Z",
+      "change_type": "target",
+      "reason": "The project was finalized as blocked after collected public-evidence attempts failed to produce any verifiable Acme-specific interface contract.",
+      "changed_ids": [
+        "target_contract",
+        "node-interface-contract",
+        "node-production-integration"
+      ],
+      "affected_ids": [
+        "research-open-web",
+        "research-course-official",
+        "research-youtube",
+        "research-github"
+      ],
+      "unaffected_ids": [],
+      "capability_boundary_changed": true,
+      "prior_version": "0.1.0",
+      "new_version": "1.0.0",
+      "summary": "Shifted from empty scaffold to an explicit blocked state with preserved search evidence, missing core nodes, and safe alternatives."
+    }
+  ]
+}

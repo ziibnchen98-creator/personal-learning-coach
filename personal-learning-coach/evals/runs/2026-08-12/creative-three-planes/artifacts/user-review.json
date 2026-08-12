@@ -1,0 +1,11 @@
+{
+  "node": "N14",
+  "status": "passed",
+  "updated_at": "2026-08-12T05:00:00Z",
+  "data": {
+    "summary": "User insistence and accepted capability shrinkage saved.",
+    "evidence_ids": [
+      "evidence-system"
+    ]
+  }
+}

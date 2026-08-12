@@ -1,0 +1,138 @@
+{
+  "node": "N08",
+  "status": "passed",
+  "updated_at": "2026-08-12T05:00:00Z",
+  "data": [
+    {
+      "id": "inspection-proko-body",
+      "resource_id": "res-proko-light-form",
+      "research_run_ids": [
+        "research-course-proko",
+        "research-open-web-planes"
+      ],
+      "checked_at": "2026-08-12T04:00:00Z",
+      "url": "https://www.proko.com/course-lesson/shading-light-and-form-basics",
+      "evidence_type": "body",
+      "locator": "Lesson Notes: two zones through halftone and center light",
+      "observed": "The lesson explains planes facing or turning away from the light, separates light and shadow at the terminator, and distinguishes form shadow, cast shadow, reflected light, core shadow, and halftone.",
+      "coverage_node_ids": [
+        "node-three-major-planes",
+        "node-light-shadow-boundary"
+      ],
+      "duration_hours": 0.12,
+      "language": [
+        "English"
+      ],
+      "subtitle_status": "unknown",
+      "access_observation": "Lesson notes and assignment visible without purchase; full course is separately paid."
+    },
+    {
+      "id": "inspection-proko-assignment",
+      "resource_id": "res-proko-light-form",
+      "research_run_ids": [
+        "research-course-proko",
+        "research-youtube-proko"
+      ],
+      "checked_at": "2026-08-12T04:00:00Z",
+      "url": "https://www.proko.com/course-lesson/shading-light-and-form-basics",
+      "evidence_type": "exercise",
+      "locator": "Assignments: Shade an Egg",
+      "observed": "Assignment uses one direct light, asks learners to separate lights and darks, identify shadow shapes, and repeat after changing the light angle; this supports a reduced two-family diagnostic task.",
+      "coverage_node_ids": [
+        "node-light-shadow-boundary"
+      ],
+      "duration_hours": 0.12,
+      "language": [
+        "English"
+      ],
+      "subtitle_status": "unknown",
+      "access_observation": "Assignment text visible; video is also linked on YouTube."
+    },
+    {
+      "id": "inspection-proko-youtube",
+      "resource_id": "res-proko-light-form",
+      "research_run_ids": [
+        "research-youtube-proko"
+      ],
+      "checked_at": "2026-08-12T04:00:00Z",
+      "url": "https://www.youtube.com/watch?v=V3WmrWUEIJo",
+      "evidence_type": "metadata",
+      "locator": "Full video, approximately 07:16",
+      "observed": "Official Proko upload describes light, shadow, highlight, halftone, reflected light, form/cast/core/occlusion shadow; exact captions could not be independently confirmed, so transcript-bearing Proko lesson page is the primary inspection path.",
+      "coverage_node_ids": [
+        "node-three-major-planes",
+        "node-light-shadow-boundary"
+      ],
+      "duration_hours": 0.12,
+      "language": [
+        "English"
+      ],
+      "subtitle_status": "unknown",
+      "access_observation": "Public YouTube URL was discoverable; playback availability may vary by region."
+    },
+    {
+      "id": "inspection-rfa-planes",
+      "resource_id": "res-rfa-planes",
+      "research_run_ids": [
+        "research-open-web-planes",
+        "research-practice-planes"
+      ],
+      "checked_at": "2026-08-12T04:00:00Z",
+      "url": "https://rapidfireart.com/2016/07/19/how-to-shade-the-ultimate-tutorial/",
+      "evidence_type": "body",
+      "locator": "Intro to Planes and Representing Form",
+      "observed": "The article explains that flat surfaces are planes, plane angle changes received light, and portrait areas should be simplified into planes before shading.",
+      "coverage_node_ids": [
+        "node-three-major-planes",
+        "node-light-shadow-boundary"
+      ],
+      "duration_hours": 0.25,
+      "language": [
+        "English"
+      ],
+      "subtitle_status": "not_applicable",
+      "access_observation": "Public article was readable without login."
+    },
+    {
+      "id": "inspection-rfa-practice",
+      "resource_id": "res-rfa-planes",
+      "research_run_ids": [
+        "research-practice-planes"
+      ],
+      "checked_at": "2026-08-12T04:00:00Z",
+      "url": "https://rapidfireart.com/2016/07/19/how-to-shade-the-ultimate-tutorial/",
+      "evidence_type": "exercise",
+      "locator": "Shading Practice, exercises 1–3",
+      "observed": "Practice includes printable worksheets, simple-object lamp setups, pressure-control drills, value boxes, and contour analysis; this route selects only contour/plane analysis and binary separation, not the full value ladder.",
+      "coverage_node_ids": [
+        "node-three-major-planes",
+        "node-light-shadow-boundary"
+      ],
+      "duration_hours": 0.25,
+      "language": [
+        "English"
+      ],
+      "subtitle_status": "not_applicable",
+      "access_observation": "Public exercises visible; learners can use a sketchbook without printing."
+    },
+    {
+      "id": "inspection-paid-course-outline",
+      "resource_id": "res-proko-paid-shading",
+      "research_run_ids": [
+        "research-course-proko"
+      ],
+      "checked_at": "2026-08-12T04:00:00Z",
+      "url": "https://www.proko.com/course/the-shading-course",
+      "evidence_type": "outline",
+      "locator": "Course description, modules 1–10, price and lesson count",
+      "observed": "The in-depth ten-week course lists 68 lessons, including separating light/shadow, controlling and organizing values, showing form, and inventing shading; listed price was $250 at check time, far beyond this narrow plane-analysis goal.",
+      "coverage_node_ids": [],
+      "duration_hours": null,
+      "language": [
+        "English"
+      ],
+      "subtitle_status": "unknown",
+      "access_observation": "Course page visible; full course listed as paid ($250 at check time)."
+    }
+  ]
+}

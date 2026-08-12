@@ -1,0 +1,23 @@
+{
+  "node": "AGENT",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:28:13Z",
+  "data": {
+    "version": "1.0.0",
+    "surface_request": "请为我做一条学习路线，让我能独立使用公司内部的 Acme Orion-927 Agent API 开发生产集成。",
+    "hypothesized_real_task": "Implement a real authenticated production integration against a proprietary internal Agent API, not merely learn generic agent concepts.",
+    "use_context": "A company-internal API target with no currently available contract evidence in this run.",
+    "supporting_evidence_ids": [
+      "evidence-user-request",
+      "evidence-blocker-research"
+    ],
+    "inference_notes": [
+      "The endpoint is production integration against a private interface.",
+      "Missing contract evidence is a route-stopping blocker, not a minor uncertainty."
+    ],
+    "highest_value_unknown_id": "unknown-acme-interface-contract",
+    "validation_action": "RESEARCH",
+    "confidence": 0.95,
+    "updated_at": "2026-08-12T04:28:13Z"
+  }
+}

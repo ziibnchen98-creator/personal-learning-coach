@@ -1,0 +1,11 @@
+{
+  "node": "N07",
+  "status": "passed",
+  "updated_at": "2026-08-12T05:00:00Z",
+  "data": {
+    "summary": "All relevant research channels attempted; GitHub marked not applicable with reason.",
+    "evidence_ids": [
+      "evidence-system"
+    ]
+  }
+}

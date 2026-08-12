@@ -1,0 +1,11 @@
+{
+  "node": "N11",
+  "status": "passed",
+  "updated_at": "2026-08-12T05:00:00Z",
+  "data": {
+    "summary": "Two dependency-ordered stages total six hours.",
+    "evidence_ids": [
+      "evidence-system"
+    ]
+  }
+}

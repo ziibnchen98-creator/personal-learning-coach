@@ -1,0 +1,129 @@
+{
+  "node": "AGENT",
+  "status": "passed",
+  "updated_at": "2026-08-12T08:30:00Z",
+  "data": [
+    {
+      "id": "decision-answer-first",
+      "timestamp": "2026-08-12T08:01:00Z",
+      "observation": "The user asked for a plan and said they avoid conflict",
+      "goal_hypothesis_version": "0.1.0",
+      "evidence_ids": [
+        "evidence-user-request"
+      ],
+      "action": "ANSWER",
+      "reason": "A simple explanation gives immediate value before discovery",
+      "result": "Explained that the route needs preparation, listening, assertion, and follow-through rather than a single forceful script",
+      "judgement_update": "A short, deadline-driven applied route is likely",
+      "next_action": "Ask the one outcome question that changes scope",
+      "trigger": "user_input"
+    },
+    {
+      "id": "decision-ask-outcome",
+      "timestamp": "2026-08-12T08:03:00Z",
+      "observation": "Compensation and role clarity would require different targets and resources",
+      "goal_hypothesis_version": "0.2.0",
+      "evidence_ids": [
+        "evidence-user-request"
+      ],
+      "action": "ASK",
+      "reason": "The intended meeting outcome changes target, scope, practice scenario, and acceptance",
+      "result": "Learner selected boundary clarity and pushback handling, with four hours weekly",
+      "judgement_update": "Compensation and promotion negotiation are excluded",
+      "next_action": "Offer a bounded work sample and test the preparation dependency",
+      "trigger": "user_input"
+    },
+    {
+      "id": "decision-baseline-assumption",
+      "timestamp": "2026-08-12T08:05:00Z",
+      "observation": "The learner had no time for the optional ten-minute opening statement",
+      "goal_hypothesis_version": "0.3.0",
+      "evidence_ids": [
+        "evidence-baseline-assumption"
+      ],
+      "action": "HYPOTHESIZE",
+      "reason": "Repeated evidence requests would add friction without changing the safe route",
+      "result": "Baseline retained as not_demonstrated and the plan starts with a short preparation artifact",
+      "judgement_update": "Examples and rehearsal must replace reliance on self-rating",
+      "next_action": "Challenge the request to skip BATNA and interests",
+      "trigger": "new_evidence"
+    },
+    {
+      "id": "decision-dependency",
+      "timestamp": "2026-08-12T08:07:00Z",
+      "observation": "The learner initially wanted only a strong script and no alternative analysis",
+      "goal_hypothesis_version": "0.4.0",
+      "evidence_ids": [
+        "evidence-dependency-decision"
+      ],
+      "action": "CHALLENGE",
+      "reason": "A script without interests, BATNA, and a minimum ask collapses under predictable pushback",
+      "result": "Learner accepted a 20-minute minimum preparation worksheet instead of the full course unit",
+      "judgement_update": "Keep the dependency but reduce it to the minimum necessary path",
+      "next_action": "Research authoritative course, practice, video, and community candidates",
+      "trigger": "user_input"
+    },
+    {
+      "id": "decision-research",
+      "timestamp": "2026-08-12T08:15:00Z",
+      "observation": "Target evidence is sufficient and a live deadline requires immediately usable sources",
+      "goal_hypothesis_version": "0.5.0",
+      "evidence_ids": [
+        "evidence-research-log",
+        "evidence-content-inspection"
+      ],
+      "action": "RESEARCH",
+      "reason": "Real course outlines and exercises are needed to avoid inventing a generic route",
+      "result": "University of Michigan, Harvard PON, MIT OCW, Reddit discovery, and YouTube search paths were inspected",
+      "judgement_update": "Michigan provides the backbone; PON and MIT supply focused preparation and rehearsal",
+      "next_action": "Map only the necessary ranges to practice blocks",
+      "trigger": "new_evidence"
+    },
+    {
+      "id": "decision-model",
+      "timestamp": "2026-08-12T08:21:00Z",
+      "observation": "Content inspection shows a four-step course structure but the learner needs a narrower meeting-specific route",
+      "goal_hypothesis_version": "0.6.0",
+      "evidence_ids": [
+        "evidence-content-inspection"
+      ],
+      "action": "MODEL",
+      "reason": "The full course would exceed the deadline; selected modules can cover prepare, negotiate, and evaluate",
+      "result": "Built three dependent nodes and three auditable schedule blocks totaling eight hours",
+      "judgement_update": "The route is feasible in two weeks and preserves a fallback for login risk",
+      "next_action": "Validate data and render the page",
+      "trigger": "tool_result"
+    },
+    {
+      "id": "decision-render",
+      "timestamp": "2026-08-12T08:28:00Z",
+      "observation": "Preflight data, schedule arithmetic, and evidence references passed",
+      "goal_hypothesis_version": "1.0.0",
+      "evidence_ids": [
+        "evidence-system-validation"
+      ],
+      "action": "RENDER",
+      "reason": "The user requested a directly usable plan rather than another checkpoint",
+      "result": "Generated learning-plan.html deterministically from project and summary JSON",
+      "judgement_update": "Page and structured data are consistent",
+      "next_action": "Run final validation and deliver the page",
+      "trigger": "tool_result"
+    },
+    {
+      "id": "decision-deliver",
+      "timestamp": "2026-08-12T08:30:00Z",
+      "observation": "Final deterministic validation passed with no hard blockers",
+      "goal_hypothesis_version": "1.0.0",
+      "evidence_ids": [
+        "evidence-page-validation",
+        "evidence-e2e-audit"
+      ],
+      "action": "DELIVER",
+      "reason": "The complete route, research trail, schedule, risks, and page are ready",
+      "result": "Delivered JSON, summary, HTML, 26 artifacts, conversation, research log, and run report",
+      "judgement_update": "Learner can begin without another planning turn",
+      "next_action": "Complete the preparation worksheet and rehearse the opening",
+      "trigger": "tool_result"
+    }
+  ]
+}

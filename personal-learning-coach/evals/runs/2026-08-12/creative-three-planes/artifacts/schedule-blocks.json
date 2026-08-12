@@ -1,0 +1,110 @@
+{
+  "node": "N11",
+  "status": "passed",
+  "updated_at": "2026-08-12T05:00:00Z",
+  "data": [
+    {
+      "id": "block-three-plane-map",
+      "sequence": 1,
+      "week_or_date": "Week 1",
+      "stage_id": "stage-map-planes",
+      "node_ids": [
+        "node-three-major-planes"
+      ],
+      "goal": "Turn one portrait reference into an explainable front/side/turning plane map.",
+      "resource_ranges": [
+        {
+          "resource_id": "res-proko-light-form",
+          "url": "https://www.proko.com/course-lesson/shading-light-and-form-basics",
+          "locator": "Lesson Notes paragraphs on planes facing light and the two zones; stop before detailed shadow components",
+          "duration_hours": 0.12,
+          "why_selected": "Establishes the orientation mechanism that makes a plane map more than copied outlines."
+        },
+        {
+          "resource_id": "res-rfa-planes",
+          "url": "https://rapidfireart.com/2016/07/19/how-to-shade-the-ultimate-tutorial/",
+          "locator": "Intro to Planes + Representing Form + Exercise 3 contour analysis",
+          "duration_hours": 0.38,
+          "why_selected": "Provides an explicit portrait-plane simplification and an action-oriented contour exercise."
+        }
+      ],
+      "practice_hours": 3,
+      "integration_hours": 0.5,
+      "total_hours": 4,
+      "how_to_learn": [
+        "Read/watch once for mechanism; do not copy the demo drawing.",
+        "On three views of the same or comparable head, mark front-facing, side-facing, and turning planes with distinct line patterns.",
+        "Write one sentence per region explaining the orientation cue, then compare across views."
+      ],
+      "can_do_after": "Explain why a marked region belongs to the front, side, or turning group and revise it when viewpoint changes.",
+      "task": "Create a three-view portrait plane map with at least 12 labeled regions and orientation explanations.",
+      "deliverable": "One annotated sheet containing front, three-quarter, and side-view plane maps plus a six-sentence rationale.",
+      "pass_criteria": [
+        "At least 10 of 12 regions maintain plausible orientation across views.",
+        "Labels describe surface direction rather than facial-feature names alone.",
+        "The map changes when viewpoint changes instead of reusing a fixed mask."
+      ],
+      "remediation": {
+        "action": "Return to RapidFireArt Intro to Planes, reduce the head to a box/egg hybrid, and redo only the four failed regions before a full retry.",
+        "resource_ids": [
+          "res-rfa-planes"
+        ]
+      },
+      "fallback_resource_ids": [
+        "res-rfa-planes"
+      ]
+    },
+    {
+      "id": "block-binary-light-check",
+      "sequence": 2,
+      "week_or_date": "Week 2",
+      "stage_id": "stage-test-orientation",
+      "node_ids": [
+        "node-light-shadow-boundary"
+      ],
+      "goal": "Use one light direction and a binary overlay to test whether the plane map behaves coherently without doing five-tone rendering.",
+      "resource_ranges": [
+        {
+          "resource_id": "res-proko-light-form",
+          "url": "https://www.proko.com/course-lesson/shading-light-and-form-basics",
+          "locator": "00:00–07:16; focus on light/shadow zones, terminator, and changed-light egg assignment",
+          "duration_hours": 0.13,
+          "why_selected": "Directly explains why plane angle controls light family and supplies a changed-light transfer check."
+        },
+        {
+          "resource_id": "res-rfa-planes",
+          "url": "https://rapidfireart.com/2016/07/19/how-to-shade-the-ultimate-tutorial/",
+          "locator": "Intro to Planes paragraphs on planes angled toward/away from light",
+          "duration_hours": 0.12,
+          "why_selected": "Gives a concise text fallback and connects plane direction to received light."
+        }
+      ],
+      "practice_hours": 1.25,
+      "integration_hours": 0.5,
+      "total_hours": 2,
+      "how_to_learn": [
+        "Choose a single clear light direction and classify each mapped plane into light or shadow only.",
+        "Rotate or replace the light direction and predict which regions switch families before checking a reference.",
+        "Keep every mark flat; do not add halftone, reflected light, or five-value blending."
+      ],
+      "can_do_after": "Detect a plane-orientation error when its binary light family contradicts the chosen light direction.",
+      "task": "Add two binary light/shadow overlays to the Week 1 map under two different light directions and explain four switches.",
+      "deliverable": "Two black/white overlays plus four before/after plane-orientation explanations.",
+      "pass_criteria": [
+        "At least 80% of major planes agree with the declared light direction.",
+        "Each of four switches is explained by plane orientation, not by feature naming.",
+        "No claim or grading of five-tone realism appears."
+      ],
+      "remediation": {
+        "action": "Redo the same check on a cube and egg, then transfer only the two most uncertain portrait regions.",
+        "resource_ids": [
+          "res-proko-light-form",
+          "res-rfa-planes"
+        ]
+      },
+      "fallback_resource_ids": [
+        "res-rfa-planes"
+      ]
+    }
+  ]
+}

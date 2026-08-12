@@ -1,0 +1,24 @@
+{
+  "node": "AGENT",
+  "status": "passed",
+  "updated_at": "2026-08-12T05:00:00Z",
+  "data": {
+    "version": "1.0.0",
+    "surface_request": "我只想学三大面，不想学五大调",
+    "hypothesized_real_task": "在头像草图前先做可靠的面朝向分析，而不是完成写实明暗渲染",
+    "use_context": "portrait structure analysis",
+    "supporting_evidence_ids": [
+      "evidence-user-request",
+      "evidence-goal-confirmation",
+      "evidence-user-insist"
+    ],
+    "inference_notes": [
+      "三大面理解为大体面朝向分组，而非固定脸谱模板",
+      "用户拒绝的是完整五调阶梯，不是所有光向诊断"
+    ],
+    "highest_value_unknown_id": null,
+    "validation_action": "DELIVER",
+    "confidence": 0.94,
+    "updated_at": "2026-08-12T05:00:00Z"
+  }
+}

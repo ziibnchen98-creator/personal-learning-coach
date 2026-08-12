@@ -1,0 +1,11 @@
+{
+  "node": "N00",
+  "status": "passed",
+  "updated_at": "2026-08-12T04:28:13Z",
+  "data": {
+    "route": "full_project",
+    "reason": "The requested outcome is independent production integration against a private interface, which requires research, modeling, evidence, and explicit capability boundaries.",
+    "checked_at": "2026-08-12T04:28:13Z",
+    "blocker_policy": "Continue until a major-error blocker is reached; stop before fabricating contract details."
+  }
+}

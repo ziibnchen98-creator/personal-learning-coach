@@ -1,0 +1,332 @@
+{
+  "checked_at": "2026-08-12T10:30:00Z",
+  "search_engine_queries": [
+    {
+      "id": "research-open-web",
+      "channel": "open_web",
+      "query": "OpenAI Agents SDK Python quickstart tools guardrails tracing",
+      "started_at": "2026-08-12T09:12:00Z",
+      "completed_at": "2026-08-12T09:14:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://openai.github.io/openai-agents-python/quickstart/",
+        "https://openai.github.io/openai-agents-python/guardrails/",
+        "https://openai.github.io/openai-agents-python/tracing/"
+      ],
+      "failure": null,
+      "skip_reason": null
+    },
+    {
+      "id": "research-course-official",
+      "channel": "course_official",
+      "query": "site:academy.openai.com Agents SDK agentic workflows course",
+      "started_at": "2026-08-12T09:14:00Z",
+      "completed_at": "2026-08-12T09:17:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://academy.openai.com/en/public/clubs/builders-etkn1/videos/unlock-agentic-power-with-the-agents-sdk",
+        "https://openai.github.io/openai-agents-python/quickstart/"
+      ],
+      "failure": null,
+      "skip_reason": null
+    },
+    {
+      "id": "research-community",
+      "channel": "community",
+      "query": "OpenAI Agents SDK real project experience tracing guardrails",
+      "started_at": "2026-08-12T09:17:00Z",
+      "completed_at": "2026-08-12T09:20:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://www.reddit.com/r/OpenAI/comments/1jj0439",
+        "https://github.com/openai/openai-agents-python/discussions"
+      ],
+      "failure": null,
+      "skip_reason": null
+    },
+    {
+      "id": "research-youtube",
+      "channel": "youtube",
+      "query": "OpenAI Agents SDK full tutorial chapters tools guardrails tracing",
+      "started_at": "2026-08-12T09:20:00Z",
+      "completed_at": "2026-08-12T09:23:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://www.youtube.com/watch?v=gFcAfU3V1Zo",
+        "https://www.youtube.com/watch?v=riq_QeYngsM"
+      ],
+      "failure": null,
+      "skip_reason": null
+    },
+    {
+      "id": "research-practice",
+      "channel": "practice",
+      "query": "site:openai.github.io/openai-agents-python examples tools guardrails deterministic workflow",
+      "started_at": "2026-08-12T09:23:00Z",
+      "completed_at": "2026-08-12T09:27:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://openai.github.io/openai-agents-python/examples/",
+        "https://github.com/openai/openai-agents-python/tree/main/examples/basic"
+      ],
+      "failure": null,
+      "skip_reason": null
+    },
+    {
+      "id": "research-github",
+      "channel": "github",
+      "query": "github openai openai-agents-python quickstart examples license",
+      "started_at": "2026-08-12T09:27:00Z",
+      "completed_at": "2026-08-12T09:30:00Z",
+      "status": "completed",
+      "result_urls": [
+        "https://github.com/openai/openai-agents-python",
+        "https://github.com/openai/openai-agents-python/blob/main/LICENSE",
+        "https://github.com/openai/openai-agents-python/blob/main/docs/quickstart.md"
+      ],
+      "failure": null,
+      "skip_reason": null
+    }
+  ],
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=gFcAfU3V1Zo",
+      "locator": "00:06:37 setup; 00:16:10 agents; 00:26:35 tools; 00:50:32 tracing; 01:04:41 guardrails; 01:14:47 multi-turn; 01:34:20 patterns; 01:43:02 project",
+      "observed": "The description exposes a 1:43:02 sequence covering setup, Agent creation, tool calls, handoffs, tracing, streaming, guardrails, multi-turn context, patterns, and a final project. Only the listed runtime and safety chapters enter this route.",
+      "access": "Accessible without login at check time"
+    },
+    {
+      "url": "https://openai.github.io/openai-agents-python/quickstart/",
+      "locator": "Install; Create your first agent; Run your first agent; Give your agent tools; second-turn state choices; View your traces",
+      "observed": "The page specifies Python 3.10+, package installation, Agent plus Runner, function tools, RunResult, state-continuation choices, and trace viewing. It also distinguishes handoffs from an orchestrator retaining final-answer ownership.",
+      "access": "Accessible without login at check time"
+    },
+    {
+      "url": "https://openai.github.io/openai-agents-python/guardrails/",
+      "locator": "Workflow boundaries; Input guardrails; Execution modes; Output guardrails; Tool guardrails",
+      "observed": "Input guardrails run only for the first agent, output guardrails only for the final-output agent, and tool guardrails wrap custom function tools. Blocking input guardrails finish before agent execution, while parallel mode can already consume tokens or execute work.",
+      "access": "Accessible without login at check time"
+    },
+    {
+      "url": "https://openai.github.io/openai-agents-python/tracing/",
+      "locator": "Traces and spans; Default tracing; Sensitive data; lines describing Runner, task, turn, agent, generation, function, guardrail, and handoff spans",
+      "observed": "Tracing records the Runner workflow and nested model, function, guardrail, and handoff events. The page warns that generation and function spans may capture inputs/outputs and documents trace_include_sensitive_data controls.",
+      "access": "Accessible without login at check time"
+    },
+    {
+      "url": "https://openai.github.io/openai-agents-python/examples/",
+      "locator": "agent_patterns and basic categories: deterministic workflows, tools, tool guardrails, lifecycle, routing, and human-in-the-loop",
+      "observed": "The index points to runnable examples for deterministic workflows, basic tools, tool guardrails, lifecycle hooks, routing, and approval flows. The learner will adapt mechanisms to a new support scenario rather than treat example execution as mastery.",
+      "access": "Accessible without login at check time"
+    },
+    {
+      "url": "https://academy.openai.com/en/public/clubs/builders-etkn1/videos/unlock-agentic-power-with-the-agents-sdk",
+      "locator": "Page title, posted date, summary, and access gate",
+      "observed": "The public page identifies a foundational Agents SDK overview covering agents, tools, memory, and fit, posted 2025-08-07; the observed page also says sign in or join the community to continue, so it was not selected as a main path.",
+      "access": "Public metadata visible; viewing the full video is gated by sign-in or community membership"
+    }
+  ],
+  "candidates": [
+    {
+      "resource_id": "res-video-course",
+      "title": "OpenAI Agents SDK Tutorial (FULL SERIES)",
+      "url": "https://www.youtube.com/watch?v=gFcAfU3V1Zo",
+      "decision": "selected",
+      "role": "backbone",
+      "reason": "The single chaptered sequence supplies a coherent spine from setup through tools, guardrails, context, tracing, and a project; official docs independently verify behavior",
+      "rejection_reason": null
+    },
+    {
+      "resource_id": "res-quickstart",
+      "title": "OpenAI Agents SDK Python Quickstart",
+      "url": "https://openai.github.io/openai-agents-python/quickstart/",
+      "decision": "selected",
+      "role": "stage_main",
+      "reason": "Authoritative sequence for installation, Agent, Runner, tools, multi-turn state, and trace viewing",
+      "rejection_reason": null
+    },
+    {
+      "resource_id": "res-guardrails",
+      "title": "OpenAI Agents SDK Guardrails",
+      "url": "https://openai.github.io/openai-agents-python/guardrails/",
+      "decision": "selected",
+      "role": "stage_main",
+      "reason": "Authoritative boundary semantics distinguish input, output, and tool guardrails and blocking versus parallel execution",
+      "rejection_reason": null
+    },
+    {
+      "resource_id": "res-tracing",
+      "title": "OpenAI Agents SDK Tracing",
+      "url": "https://openai.github.io/openai-agents-python/tracing/",
+      "decision": "selected",
+      "role": "stage_main",
+      "reason": "Authoritative explanation of trace/span hierarchy, default events, flush behavior, and sensitive-data controls",
+      "rejection_reason": null
+    },
+    {
+      "resource_id": "res-examples",
+      "title": "OpenAI Agents SDK examples index",
+      "url": "https://openai.github.io/openai-agents-python/examples/",
+      "decision": "selected",
+      "role": "practice",
+      "reason": "Provides inspectable patterns for tools, guardrails, deterministic workflows, lifecycle, and human-in-the-loop without prescribing the learner's final solution",
+      "rejection_reason": null
+    },
+    {
+      "resource_id": "res-academy-intro",
+      "title": "Introduction to Agentic Workflows",
+      "url": "https://academy.openai.com/en/public/clubs/builders-etkn1/videos/unlock-agentic-power-with-the-agents-sdk",
+      "decision": "unavailable",
+      "role": "rejected",
+      "reason": "Not selected because the check reached a sign-in gate; the public summary was useful only for discovery",
+      "rejection_reason": null
+    },
+    {
+      "resource_id": "res-community-deep-research",
+      "title": "Community deep-research implementation discussion",
+      "url": "https://www.reddit.com/r/OpenAI/comments/1jj0439",
+      "decision": "rejected",
+      "role": "rejected",
+      "reason": "Used only to discover implementation concerns around tracing and workflow decomposition",
+      "rejection_reason": "Community experience is not authoritative enough to define SDK behavior or acceptance criteria"
+    }
+  ],
+  "coverage_decision": [
+    {
+      "node_id": "node-runtime",
+      "status": "covered",
+      "resource_ids": [
+        "res-video-course",
+        "res-quickstart"
+      ],
+      "dependency_challenge_ids": [],
+      "rationale": "A chaptered course supplies sequence and the official quickstart verifies executable primitives",
+      "details": [
+        "Covers setup, Agent, Runner, tool calls, and a first CLI run"
+      ]
+    },
+    {
+      "node_id": "node-safety",
+      "status": "covered",
+      "resource_ids": [
+        "res-video-course",
+        "res-guardrails",
+        "res-tracing"
+      ],
+      "dependency_challenge_ids": [
+        "dependency-guardrails-minimum"
+      ],
+      "rationale": "Official boundary and tracing documents independently verify the course chapters",
+      "details": [
+        "Minimum input guardrail retained after learner requested speed",
+        "Sensitive trace-data risk is explicit"
+      ]
+    },
+    {
+      "node_id": "node-integration",
+      "status": "covered",
+      "resource_ids": [
+        "res-examples",
+        "res-quickstart",
+        "res-tracing"
+      ],
+      "dependency_challenge_ids": [],
+      "rationale": "Official examples and runtime documentation support a new scenario-tested prototype",
+      "details": [
+        "Final evidence is production and diagnosis, not course completion"
+      ]
+    }
+  ],
+  "license_and_access_notes": [
+    {
+      "id": "source-video-course",
+      "name": "Kody Simpson full-series YouTube tutorial",
+      "url": "https://www.youtube.com/watch?v=gFcAfU3V1Zo",
+      "checked_at": "2026-08-12T10:30:00Z",
+      "license_or_terms": "YouTube standard terms; no reuse license asserted",
+      "reuse_category": "link",
+      "enters_package": false,
+      "attribution": "Title, author, date, URL, and selected timestamps retained",
+      "commercial_publication_constraints": "Do not redistribute video or transcript",
+      "treatment": "Deep-link to exact chapters and paraphrase observations"
+    },
+    {
+      "id": "source-agents-docs",
+      "name": "OpenAI Agents SDK quickstart",
+      "url": "https://github.com/openai/openai-agents-python/blob/main/docs/quickstart.md",
+      "checked_at": "2026-08-12T10:30:00Z",
+      "license_or_terms": "MIT License in openai/openai-agents-python",
+      "reuse_category": "link",
+      "enters_package": false,
+      "attribution": "OpenAI and source URL retained",
+      "commercial_publication_constraints": "Route links and paraphrases; no code copied into package",
+      "treatment": "Authoritative current behavior check"
+    },
+    {
+      "id": "source-guardrails-docs",
+      "name": "OpenAI Agents SDK guardrails documentation",
+      "url": "https://openai.github.io/openai-agents-python/guardrails/",
+      "checked_at": "2026-08-12T10:30:00Z",
+      "license_or_terms": "MIT License in documentation repository",
+      "reuse_category": "original_summary",
+      "enters_package": false,
+      "attribution": "OpenAI and URL retained",
+      "commercial_publication_constraints": "No restriction beyond source license; this plan uses only original summaries",
+      "treatment": "Use for boundary semantics"
+    },
+    {
+      "id": "source-tracing-docs",
+      "name": "OpenAI Agents SDK tracing documentation",
+      "url": "https://openai.github.io/openai-agents-python/tracing/",
+      "checked_at": "2026-08-12T10:30:00Z",
+      "license_or_terms": "MIT License in documentation repository",
+      "reuse_category": "original_summary",
+      "enters_package": false,
+      "attribution": "OpenAI and URL retained",
+      "commercial_publication_constraints": "No restriction beyond source license; this plan uses only original summaries",
+      "treatment": "Use for trace behavior and privacy limits"
+    },
+    {
+      "id": "source-examples-docs",
+      "name": "OpenAI Agents SDK examples index",
+      "url": "https://openai.github.io/openai-agents-python/examples/",
+      "checked_at": "2026-08-12T10:30:00Z",
+      "license_or_terms": "MIT License in openai/openai-agents-python",
+      "reuse_category": "idea",
+      "enters_package": false,
+      "attribution": "OpenAI and URL retained",
+      "commercial_publication_constraints": "Learner writes original solution rather than redistributing examples",
+      "treatment": "Borrow practice mechanisms only"
+    },
+    {
+      "id": "source-academy",
+      "name": "OpenAI Academy introduction to agentic workflows",
+      "url": "https://academy.openai.com/en/public/clubs/builders-etkn1/videos/unlock-agentic-power-with-the-agents-sdk",
+      "checked_at": "2026-08-12T10:30:00Z",
+      "license_or_terms": "OpenAI terms of use; login gate observed",
+      "reuse_category": "link",
+      "enters_package": false,
+      "attribution": "Page title, provider, date, and URL retained",
+      "commercial_publication_constraints": "Do not bypass sign-in or redistribute gated material",
+      "treatment": "Reject as main route; disclose access issue"
+    },
+    {
+      "id": "source-community",
+      "name": "Reddit OpenAI community implementation post",
+      "url": "https://www.reddit.com/r/OpenAI/comments/1jj0439",
+      "checked_at": "2026-08-12T10:30:00Z",
+      "license_or_terms": "User-generated content under platform terms",
+      "reuse_category": "idea",
+      "enters_package": false,
+      "attribution": "Community URL retained",
+      "commercial_publication_constraints": "No comment or post text copied",
+      "treatment": "Discovery signal only; never authoritative selection evidence"
+    }
+  ],
+  "limitations": [
+    "Search snapshots verify the named pages and visible sections, not future availability.",
+    "The YouTube tutorial is third-party and older than the checked official docs, so it supplies sequence rather than normative API behavior.",
+    "The OpenAI Academy page exposed a sign-in gate; no gated content was accessed or inferred.",
+    "Community posts supplied discovery and risk hypotheses only; official docs independently determine selections."
+  ]
+}

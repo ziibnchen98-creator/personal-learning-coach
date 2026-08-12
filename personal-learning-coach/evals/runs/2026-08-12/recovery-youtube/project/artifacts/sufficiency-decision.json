@@ -1,0 +1,12 @@
+{
+  "node": "AGENT",
+  "status": "passed",
+  "updated_at": "2026-08-12T10:30:00Z",
+  "data": {
+    "status": "sufficient",
+    "rationale": "The real task, current Python evidence, weekly time, minimum safety boundary, budget, and observable outputs are all bounded",
+    "remaining_unknown_ids": [],
+    "route_safe_under_assumptions": true,
+    "decided_at": "2026-08-12T10:30:00Z"
+  }
+}
